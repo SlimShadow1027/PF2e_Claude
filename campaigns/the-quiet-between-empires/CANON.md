@@ -73,6 +73,7 @@ contradicted but also are not treated as something the character has heard.
 | 57 | 18 Arodus -1000 AR | The first watch post sits at a junction about 150 ft into the upper workings. It has an ember-pot fire and an alarm cord hung with bones and tin running down a side passage. Two goblins hold it: a horsechopper-armed leader and a sentry with a shortbow. | session 1, scene 3 | known |
 | 58 | 18 Arodus -1000 AR | Shavi killed the watch-post sentry with an infused earth blast. The goblin leader then double-yanked the alarm cord, and answering clicks came back up the side passage. | session 1, scene 3, round 1 | known |
 | 59 | 18 Arodus -1000 AR | Shavi killed the watch-post leader with a thrown earth blast (Hero Point reroll). Two more goblins came up the side passage in answer to the alarm, with more sounding further down. | session 1, scene 3, rounds 2-3 | known |
+| 60 | 18 Arodus -1000 AR | Shavi killed a third goblin at the watch post. The fourth fled down the side passage toward the band, which is now roused. | session 1, scene 3, round 3 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

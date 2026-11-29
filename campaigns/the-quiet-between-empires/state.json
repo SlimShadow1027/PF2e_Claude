@@ -3,31 +3,31 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-11-28T17:32:52Z",
+  "updated_at": "2026-11-29T05:05:11Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 1,
   "scene_count": 3,
-  "checkpoint_counter": 21,
+  "checkpoint_counter": 22,
   "last_checkpoint": {
-    "id": "021",
-    "name": "watch post round 3: commando dead (Hero Point), reinforcements in the passage mouth",
-    "at": "2026-11-28T17:32:52Z",
-    "slug": "watch-post-round-3-commando-dead-hero-point-reinforcements-i"
+    "id": "022",
+    "name": "watch post over: three goblins dead, one fled; the band is roused",
+    "at": "2026-11-29T05:05:11Z",
+    "slug": "watch-post-over-three-goblins-dead-one-fled-the-band-is-rous"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 18,
-    "minute_of_day": 685,
-    "elapsed_minutes": 205
+    "minute_of_day": 686,
+    "elapsed_minutes": 206
   },
   "location": "the upper workings of The Long Quiet, just inside the adit by the abandoned upper lift-head",
   "party": {
     "level": 1,
-    "xp": 0,
+    "xp": 160,
     "gold": {
       "pp": 0,
       "gp": 2,
@@ -179,14 +179,6 @@
           "level": null
         },
         {
-          "name": "Caltrops",
-          "qty": 1,
-          "bulk": "L",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Healer's toolkit (bought by Kelda, lent to Shavi)",
           "qty": 1,
           "bulk": "1",
@@ -196,186 +188,29 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Gravity Weapon active (cast R1, 1 min, ~8 rounds left). Kinetic aura active. Hunted prey: none (commando dead). Hero Points 0. Focus 0. No reactions at level 1."
+      "notes": "Gravity Weapon active (~7 rounds / under a minute left). Kinetic aura active. Focus 0, Hero Points 0."
     }
   },
-  "clocks": {},
+  "clocks": {
+    "The Band Roused": {
+      "filled": 1,
+      "segments": 4,
+      "ticking": false,
+      "rate": null,
+      "note": "goblin band alerted; fills = war party hunts the intruders",
+      "complete": false
+    }
+  },
   "quests": {
     "Kelda's descent": {
       "status": "active",
       "lead": "Talk to Thrain Deepdelve (sister's house, lower terraces) or Dagmar Stonewell (main lift barricade), or go straight up into the abandoned upper workings to Kelda's survey shaft"
     }
   },
-  "encounter": {
-    "name": "Upper workings watch post",
-    "objective": "Silence the watch post before the alarm cord is pulled or a goblin escapes down the side passage. If the alarm sounds, the band is roused and more goblins come. Retreat is also open.",
-    "map": null,
-    "round": 3,
-    "turn_index": 0,
-    "started_at": "2026-11-04T20:33:15Z",
-    "combatants": [
-      {
-        "id": "shavi-beifong",
-        "name": "Shavi Beifong",
-        "side": "party",
-        "ref": "shavi-beifong",
-        "initiative": 23,
-        "initiative_natural": null,
-        "hp": null,
-        "conditions": null,
-        "dying": null,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "15 ft into the junction chamber, 20 ft from the commando (outside its 10-ft reach)",
-        "squad": null,
-        "persistent": [],
-        "sustained": [],
-        "level": null,
-        "notes": "",
-        "defeated": false
-      },
-      {
-        "id": "goblin-warrior",
-        "name": "Goblin Warrior",
-        "side": "adversary",
-        "ref": null,
-        "initiative": 20,
-        "initiative_natural": null,
-        "hp": {
-          "current": 0,
-          "max": 6,
-          "temp": 0
-        },
-        "conditions": [],
-        "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "mouth of the side passage, 35 ft from Shavi, 5 ft from the alarm cord",
-        "squad": null,
-        "persistent": [],
-        "sustained": [],
-        "level": -1,
-        "notes": "Monster Core p.174",
-        "defeated": true
-      },
-      {
-        "id": "kelda-vornshield",
-        "name": "Kelda Vornshield",
-        "side": "party",
-        "ref": "kelda-vornshield",
-        "initiative": 13,
-        "initiative_natural": null,
-        "hp": null,
-        "conditions": null,
-        "dying": null,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "40 ft back up the gallery, low and out of sight",
-        "squad": null,
-        "persistent": [],
-        "sustained": [],
-        "level": null,
-        "notes": "",
-        "defeated": false
-      },
-      {
-        "id": "goblin-warrior-b",
-        "name": "Goblin Warrior B",
-        "side": "adversary",
-        "ref": null,
-        "initiative": 12,
-        "initiative_natural": null,
-        "hp": {
-          "current": 6,
-          "max": 6,
-          "temp": 0
-        },
-        "conditions": [],
-        "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "side-passage mouth, 20 ft from Shavi, bow in hand",
-        "squad": "reinforcements",
-        "persistent": [],
-        "sustained": [],
-        "level": -1,
-        "notes": "Monster Core p.174",
-        "defeated": false
-      },
-      {
-        "id": "goblin-warrior-c",
-        "name": "Goblin Warrior C",
-        "side": "adversary",
-        "ref": null,
-        "initiative": 12,
-        "initiative_natural": null,
-        "hp": {
-          "current": 6,
-          "max": 6,
-          "temp": 0
-        },
-        "conditions": [],
-        "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "in the side passage behind B, 30 ft from Shavi",
-        "squad": "reinforcements",
-        "persistent": [],
-        "sustained": [],
-        "level": -1,
-        "notes": "Monster Core p.174",
-        "defeated": false
-      },
-      {
-        "id": "goblin-commando",
-        "name": "Goblin Commando",
-        "side": "adversary",
-        "ref": null,
-        "initiative": 9,
-        "initiative_natural": null,
-        "hp": {
-          "current": 0,
-          "max": 18,
-          "temp": 0
-        },
-        "conditions": [],
-        "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "in the side-passage mouth beside the alarm cord, 35 ft from Shavi",
-        "squad": null,
-        "persistent": [],
-        "sustained": [],
-        "level": 1,
-        "notes": "Monster Core p.174",
-        "defeated": true
-      }
-    ],
-    "log": [],
-    "telegraphed": true,
-    "telegraph_text": "Alarm already sounded. Two warriors are now in the side-passage mouth. More clicks further down: the band is roused. Retreat up the gallery is open."
-  },
+  "encounter": null,
   "notes": {
-    "situation": "Session 1, scene 3. Shavi and Kelda have entered the abandoned upper workings through the adit by the upper lift-head, 11:15. Kelda reacted sharply to the crossed-tally chalk detail. Fresh goblin sign ahead. Awaiting the player's exploration activities.",
-    "next_beats": "Exploration activities, then the upper workings toward the survey shaft (about 120 ft below the lift-head). A goblin watch post sits on the route. Build it from Monster Core with a cited source, an objective, and severe threat.",
+    "situation": "Session 1, scene 3. Watch-post fight over (3 rounds). Sentry, commando and one reinforcement dead; one reinforcement fled to the band. Alarm sounded; The Band Roused clock is at 1/4. Shavi is at the junction's gallery mouth with caltrops down; Kelda is 55 ft back in the dark. 160 XP awarded.",
+    "next_beats": "Search the bodies (quickly), regroup with Kelda, then move on toward the survey shaft before the band comes. The clock ticks for each 10 minutes in the upper workings.",
     "present": "Shavi Beifong, Kelda Vornshield",
     "pending": "none"
   }

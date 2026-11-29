@@ -26,3 +26,17 @@ A clock marked **ticking** with a stated rate advances during an off-screen turn
 > **GM-ONLY**
 >
 > _(anything about this clock the player should not know)_
+
+## The Band Roused
+
+- **Segments:** 1 / 4
+- **Ticking:** no. It advances in play only.
+- **Rate:** +1 for each 10 minutes Shavi and Kelda stay in the upper workings above the survey shaft, and +1 for any loud event there (combat, a roof-fall, a shout).
+- **What it is:** the goblin band in the upper workings, alerted by the watch-post alarm and the survivor who fled.
+- **What the player can see:** clicking spreading through the rock, call after call.
+- **What happens when it fills:** the band hunts the intruders through the upper workings in force. That is a full war party, not a watch post, and it sets an encounter on the route to the shaft.
+- **What would slow or stop it:** getting into the survey shaft and out of the upper workings, going silent and hiding, or breaking contact back to the surface.
+
+> **GM-ONLY**
+>
+> Started at 1 because the survivor reached the band (oracle "no, and"). The band is organised far past goblin capacity (CANON row 25). Something is keeping its schedule.
