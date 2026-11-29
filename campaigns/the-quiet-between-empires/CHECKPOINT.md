@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **024** descending the survey shaft; challenged through the vent at the fourth landing
-- Rendered at: 2026-11-29T07:49:01Z
+- Checkpoint: **025** Sigrun at the vent: report to Dagmar at shift's end; find Orik
+- Rendered at: 2026-11-29T07:53:44Z
 - Session: 1 (in progress)
 - Party level 1, 160 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,9 +12,9 @@
 ## Scene
 
 - **Where:** Kelda's survey shaft, fourth landing (about 240 ft down), beside a bricked ventilation crosscut to a worked level
-- **When:** 18 Arodus -1000 AR, 12:03
+- **When:** 18 Arodus -1000 AR, 12:08
 
-Session 1, scene 4. In the survey shaft at the fourth landing (~240 ft down). A dwarven voice from the worked level beyond a bricked vent has challenged them; Dagmar's people have heard something. The Band Roused clock is at 3/4 but frozen while they're below the upper workings. The goblin ladder is probably intact.
+Session 1, scene 4. Fourth landing of the survey shaft. Sigrun Truehammer (foreman, Orik's crew boss) let them go on; she will report to Dagmar at shift's end and asked them to look for Orik. Continuing down.
 
 ## Party
 

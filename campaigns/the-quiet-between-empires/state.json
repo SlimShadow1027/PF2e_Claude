@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-11-29T07:49:01Z",
+  "updated_at": "2026-11-29T07:53:44Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 1,
   "scene_count": 4,
-  "checkpoint_counter": 24,
+  "checkpoint_counter": 25,
   "last_checkpoint": {
-    "id": "024",
-    "name": "descending the survey shaft; challenged through the vent at the fourth landing",
-    "at": "2026-11-29T07:49:01Z",
-    "slug": "descending-the-survey-shaft-challenged-through-the-vent-at-t"
+    "id": "025",
+    "name": "Sigrun at the vent: report to Dagmar at shift's end; find Orik",
+    "at": "2026-11-29T07:53:44Z",
+    "slug": "sigrun-at-the-vent-report-to-dagmar-at-shift-s-end-find-orik"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 18,
-    "minute_of_day": 723,
-    "elapsed_minutes": 243
+    "minute_of_day": 728,
+    "elapsed_minutes": 248
   },
   "location": "Kelda's survey shaft, fourth landing (about 240 ft down), beside a bricked ventilation crosscut to a worked level",
   "party": {
@@ -225,7 +225,7 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 1, scene 4. In the survey shaft at the fourth landing (~240 ft down). A dwarven voice from the worked level beyond a bricked vent has challenged them; Dagmar's people have heard something. The Band Roused clock is at 3/4 but frozen while they're below the upper workings. The goblin ladder is probably intact.",
+    "situation": "Session 1, scene 4. Fourth landing of the survey shaft. Sigrun Truehammer (foreman, Orik's crew boss) let them go on; she will report to Dagmar at shift's end and asked them to look for Orik. Continuing down.",
     "next_beats": "Answer, ignore or bluff the voice at the vent. Then continue down to the bottom: the survey gallery and the seal of the deep cut.",
     "present": "Shavi Beifong, Kelda Vornshield",
     "pending": "none"

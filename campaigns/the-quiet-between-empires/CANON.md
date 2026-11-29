@@ -80,6 +80,9 @@ contradicted but also are not treated as something the character has heard.
 | 64 | 18 Arodus -1000 AR | Shavi tried to weaken the goblin ladder so it would fail under more than one Small creature. The cuts went into the wrong strands, and the ladder will probably hold (Crafting failure). The tripwire was reset behind them. | session 1, scene 4 | known |
 | 65 | 18 Arodus -1000 AR | Shavi and Kelda descended the survey shaft on Stepping Stones disks, one 10-ft run at a time, without using the goblin ladder. | session 1, scene 4 | known |
 | 66 | 18 Arodus -1000 AR | At the fourth landing (about 240 ft down), a bricked ventilation crosscut connects the shaft to a worked level. The descent was heard through it (Stealth failure), and a dwarven voice called a challenge through the brick. | session 1, scene 4 | known |
+| 67 | 18 Arodus -1000 AR | The voice at the vent was **Sigrun Truehammer**, a dwarf foreman on the worked level beside the fourth landing. Orik Hammerfast was on her crew. | session 1, scene 4 (name rolled on Dwarf Names) | known |
+| 68 | 18 Arodus -1000 AR | Kelda named herself to Sigrun. Sigrun's terms: she will not raise a hue now, but she will report the old shaft being used to Dagmar **at shift's end (evening)**. She asked them to look for Orik, and for any sign of him, if they go deep. | session 1, scene 4 (oracle reaction: indifferent) | known |
+| 69 | 18 Arodus -1000 AR | Sigrun did not know the survey shaft was rigged by goblins. When she heard it, she said she would tell Dagmar that too. | session 1, scene 4 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
