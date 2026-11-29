@@ -77,6 +77,9 @@ contradicted but also are not treated as something the character has heard.
 | 61 | 18 Arodus -1000 AR | The goblin commando's necklace is strung with old dwarven teeth, brown with age. Several are drilled and threaded with fine clan-ring wire in an old style. Kelda looked at it and said only, "Old. Older than this mine's abandonment." | session 1, scene 3 | known |
 | 62 | 18 Arodus -1000 AR | **Kelda's "unused" survey shaft is in use.** Its head has been rigged by goblins: a crude knotted-rope ladder of hide and hemp, iron pegs hammered into the old rung-holes, grease-smears from many hands, and fresh shift-tallies scratched into the collar timber. | session 1, scene 4 (oracle: scene altered) | known |
 | 63 | 18 Arodus -1000 AR | A tripwire strung with tin across the last ten feet of approach to the shaft head was spotted and stepped over (Search, critical success). Beside the shaft collar is one chalk arrow pointing down, in the **old crossed-tally form**. | session 1, scene 4 | known |
+| 64 | 18 Arodus -1000 AR | Shavi tried to weaken the goblin ladder so it would fail under more than one Small creature. The cuts went into the wrong strands, and the ladder will probably hold (Crafting failure). The tripwire was reset behind them. | session 1, scene 4 | known |
+| 65 | 18 Arodus -1000 AR | Shavi and Kelda descended the survey shaft on Stepping Stones disks, one 10-ft run at a time, without using the goblin ladder. | session 1, scene 4 | known |
+| 66 | 18 Arodus -1000 AR | At the fourth landing (about 240 ft down), a bricked ventilation crosscut connects the shaft to a worked level. The descent was heard through it (Stealth failure), and a dwarven voice called a challenge through the brick. | session 1, scene 4 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
