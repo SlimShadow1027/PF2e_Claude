@@ -83,6 +83,9 @@ contradicted but also are not treated as something the character has heard.
 | 67 | 18 Arodus -1000 AR | The voice at the vent was **Sigrun Truehammer**, a dwarf foreman on the worked level beside the fourth landing. Orik Hammerfast was on her crew. | session 1, scene 4 (name rolled on Dwarf Names) | known |
 | 68 | 18 Arodus -1000 AR | Kelda named herself to Sigrun. Sigrun's terms: she will not raise a hue now, but she will report the old shaft being used to Dagmar **at shift's end (evening)**. She asked them to look for Orik, and for any sign of him, if they go deep. | session 1, scene 4 (oracle reaction: indifferent) | known |
 | 69 | 18 Arodus -1000 AR | Sigrun did not know the survey shaft was rigged by goblins. When she heard it, she said she would tell Dagmar that too. | session 1, scene 4 | known |
+| 70 | 18 Arodus -1000 AR | Kelda says the crossed-tally form (four uprights and a slant) is how **survey crews of her day, her own crews,** marked their headings. She says nobody who marked that way is alive except her, and that she has not been down here in centuries. | session 1, scene 4, Kelda at the landing | known |
+| 71 | 18 Arodus -1000 AR | Kelda dates the clan-ring wire on the necklace teeth to three or four centuries ago. She guesses the teeth came from "the dead of the dig," of whom she says there were a great many. | session 1, scene 4, Kelda | known |
+| 72 | 18 Arodus -1000 AR | On the way to the shaft, one gallery in the upper workings was **two paces longer** than Kelda's survey records. She says she does not make two-pace errors. | session 1, scene 4, Kelda | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

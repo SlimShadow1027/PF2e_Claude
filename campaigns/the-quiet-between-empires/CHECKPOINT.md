@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **025** Sigrun at the vent: report to Dagmar at shift's end; find Orik
-- Rendered at: 2026-11-29T07:53:44Z
+- Checkpoint: **026** refocus at the fourth landing; Kelda on the chalk, the teeth, the two paces
+- Rendered at: 2026-11-29T19:35:15Z
 - Session: 1 (in progress)
 - Party level 1, 160 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,7 +12,7 @@
 ## Scene
 
 - **Where:** Kelda's survey shaft, fourth landing (about 240 ft down), beside a bricked ventilation crosscut to a worked level
-- **When:** 18 Arodus -1000 AR, 12:08
+- **When:** 18 Arodus -1000 AR, 12:18
 
 Session 1, scene 4. Fourth landing of the survey shaft. Sigrun Truehammer (foreman, Orik's crew boss) let them go on; she will report to Dagmar at shift's end and asked them to look for Orik. Continuing down.
 
@@ -21,7 +21,7 @@ Session 1, scene 4. Fourth landing of the survey shaft. Sigrun Truehammer (forem
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 31/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 | — |
+| Shavi Beifong | 31/31 | 18 | +9 | +6 | +4 | +6 | 0 | 1/1 (refocused) | — |
 
 ## Money and carried items
 
