@@ -74,6 +74,9 @@ contradicted but also are not treated as something the character has heard.
 | 58 | 18 Arodus -1000 AR | Shavi killed the watch-post sentry with an infused earth blast. The goblin leader then double-yanked the alarm cord, and answering clicks came back up the side passage. | session 1, scene 3, round 1 | known |
 | 59 | 18 Arodus -1000 AR | Shavi killed the watch-post leader with a thrown earth blast (Hero Point reroll). Two more goblins came up the side passage in answer to the alarm, with more sounding further down. | session 1, scene 3, rounds 2-3 | known |
 | 60 | 18 Arodus -1000 AR | Shavi killed a third goblin at the watch post. The fourth fled down the side passage toward the band, which is now roused. | session 1, scene 3, round 3 | known |
+| 61 | 18 Arodus -1000 AR | The goblin commando's necklace is strung with old dwarven teeth, brown with age. Several are drilled and threaded with fine clan-ring wire in an old style. Kelda looked at it and said only, "Old. Older than this mine's abandonment." | session 1, scene 3 | known |
+| 62 | 18 Arodus -1000 AR | **Kelda's "unused" survey shaft is in use.** Its head has been rigged by goblins: a crude knotted-rope ladder of hide and hemp, iron pegs hammered into the old rung-holes, grease-smears from many hands, and fresh shift-tallies scratched into the collar timber. | session 1, scene 4 (oracle: scene altered) | known |
+| 63 | 18 Arodus -1000 AR | A tripwire strung with tin across the last ten feet of approach to the shaft head was spotted and stepped over (Search, critical success). Beside the shaft collar is one chalk arrow pointing down, in the **old crossed-tally form**. | session 1, scene 4 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

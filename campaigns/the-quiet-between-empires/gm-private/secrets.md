@@ -69,3 +69,8 @@ Mushfens framing survives: no low water, no thaw, no causeways.
 - If a goblin flees down the side passage, the same result follows on a 2-round delay.
 - Commando tactic: reach 10 ft and trips with the horsechopper. It hangs back by the fire and lets the warrior run.
 - **Played R1:** the oracle ("does the commando go for the cord?", likely) came up **yes, and**. It double-yanked the cord, an urgent signal, so the reinforcement delay drops from 3 rounds to **2 rounds**: 2 Goblin Warriors arrive at the start of round 3. The commando holds the passage mouth.
+
+## The survey shaft (session 1, scene 4)
+
+- Oracle scene check came up **altered**, so the "nobody uses it" assumption is wrong. The band uses Kelda's shaft as its route between the deep and the upper workings. This is why the goblins are organised: their orders and their schedule come *up the shaft*.
+- The crossed-tally chalk arrow (seed 1) is here too. Whatever marks the labyrinth also marks this route.

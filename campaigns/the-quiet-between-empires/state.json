@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-11-29T05:05:11Z",
+  "updated_at": "2026-11-29T07:42:36Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 1,
-  "scene_count": 3,
-  "checkpoint_counter": 22,
+  "scene_count": 4,
+  "checkpoint_counter": 23,
   "last_checkpoint": {
-    "id": "022",
-    "name": "watch post over: three goblins dead, one fled; the band is roused",
-    "at": "2026-11-29T05:05:11Z",
-    "slug": "watch-post-over-three-goblins-dead-one-fled-the-band-is-rous"
+    "id": "023",
+    "name": "at the survey shaft head: the shaft is in goblin use",
+    "at": "2026-11-29T07:42:36Z",
+    "slug": "at-the-survey-shaft-head-the-shaft-is-in-goblin-use"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 18,
-    "minute_of_day": 686,
-    "elapsed_minutes": 206
+    "minute_of_day": 703,
+    "elapsed_minutes": 223
   },
-  "location": "the upper workings of The Long Quiet, just inside the adit by the abandoned upper lift-head",
+  "location": "head of Kelda's survey shaft, upper workings of The Long Quiet (about 120 ft below the upper lift-head)",
   "party": {
     "level": 1,
     "xp": 160,
@@ -185,15 +185,31 @@
           "kind": "gear",
           "charges": null,
           "level": 0
+        },
+        {
+          "name": "Caltrops",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Necklace of dwarven teeth (from the goblin commando)",
+          "qty": 1,
+          "bulk": "-",
+          "kind": "gear",
+          "charges": null,
+          "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Gravity Weapon active (~7 rounds / under a minute left). Kinetic aura active. Focus 0, Hero Points 0."
+      "notes": "Kinetic aura active. Gravity Weapon expired. Focus 0/1, Hero Points 0."
     }
   },
   "clocks": {
     "The Band Roused": {
-      "filled": 1,
+      "filled": 2,
       "segments": 4,
       "ticking": false,
       "rate": null,
