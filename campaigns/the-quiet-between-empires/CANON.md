@@ -88,6 +88,9 @@ contradicted but also are not treated as something the character has heard.
 | 72 | 18 Arodus -1000 AR | On the way to the shaft, one gallery in the upper workings was **two paces longer** than Kelda's survey records. She says she does not make two-pace errors. | session 1, scene 4, Kelda | known |
 | 73 | 18 Arodus -1000 AR | The survey shaft bottoms out where Kelda said it would, in a narrow survey gallery. Beside it stands **the seal of the deep cut**: a round stone plug about eight feet across, mortared into a dressed frame and cut with Vornshield clan marks. It is intact. | session 1, scene 5 (oracle: as expected) | known |
 | 74 | 18 Arodus -1000 AR | The goblin ladder ends at the shaft bottom. Many small clawed tracks lead away from the seal, **east along the survey gallery**, toward where the lowest worked level's east heading should lie. | session 1, scene 5 | known |
+| 75 | 18 Arodus -1000 AR | Before Kelda could make the sign, **Orik Hammerfast** came out of the dark from the east along the goblin path. He was alive and walking. His wrists were bound with goblin cord, the end chewed through. He was counting paces aloud. | session 1, scene 5 (oracle: scene interrupted; Dungeon Encounters: "a prisoner, and a reason to doubt them") | known |
+| 76 | 18 Arodus -1000 AR | The reasons to doubt Orik: his count was **thirty thousand, four hundred and some**, the same number Thrain keeps. He does not look starved after three weeks gone. He asked if it was still the same shift. | session 1, scene 5 | known |
+| 77 | 18 Arodus -1000 AR | The seal of the deep cut was **not opened** in session 1. | session 1, scene 5 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

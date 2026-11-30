@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **027** shaft bottom: the seal of the deep cut, intact; goblin tracks east
-- Rendered at: 2026-11-30T02:21:54Z
-- Session: 1 (in progress)
-- Party level 1, 160 XP
+- Checkpoint: **028** session 1: The Long Quiet
+- Rendered at: 2026-11-30T02:26:41Z
+- Session: 1 (not in session)
+- Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
 - **Where:** bottom of Kelda's survey shaft: the survey gallery beside the seal of the deep cut (about 500 ft below the shaft head)
-- **When:** 18 Arodus -1000 AR, 12:50
+- **When:** 18 Arodus -1000 AR, 12:52
 
-Session 1, scene 5. Bottom of the survey shaft, 12:50. The seal of the deep cut is intact. Goblin tracks lead east along the survey gallery, toward the impossible gallery. Kelda knows the sign that opens the seal.
+Session 1 ended. Bottom of the survey shaft, 12:52 on 18 Arodus. Kelda was about to open the seal of the deep cut when Orik Hammerfast walked out of the dark from the east: bound with chewed goblin cord, counting paces (his count matches Thrain's), asking if it's still the same shift.
 
 ## Party
 
@@ -36,11 +36,12 @@ Session 1, scene 5. Bottom of the survey shaft, 12:50. The seal of the deep cut 
 
 ## Quests
 
-- **Kelda's descent** — active · next lead: Talk to Thrain Deepdelve (sister's house, lower terraces) or Dagmar Stonewell (main lift barricade), or go straight up into the abandoned upper workings to Kelda's survey shaft
+- **Kelda's descent** — active · next lead: Open the seal of the deep cut (Kelda knows the sign). The goblin path east leads toward the impossible gallery.
+- **Orik Hammerfast** — active · next lead: Found alive by the seal, 18 Arodus 12:52, counting. Get him to safety and back to Sigrun or Thrain, and find out why the goblins were taking him up the shaft.
 
 ## Next likely beats
 
-Open the seal (Kelda's sign), or follow the goblin tracks east toward the impossible gallery and Orik. Shift's end, when Dagmar learns of them, is about 18:00.
+Open session 2 on Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4.
 
 ---
 

@@ -79,3 +79,9 @@ Mushfens framing survives: no low water, no thaw, no causeways.
 
 - The plug is intact, but **a hairline crack runs through the mortar on its lower left quadrant, and the air breathes through it**, in and out, very slowly. Shavi's Search failed, so it was not noticed. It is findable on a later Search or Seek, DC 15.
 - The goblins do not use the seal. Their route runs east along the survey gallery to the **impossible gallery**, which connects to the reshaped deep from its far side. Dagmar's boards close only the mine-side mouth.
+
+## Orik Hammerfast (session 1 close)
+
+- **He is really Orik.** He was held three weeks in the reshaped deep, and time there slipped for him. He believes only hours have passed. He was not fed and did not starve.
+- **The goblins were taking him up the survey shaft** on the band's orders, meaning orders from below. He slipped them on the survey gallery. *Why* he was being sent up is deliberately **undecided**. Decide it at session 2 prep, consistent with the entity as author (CANON row 11). The count matching Thrain's is not a coincidence. The two men's counts are one count.
+- Standing obligation (ROSTER): Orik is a second route to what happened in the impossible gallery, independent of Kelda.
