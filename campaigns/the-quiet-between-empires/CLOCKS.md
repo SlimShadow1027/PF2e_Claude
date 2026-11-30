@@ -29,7 +29,7 @@ A clock marked **ticking** with a stated rate advances during an off-screen turn
 
 ## The Band Roused
 
-- **Segments:** 1 / 4
+- **Segments:** 3 / 4 (canonical value in `state.json`)
 - **Ticking:** no. It advances in play only.
 - **Rate:** +1 for each 10 minutes Shavi and Kelda stay in the upper workings above the survey shaft, and +1 for any loud event there (combat, a roof-fall, a shout).
 - **What it is:** the goblin band in the upper workings, alerted by the watch-post alarm and the survivor who fled.

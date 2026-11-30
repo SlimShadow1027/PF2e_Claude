@@ -69,7 +69,7 @@ penalty applies.
 | Deception | U | +1 | |
 | Diplomacy | U | +1 | |
 | Intimidation | T | +4 | |
-| Medicine | T | +4 | Treat Wounds needs a healer's toolkit — not carried |
+| Medicine | T | +4 | Treat Wounds needs a healer's toolkit — carrying Kelda's, on loan |
 | Nature | T | +4 | |
 | Occultism | U | +0 | |
 | Performance | U | +1 | |
