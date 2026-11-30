@@ -96,6 +96,8 @@ contradicted but also are not treated as something the character has heard.
 | 80 | 18 Arodus -1000 AR | The two goblins who lost Orik, a commando and a warrior, are searching the survey gallery east of the seal for him. They want him back alive. | off-screen turn 001 (rolled, Q3) | GM-side truth |
 | 81 | 18 Arodus -1000 AR | At about 18:00, on Sigrun's report, Dagmar will post two guards at the fourth-landing vent with orders to stop and hold anyone coming up the shaft. She will send no one into the upper workings. | off-screen turn 001 (rolled, Q2) | GM-side truth |
 | 82 | 18 Arodus -1000 AR | By mid-afternoon Thrain will go to the main-lift barricade and wait there, counting aloud, asking to be let down. He will be refused. He says the count is "getting close." | off-screen turn 001 (rolled, Q4) | GM-side truth |
+| 83 | 18 Arodus -1000 AR | Orik Hammerfast has no lamp. On seeing Kelda's raised hand at the seal he stopped counting for one breath, the first break in the count Shavi has heard, and asked her, "Which way's the heading, survey-mistress?" Then he picked the count up where he left it. | session 2, scene 1 | known |
+| 84 | 18 Arodus -1000 AR | Kelda says nobody has called her "survey-mistress" in three hundred years. She asked Shavi to ask Orik who taught him the word, because she would rather not. | session 2, scene 1, Kelda | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
