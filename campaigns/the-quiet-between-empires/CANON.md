@@ -91,6 +91,11 @@ contradicted but also are not treated as something the character has heard.
 | 75 | 18 Arodus -1000 AR | Before Kelda could make the sign, **Orik Hammerfast** came out of the dark from the east along the goblin path. He was alive and walking. His wrists were bound with goblin cord, the end chewed through. He was counting paces aloud. | session 1, scene 5 (oracle: scene interrupted; Dungeon Encounters: "a prisoner, and a reason to doubt them") | known |
 | 76 | 18 Arodus -1000 AR | The reasons to doubt Orik: his count was **thirty thousand, four hundred and some**, the same number Thrain keeps. He does not look starved after three weeks gone. He asked if it was still the same shift. | session 1, scene 5 | known |
 | 77 | 18 Arodus -1000 AR | The seal of the deep cut was **not opened** in session 1. | session 1, scene 5 | known |
+| 78 | 18 Arodus -1000 AR | The goblins were taking Orik Hammerfast up the survey shaft to deliver him **to Kelda**, on orders from below. They called her "the old one." Orik is genuinely Orik and does not know why. | off-screen turn 001 (rolled, Q1) | GM-side truth |
+| 79 | 18 Arodus -1000 AR | Orik's and Thrain's count is one count: the length, in paces, of the survey line Kelda ran in c. -1350 AR from the mine to the breach. The line's total chainage is recorded in her own notes. The remaining paces are not yet set. | off-screen turn 001 (Q1) | GM-side truth |
+| 80 | 18 Arodus -1000 AR | The two goblins who lost Orik, a commando and a warrior, are searching the survey gallery east of the seal for him. They want him back alive. | off-screen turn 001 (rolled, Q3) | GM-side truth |
+| 81 | 18 Arodus -1000 AR | At about 18:00, on Sigrun's report, Dagmar will post two guards at the fourth-landing vent with orders to stop and hold anyone coming up the shaft. She will send no one into the upper workings. | off-screen turn 001 (rolled, Q2) | GM-side truth |
+| 82 | 18 Arodus -1000 AR | By mid-afternoon Thrain will go to the main-lift barricade and wait there, counting aloud, asking to be let down. He will be refused. He says the count is "getting close." | off-screen turn 001 (rolled, Q4) | GM-side truth |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

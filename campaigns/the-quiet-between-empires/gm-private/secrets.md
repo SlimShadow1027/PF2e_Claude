@@ -85,3 +85,9 @@ Mushfens framing survives: no low water, no thaw, no causeways.
 - **He is really Orik.** He was held three weeks in the reshaped deep, and time there slipped for him. He believes only hours have passed. He was not fed and did not starve.
 - **The goblins were taking him up the survey shaft** on the band's orders, meaning orders from below. He slipped them on the survey gallery. *Why* he was being sent up is deliberately **undecided**. Decide it at session 2 prep, consistent with the entity as author (CANON row 11). The count matching Thrain's is not a coincidence. The two men's counts are one count.
 - Standing obligation (ROSTER): Orik is a second route to what happened in the impossible gallery, independent of Kelda.
+
+### Orik — decided at off-screen turn 001
+
+Q1 rolled **3**, so Orik is **an invitation to Kelda**. The count is the pace-length of her c. -1350
+survey line to the breach, and its total is in her notes. The remaining paces are rolled when she
+first checks. See `prep/001-2026-11-30.md` and CANON rows 78–79.
