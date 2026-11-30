@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **031** Orik calls Kelda survey-mistress
-- Rendered at: 2026-11-30T03:31:17Z
+- Checkpoint: **032** Orik loses the count; clicking from the east
+- Rendered at: 2026-11-30T18:21:08Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**

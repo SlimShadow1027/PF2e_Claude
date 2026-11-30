@@ -98,6 +98,9 @@ contradicted but also are not treated as something the character has heard.
 | 82 | 18 Arodus -1000 AR | By mid-afternoon Thrain will go to the main-lift barricade and wait there, counting aloud, asking to be let down. He will be refused. He says the count is "getting close." | off-screen turn 001 (rolled, Q4) | GM-side truth |
 | 83 | 18 Arodus -1000 AR | Orik Hammerfast has no lamp. On seeing Kelda's raised hand at the seal he stopped counting for one breath, the first break in the count Shavi has heard, and asked her, "Which way's the heading, survey-mistress?" Then he picked the count up where he left it. | session 2, scene 1 | known |
 | 84 | 18 Arodus -1000 AR | Kelda says nobody has called her "survey-mistress" in three hundred years. She asked Shavi to ask Orik who taught him the word, because she would rather not. | session 2, scene 1, Kelda | known |
+| 85 | 18 Arodus -1000 AR | Asked who taught him the word "survey-mistress," Orik could not say. He does not remember saying it, and he looked at Kelda as a stranger. | session 2, scene 1 (oracle: no, and) | known |
+| 86 | 18 Arodus -1000 AR | In stopping to answer, Orik **lost his place in the count** for the first time and panicked, shouting for the number. The last number Shavi heard him say was **four hundred and sixty-three** (thirty thousand, four hundred and sixty-three). | session 2, scene 1 (oracle: no, and) | known |
+| 87 | 18 Arodus -1000 AR | Orik's shouting carried east along the survey gallery. Paired stone clicks answered from the east, close. | session 2, scene 1 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
