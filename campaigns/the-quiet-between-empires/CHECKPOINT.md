@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **026** refocus at the fourth landing; Kelda on the chalk, the teeth, the two paces
-- Rendered at: 2026-11-29T19:35:15Z
+- Checkpoint: **027** shaft bottom: the seal of the deep cut, intact; goblin tracks east
+- Rendered at: 2026-11-30T02:21:54Z
 - Session: 1 (in progress)
 - Party level 1, 160 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** Kelda's survey shaft, fourth landing (about 240 ft down), beside a bricked ventilation crosscut to a worked level
-- **When:** 18 Arodus -1000 AR, 12:18
+- **Where:** bottom of Kelda's survey shaft: the survey gallery beside the seal of the deep cut (about 500 ft below the shaft head)
+- **When:** 18 Arodus -1000 AR, 12:50
 
-Session 1, scene 4. Fourth landing of the survey shaft. Sigrun Truehammer (foreman, Orik's crew boss) let them go on; she will report to Dagmar at shift's end and asked them to look for Orik. Continuing down.
+Session 1, scene 5. Bottom of the survey shaft, 12:50. The seal of the deep cut is intact. Goblin tracks lead east along the survey gallery, toward the impossible gallery. Kelda knows the sign that opens the seal.
 
 ## Party
 
@@ -40,7 +40,7 @@ Session 1, scene 4. Fourth landing of the survey shaft. Sigrun Truehammer (forem
 
 ## Next likely beats
 
-Answer, ignore or bluff the voice at the vent. Then continue down to the bottom: the survey gallery and the seal of the deep cut.
+Open the seal (Kelda's sign), or follow the goblin tracks east toward the impossible gallery and Orik. Shift's end, when Dagmar learns of them, is about 18:00.
 
 ---
 

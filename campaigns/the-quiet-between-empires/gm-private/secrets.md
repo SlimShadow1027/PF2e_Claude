@@ -74,3 +74,8 @@ Mushfens framing survives: no low water, no thaw, no causeways.
 
 - Oracle scene check came up **altered**, so the "nobody uses it" assumption is wrong. The band uses Kelda's shaft as its route between the deep and the upper workings. This is why the goblins are organised: their orders and their schedule come *up the shaft*.
 - The crossed-tally chalk arrow (seed 1) is here too. Whatever marks the labyrinth also marks this route.
+
+## The seal (session 1, scene 5)
+
+- The plug is intact, but **a hairline crack runs through the mortar on its lower left quadrant, and the air breathes through it**, in and out, very slowly. Shavi's Search failed, so it was not noticed. It is findable on a later Search or Seek, DC 15.
+- The goblins do not use the seal. Their route runs east along the survey gallery to the **impossible gallery**, which connects to the reshaped deep from its far side. Dagmar's boards close only the mine-side mouth.

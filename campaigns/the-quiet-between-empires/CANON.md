@@ -86,6 +86,8 @@ contradicted but also are not treated as something the character has heard.
 | 70 | 18 Arodus -1000 AR | Kelda says the crossed-tally form (four uprights and a slant) is how **survey crews of her day, her own crews,** marked their headings. She says nobody who marked that way is alive except her, and that she has not been down here in centuries. | session 1, scene 4, Kelda at the landing | known |
 | 71 | 18 Arodus -1000 AR | Kelda dates the clan-ring wire on the necklace teeth to three or four centuries ago. She guesses the teeth came from "the dead of the dig," of whom she says there were a great many. | session 1, scene 4, Kelda | known |
 | 72 | 18 Arodus -1000 AR | On the way to the shaft, one gallery in the upper workings was **two paces longer** than Kelda's survey records. She says she does not make two-pace errors. | session 1, scene 4, Kelda | known |
+| 73 | 18 Arodus -1000 AR | The survey shaft bottoms out where Kelda said it would, in a narrow survey gallery. Beside it stands **the seal of the deep cut**: a round stone plug about eight feet across, mortared into a dressed frame and cut with Vornshield clan marks. It is intact. | session 1, scene 5 (oracle: as expected) | known |
+| 74 | 18 Arodus -1000 AR | The goblin ladder ends at the shaft bottom. Many small clawed tracks lead away from the seal, **east along the survey gallery**, toward where the lowest worked level's east heading should lie. | session 1, scene 5 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
