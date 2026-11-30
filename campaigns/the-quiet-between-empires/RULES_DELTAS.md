@@ -25,6 +25,7 @@ Each of these is a published GM Core variant. `off` unless the player said yes.
 | Gradual Attribute Boosts | **on** | Boosts spread across levels instead of in lumps | neutral |
 | Stamina | off | A stamina pool with easy between-encounter recovery | much easier attrition |
 | Mythic / Mythic Callings | **on from level 2 or 3** — Calling + Rewrite Fate, 3 points/session; mythic monster templates from the same point | Mythic destinies and mythic points | large power spike |
+| Advancement | **milestone** — levels at story milestones (next: the end of session 2); XP is still tallied as a record but does not trigger levels | GM Core variant: milestone advancement | neutral — pacing, not power |
 | Elite / Weak adjustments | **on** — Elite on significant enemies | ±2 to most numbers, ±HP by level | direct difficulty dial |
 
 ## Solo and small-table levers
@@ -244,3 +245,4 @@ change and not a math change.
 | 2026-10-12 | 18 Arodus -1000 AR | Underground Lore granted as a bonus Lore (homebrew); Warfare Lore dropped. Gloomseer taken with its Nidalese prerequisite open | player |
 | 2026-10-12 | 18 Arodus -1000 AR | Gloomseer's Nidalese prerequisite waived; Hunt Prey via the Versatile Action keeps Monster Hunter's Recall Knowledge; standalone skill actions on the Versatile Action left open | player |
 | 2026-10-13 | 18 Arodus -1000 AR | Standalone skill actions (Recall Knowledge included) confirmed excluded from the Versatile Action; the Monster Hunter check inside Hunt Prey still allowed | player, session 1 open |
+| 2026-11-30 | 18 Arodus -1000 AR | Advancement switched from XP to **milestone**; level 2 is expected at the end of session 2. XP is still tallied as a record | player, at the close of session 1 |

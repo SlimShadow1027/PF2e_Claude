@@ -8,7 +8,7 @@
 - **Start date:** 18 Arodus -1000 AR (late summer)
 - **Shape:** sandbox — a region, some factions, no predetermined plot
 - **Expected level range:** 1–10
-- **Advancement:** fast — levels roughly every two sessions
+- **Advancement:** milestone, roughly every two sessions (switched from XP 2026-11-30). Level 2 is expected at the end of session 2
 - **Genre:** exploration and hexcrawl × dungeon crawl
 - **Tone:** grounded — competence matters, consequences stick
 - **Lethality:** death is on the table if the player pushes a bad situation

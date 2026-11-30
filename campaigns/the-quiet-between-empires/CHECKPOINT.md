@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **028** session 1: The Long Quiet
-- Rendered at: 2026-11-30T02:26:41Z
+- Checkpoint: **029** advancement switched to milestone; level 2 at end of session 2
+- Rendered at: 2026-11-30T02:35:37Z
 - Session: 1 (not in session)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -41,7 +41,7 @@ Session 1 ended. Bottom of the survey shaft, 12:52 on 18 Arodus. Kelda was about
 
 ## Next likely beats
 
-Open session 2 on Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4.
+Open session 2 on Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2.
 
 ---
 

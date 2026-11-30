@@ -89,6 +89,8 @@ same shift. The session ended there.
   - Orik has been found alive.
 - **Canon added:** rows 22–77.
 
+- **Advancement switched to milestone** at the close of the session, at the player's request. Level 2 is expected at the end of session 2. The player agrees the dice look fair.
+
 ## What is unresolved
 
 - The seal of the deep cut is unopened. Kelda knows the sign.
