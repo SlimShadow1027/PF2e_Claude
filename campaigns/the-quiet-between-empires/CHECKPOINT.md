@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **034** Orik falls back to Kelda
-- Rendered at: 2026-12-01T13:16:58Z
+- Checkpoint: **035** searchers at the seal, round 1: warrior's arrow hits Shavi from the dark
+- Rendered at: 2026-12-01T15:51:45Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -21,7 +21,7 @@ Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 31/31 | 18 | +9 | +6 | +4 | +6 | 1 | 1/1 (refocused) | — |
+| Shavi Beifong | 25/31 | 18 | +9 | +6 | +4 | +6 | 1 | 0/1 (refocused) | — |
 
 ## Money and carried items
 
@@ -38,6 +38,23 @@ Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast 
 
 - **Kelda's descent** — active · next lead: Open the seal of the deep cut (Kelda knows the sign). The goblin path east leads toward the impossible gallery.
 - **Orik Hammerfast** — active · next lead: Found alive by the seal, 18 Arodus 12:52, counting. Get him to safety and back to Sigrun or Thrain, and find out why the goblins were taking him up the shaft.
+
+## Live encounter
+
+```
+The searchers at the seal — round 1, objective: Keep Orik: the goblins win if they drag him 60 ft east of the seal into the dark. If a goblin climbs the ladder out of sight, the band hears (The Band Roused +1).
+map: maps/survey-gallery.md
+
+   combatant              init           HP act   MAP rxn  pos   conditions
+   Goblin Warrior           25          6/6 ◇◇◇     0 yes  S2    
+→  Shavi Beifong            21        25/31 ◆◆◆     0 yes  D2    
+   Kelda Vornshield         20        13/13 ◆◆◆     0 yes  C2    
+   Goblin Commando          12        18/18 ◆◆◆     0 yes  Q2    
+   Orik Hammerfast           -          0/0 ◆◆◆     0 yes  C1    
+```
+
+This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
+initiative order, current turn, actions spent, MAP step, reactions, HP, conditions and positions.
 
 ## Next likely beats
 

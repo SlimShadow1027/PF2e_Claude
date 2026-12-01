@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-01T13:16:58Z",
+  "updated_at": "2026-12-01T15:51:45Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 2,
   "scene_count": 1,
-  "checkpoint_counter": 34,
+  "checkpoint_counter": 35,
   "last_checkpoint": {
-    "id": "034",
-    "name": "Orik falls back to Kelda",
-    "at": "2026-12-01T13:16:58Z",
-    "slug": "orik-falls-back-to-kelda"
+    "id": "035",
+    "name": "searchers at the seal, round 1: warrior's arrow hits Shavi from the dark",
+    "at": "2026-12-01T15:51:45Z",
+    "slug": "searchers-at-the-seal-round-1-warrior-s-arrow-hits-shavi-fro"
   },
   "time": {
     "calendar": "golarion",
@@ -78,7 +78,7 @@
       "kind": "pc",
       "level": 1,
       "hp": {
-        "current": 31,
+        "current": 25,
         "max": 31,
         "temp": 0
       },
@@ -94,7 +94,7 @@
       "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
-        "current": 1,
+        "current": 0,
         "max": 1,
         "refocus_available": false
       },
@@ -204,7 +204,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Kinetic aura active. Gravity Weapon expired."
+      "notes": "Kinetic aura active. Gravity Weapon active from 12:53 (1 minute = 10 rounds; first Weapon Infusion blast each round +2 status damage, house rule). Shield lowered at the start of round-1 turn."
     }
   },
   "clocks": {
@@ -227,11 +227,150 @@
       "lead": "Found alive by the seal, 18 Arodus 12:52, counting. Get him to safety and back to Sigrun or Thrain, and find out why the goblins were taking him up the shaft."
     }
   },
-  "encounter": null,
+  "encounter": {
+    "name": "The searchers at the seal",
+    "objective": "Keep Orik: the goblins win if they drag him 60 ft east of the seal into the dark. If a goblin climbs the ladder out of sight, the band hears (The Band Roused +1).",
+    "map": "survey-gallery",
+    "round": 1,
+    "turn_index": 1,
+    "started_at": "2026-12-01T15:51:02Z",
+    "combatants": [
+      {
+        "id": "warrior",
+        "name": "Goblin Warrior",
+        "side": "adversary",
+        "ref": null,
+        "initiative": 25,
+        "initiative_natural": null,
+        "hp": {
+          "current": 6,
+          "max": 6,
+          "temp": 0
+        },
+        "conditions": [],
+        "dying": 0,
+        "actions_remaining": 0,
+        "actions_spent": 3,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "S2",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": -1,
+        "notes": "Monster Core p.174. Undetected by Shavi (Stealth 25 vs DC 16, darkness); observed by Kelda (darkvision, no cover)",
+        "defeated": false
+      },
+      {
+        "id": "shavi",
+        "name": "Shavi Beifong",
+        "side": "party",
+        "ref": "shavi-beifong",
+        "initiative": 21,
+        "initiative_natural": null,
+        "hp": null,
+        "conditions": null,
+        "dying": null,
+        "actions_remaining": 3,
+        "actions_spent": 0,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "D2",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": null,
+        "notes": "",
+        "defeated": false
+      },
+      {
+        "id": "kelda",
+        "name": "Kelda Vornshield",
+        "side": "party",
+        "ref": "kelda-vornshield",
+        "initiative": 20,
+        "initiative_natural": null,
+        "hp": null,
+        "conditions": null,
+        "dying": null,
+        "actions_remaining": 3,
+        "actions_spent": 0,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "C2",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": null,
+        "notes": "",
+        "defeated": false
+      },
+      {
+        "id": "commando",
+        "name": "Goblin Commando",
+        "side": "adversary",
+        "ref": null,
+        "initiative": 12,
+        "initiative_natural": null,
+        "hp": {
+          "current": 18,
+          "max": 18,
+          "temp": 0
+        },
+        "conditions": [],
+        "dying": 0,
+        "actions_remaining": 3,
+        "actions_spent": 0,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "Q2",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": 1,
+        "notes": "Monster Core p.174. Hidden from Shavi (heard; Stealth 12 vs DC 16); observed by Kelda",
+        "defeated": false
+      },
+      {
+        "id": "orik",
+        "name": "Orik Hammerfast",
+        "side": "neutral",
+        "ref": null,
+        "initiative": null,
+        "initiative_natural": null,
+        "hp": {
+          "current": 0,
+          "max": 0,
+          "temp": 0
+        },
+        "conditions": [],
+        "dying": 0,
+        "actions_remaining": 3,
+        "actions_spent": 0,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "C1",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": null,
+        "notes": "non-combatant; the objective",
+        "defeated": false
+      }
+    ],
+    "log": [],
+    "telegraphed": true,
+    "telegraph_text": "Orik: 'They'll want me back. They were taking me up to the old one.' The goblin ladder hangs at the shaft bottom, and the band is above it."
+  },
   "notes": {
     "situation": "Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast has just walked out of the dark from the east, bound with chewed goblin cord, counting paces (his count matches Thrain's), asking if it's still the same shift. Kelda's hand is raised to make the sign at the seal.",
     "next_beats": "Play Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2. Off-screen prep: gm-private/prep/001-2026-11-30.md.",
     "present": "Shavi Beifong, Kelda Vornshield, Orik Hammerfast",
-    "pending": "Pre-contact round: Shavi has 2 actions left and asked for 3 (Gravity Weapon, Raise a Shield, Sneak). Waiting on which two. Orik is now with Kelda by the shaft bottom, whispering the count."
+    "pending": "Round 1, Shavi's turn (4 actions with the Versatile Action). Shield no longer raised. Warrior undetected by Shavi at S2 (Sneak 24 vs DC 16), observed by Kelda. Commando hidden from Shavi at Q2, observed by Kelda. Gravity Weapon active."
   }
 }
