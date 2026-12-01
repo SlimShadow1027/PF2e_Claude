@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **035** searchers at the seal, round 1: warrior's arrow hits Shavi from the dark
-- Rendered at: 2026-12-01T15:51:45Z
+- Checkpoint: **036** round 1: Shavi delays, Kelda points out the archer
+- Rendered at: 2026-12-01T18:43:27Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -47,8 +47,8 @@ map: maps/survey-gallery.md
 
    combatant              init           HP act   MAP rxn  pos   conditions
    Goblin Warrior           25          6/6 ◇◇◇     0 yes  S2    
-→  Shavi Beifong            21        25/31 ◆◆◆     0 yes  D2    
-   Kelda Vornshield         20        13/13 ◆◆◆     0 yes  C2    
+   Kelda Vornshield         20        13/13 ◆◆◇     0 yes  C2    
+→  Shavi Beifong            19        25/31 ◆◆◆     0 yes  D2    
    Goblin Commando          12        18/18 ◆◆◆     0 yes  Q2    
    Orik Hammerfast           -          0/0 ◆◆◆     0 yes  C1    
 ```
