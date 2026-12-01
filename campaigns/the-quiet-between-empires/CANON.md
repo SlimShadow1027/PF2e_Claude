@@ -105,6 +105,8 @@ contradicted but also are not treated as something the character has heard.
 | 89 | 18 Arodus -1000 AR | The survey gallery runs only a short way west past the shaft bottom and ends blind. There is no niche, side-cut or rubble near the seal or the shaft bottom to hide behind. | session 2, scene 1 (oracle: no, and) | known |
 | 90 | 18 Arodus -1000 AR | The blind west end of the survey gallery sits lower than the rest, and **blackdamp** has pooled there: a lantern lowered into it gutters. It is no place to put Kelda. | session 2, scene 1 (oracle: no, and) | known |
 | 91 | 18 Arodus -1000 AR | On Shavi's word, Orik left the seal and went back to Kelda by the shaft bottom. He keeps counting, but in a whisper. | session 2, scene 1 | known |
+| 92 | 18 Arodus -1000 AR | Two goblins came out of the dark east of the seal for Orik, a long-axe (horsechopper) bearer and an archer, and shot at Shavi from beyond the lantern light. An arrow through the hip and a critical arrow through the forearm left Shavi at 10 HP. | session 2, scene 1, rounds 1-2 | known |
+| 93 | 18 Arodus -1000 AR | Asked whether to give Orik up, Kelda said yes, at once and with relief: he is Sigrun's and the mountain's, and she would rather he were not near her. She observed that no goblin arrow had gone near Orik, that they want him whole, and that to take him they must come into the light. Orik heard this and said nothing. | session 2, scene 1 (oracle: yes, and) | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

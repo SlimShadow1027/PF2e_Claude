@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **037** round 2: warrior crits Shavi from the dark (10/31)
-- Rendered at: 2026-12-01T20:19:12Z
+- Checkpoint: **038** round 2: Kelda agrees to give Orik up
+- Rendered at: 2026-12-01T20:25:52Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
