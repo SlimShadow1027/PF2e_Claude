@@ -104,6 +104,7 @@ contradicted but also are not treated as something the character has heard.
 | 88 | 18 Arodus -1000 AR | Shavi gave Orik his last number. He took it and resumed the count under his breath from **thirty thousand, four hundred and sixty-four**, pressed to the gallery wall beside the seal. | session 2, scene 1 | known |
 | 89 | 18 Arodus -1000 AR | The survey gallery runs only a short way west past the shaft bottom and ends blind. There is no niche, side-cut or rubble near the seal or the shaft bottom to hide behind. | session 2, scene 1 (oracle: no, and) | known |
 | 90 | 18 Arodus -1000 AR | The blind west end of the survey gallery sits lower than the rest, and **blackdamp** has pooled there: a lantern lowered into it gutters. It is no place to put Kelda. | session 2, scene 1 (oracle: no, and) | known |
+| 91 | 18 Arodus -1000 AR | On Shavi's word, Orik left the seal and went back to Kelda by the shaft bottom. He keeps counting, but in a whisper. | session 2, scene 1 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

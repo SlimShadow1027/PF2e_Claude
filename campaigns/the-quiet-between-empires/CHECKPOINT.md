@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **033** no cover at the shaft bottom; blackdamp in the blind end
-- Rendered at: 2026-12-01T01:11:41Z
+- Checkpoint: **034** Orik falls back to Kelda
+- Rendered at: 2026-12-01T13:16:58Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
