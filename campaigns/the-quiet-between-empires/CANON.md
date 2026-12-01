@@ -101,6 +101,9 @@ contradicted but also are not treated as something the character has heard.
 | 85 | 18 Arodus -1000 AR | Asked who taught him the word "survey-mistress," Orik could not say. He does not remember saying it, and he looked at Kelda as a stranger. | session 2, scene 1 (oracle: no, and) | known |
 | 86 | 18 Arodus -1000 AR | In stopping to answer, Orik **lost his place in the count** for the first time and panicked, shouting for the number. The last number Shavi heard him say was **four hundred and sixty-three** (thirty thousand, four hundred and sixty-three). | session 2, scene 1 (oracle: no, and) | known |
 | 87 | 18 Arodus -1000 AR | Orik's shouting carried east along the survey gallery. Paired stone clicks answered from the east, close. | session 2, scene 1 | known |
+| 88 | 18 Arodus -1000 AR | Shavi gave Orik his last number. He took it and resumed the count under his breath from **thirty thousand, four hundred and sixty-four**, pressed to the gallery wall beside the seal. | session 2, scene 1 | known |
+| 89 | 18 Arodus -1000 AR | The survey gallery runs only a short way west past the shaft bottom and ends blind. There is no niche, side-cut or rubble near the seal or the shaft bottom to hide behind. | session 2, scene 1 (oracle: no, and) | known |
+| 90 | 18 Arodus -1000 AR | The blind west end of the survey gallery sits lower than the rest, and **blackdamp** has pooled there: a lantern lowered into it gutters. It is no place to put Kelda. | session 2, scene 1 (oracle: no, and) | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
