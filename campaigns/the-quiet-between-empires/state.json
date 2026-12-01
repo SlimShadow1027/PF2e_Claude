@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-01T18:43:27Z",
+  "updated_at": "2026-12-01T20:19:12Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 2,
   "scene_count": 1,
-  "checkpoint_counter": 36,
+  "checkpoint_counter": 37,
   "last_checkpoint": {
-    "id": "036",
-    "name": "round 1: Shavi delays, Kelda points out the archer",
-    "at": "2026-12-01T18:43:27Z",
-    "slug": "round-1-shavi-delays-kelda-points-out-the-archer"
+    "id": "037",
+    "name": "round 2: warrior crits Shavi from the dark (10/31)",
+    "at": "2026-12-01T20:19:12Z",
+    "slug": "round-2-warrior-crits-shavi-from-the-dark-10-31"
   },
   "time": {
     "calendar": "golarion",
@@ -78,7 +78,7 @@
       "kind": "pc",
       "level": 1,
       "hp": {
-        "current": 25,
+        "current": 10,
         "max": 31,
         "temp": 0
       },
@@ -231,7 +231,7 @@
     "name": "The searchers at the seal",
     "objective": "Keep Orik: the goblins win if they drag him 60 ft east of the seal into the dark. If a goblin climbs the ladder out of sight, the band hears (The Band Roused +1).",
     "map": "survey-gallery",
-    "round": 1,
+    "round": 2,
     "turn_index": 2,
     "started_at": "2026-12-01T15:51:02Z",
     "combatants": [
@@ -254,12 +254,12 @@
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "S2",
+        "position": "T1",
         "squad": null,
         "persistent": [],
         "sustained": [],
         "level": -1,
-        "notes": "Monster Core p.174. HIDDEN from Shavi at S2 (Kelda's Point Out, round 1); observed by Kelda",
+        "notes": "Monster Core p.174. HIDDEN from Shavi at T1 (Sneak failed 15 vs DC 16, round 2); observed by Kelda",
         "defeated": false
       },
       {
@@ -305,7 +305,7 @@
         "persistent": [],
         "sustained": [],
         "level": null,
-        "notes": "Delayed in round 1 (21 -> 19) to let Kelda Point Out first",
+        "notes": "Delayed in round 1 (21 -> 19). Round 1: Versatile Action on Hunt Prey (commando). Hunting: goblin commando. Shield raised until start of next turn (AC 20).",
         "defeated": false
       },
       {
@@ -322,17 +322,17 @@
         },
         "conditions": [],
         "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
+        "actions_remaining": 0,
+        "actions_spent": 3,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "Q2",
+        "position": "R1",
         "squad": null,
         "persistent": [],
         "sustained": [],
         "level": 1,
-        "notes": "Monster Core p.174. Hidden from Shavi (heard; Stealth 12 vs DC 16); observed by Kelda",
+        "notes": "Monster Core p.174. HIDDEN from Shavi at R1 (Kelda's Point Out, round 2); observed by Kelda",
         "defeated": false
       },
       {
@@ -371,6 +371,6 @@
     "situation": "Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast has just walked out of the dark from the east, bound with chewed goblin cord, counting paces (his count matches Thrain's), asking if it's still the same shift. Kelda's hand is raised to make the sign at the seal.",
     "next_beats": "Play Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2. Off-screen prep: gm-private/prep/001-2026-11-30.md.",
     "present": "Shavi Beifong, Kelda Vornshield, Orik Hammerfast",
-    "pending": "Round 1, Shavi's turn after Delay (init 19), 4 actions with the Versatile Action. Warrior HIDDEN from Shavi at S2 (75 ft) after Kelda's Point Out. Commando hidden from Shavi at Q2 (65 ft). Kelda held her last 2 actions with Orik. Gravity Weapon active."
+    "pending": "Round 2, Shavi's turn (init 19), 4 actions with the Versatile Action; shield down. Shavi 10/31 after a warrior crit. Warrior hidden at T1 (85 ft), commando hidden at R1 (75 ft), both in darkness. Hunting: commando. Gravity Weapon active. Kelda Pointed Out the commando, held 2 actions."
   }
 }
