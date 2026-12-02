@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **039** round 2: Shavi offers Orik to the goblins; parley fails, Hero Point offered
-- Rendered at: 2026-12-02T04:11:07Z
+- Checkpoint: **040** round 2: Hero Point reroll on the parley fails; paused on a readied-blast ruling
+- Rendered at: 2026-12-02T04:27:57Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -21,7 +21,7 @@ Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 10/31 | 18 | +9 | +6 | +4 | +6 | 1 | 0/1 (refocused) | — |
+| Shavi Beifong | 10/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 (refocused) | — |
 
 ## Money and carried items
 
