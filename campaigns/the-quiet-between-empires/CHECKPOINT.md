@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **047** the deep cut: Kelda refuses to go on and wants out through the warden's mine
-- Rendered at: 2026-12-02T17:14:40Z
+- Checkpoint: **048** up the shaft to the warden; Dagmar orders them held
+- Rendered at: 2026-12-02T17:47:27Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the deep cut, behind the opened seal, at the bottom of Kelda's survey shaft (about 500 ft below the shaft head)
-- **When:** 18 Arodus -1000 AR, 14:05
+- **Where:** Dagmar Stonewell's post at the main-lift barricade, lowest worked level of The Long Quiet
+- **When:** 18 Arodus -1000 AR, 15:20
 
-Session 2, scene 2. The deep cut, 14:05 on 18 Arodus. Kelda has told Shavi how Thorn Vigil died: 'mislaid'. The wall marks are a map she copied upside down. Shavi 24/31, Focus 1/1 (refocused). Shavi intends to come back for Orik later.
+Session 2, scene 3. Dagmar's post at the main-lift barricade, 15:20 on 18 Arodus. Dagmar is hostile and has ordered Shavi and Kelda held and Kelda's satchel taken. Kelda has just told her the map is of The Long Quiet. Thrain and Astrid are at the barricade; Sigrun brought them. Shavi 24/31, Focus 1/1.
 
 ## Party
 

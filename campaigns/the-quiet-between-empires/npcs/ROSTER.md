@@ -5,12 +5,13 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 
 | Name | Role | Faction | Disposition to the party | Status | Last seen (where / when) | File |
 |---|---|---|---|---|---|---|
-| Thrain Deepdelve | miner; the only one back from the impossible gallery | The Long Quiet | indifferent, frightened; spoke to Shavi | alive | Astrid's house / 18 Arodus -1000 AR | — |
-| Sigrun Truehammer | foreman on the worked level beside the shaft's fourth landing; Orik's crew boss | The Long Quiet (Dagmar's people) | indifferent | alive | through the vent, 4th landing / 18 Arodus -1000 AR | — |
+| Thrain Deepdelve | miner; the only one back from the impossible gallery | The Long Quiet | indifferent, frightened; spoke to Shavi | alive | main-lift barricade, counting / 18 Arodus -1000 AR, 15:20 | — |
+| Sigrun Truehammer | foreman on the worked level beside the shaft's fourth landing; Orik's crew boss | The Long Quiet (Dagmar's people) | indifferent; told Orik is alive and taken | alive | Dagmar's post, main lift / 18 Arodus -1000 AR, 15:20 | — |
 | Orik Hammerfast | miner; Thrain's shift-partner; returned from the impossible gallery | The Long Quiet | — (dazed; heard Shavi and Kelda agree to give him up) | alive, taken by the goblin escort east along the survey gallery | survey gallery by the seal / 18 Arodus -1000 AR, ~12:54 | — |
-| Astrid Orebound | Thrain Deepdelve's sister; householder, lower terraces | The Long Quiet | helpful (Diplomacy crit; dislikes Kelda) | alive | her house / 18 Arodus -1000 AR | — |
+| Astrid Orebound | Thrain Deepdelve's sister; householder, lower terraces | The Long Quiet | helpful (Diplomacy crit; dislikes Kelda) | alive | main-lift barricade, with Thrain / 18 Arodus -1000 AR, 15:20 | — |
 | Dolf Emberhand | keeper of Emberhand's alehouse | The Long Quiet | indifferent | alive | Emberhand's / 18 Arodus -1000 AR | — |
-| Kelda Vornshield | the Last Witness; employer; GM-run sidekick | none now (retired clan archivist) | friendly (employer; Shavi accepted her terms) | alive | Emberhand's, The Long Quiet / 18 Arodus -1000 AR | `npcs/kelda-vornshield.md` |
+| Kelda Vornshield | the Last Witness; employer; GM-run sidekick | none now (retired clan archivist) | friendly (employer; Shavi accepted her terms) | alive | Dagmar's post, main lift / 18 Arodus -1000 AR, 15:20 | `npcs/kelda-vornshield.md` |
+| Dagmar Stonewell | mine-warden of The Long Quiet | The Long Quiet | **hostile** (oracle reaction −1) | alive | her post at the main-lift barricade / 18 Arodus -1000 AR, 15:20 | — |
 
 Disposition scale: `hostile` · `unfriendly` · `wary` · `indifferent` · `friendly` ·
 `helpful` · `devoted`
@@ -23,7 +24,6 @@ People the player has heard of and not seen.
 
 | Name | What the player has heard | Who said it |
 |---|---|---|
-| Dagmar Stonewell | Mine-warden of The Long Quiet. Has closed the lowest working and barricaded the foot of the main lift; refuses leave to go below | Kelda |
 
 ## Voices in use
 
@@ -32,6 +32,8 @@ One line each so nobody starts sounding like everybody else.
 | Name | Vocabulary | Rhythm | Verbal tic |
 |---|---|---|---|
 | Dolf Emberhand | few words, all practical | slow and flat | wipes the same spot on the bar while someone else is talking |
+| Dagmar Stonewell | short, flat, procedural; a working miner's words | clipped, gives orders as statements | counts heads in any room she walks into, aloud, under her breath |
+| Sigrun Truehammer | plain and blunt | steady | taps a knuckle on stone while thinking |
 | Kelda Vornshield | long, ornamented sentences, courtly and condescending; surveyor's precision underneath | languid, theatrical, darkly funny | calls the protagonist by the wrong name — a human guide dead two centuries — and corrects herself late or not at all |
 
 
