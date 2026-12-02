@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-01T20:25:52Z",
+  "updated_at": "2026-12-02T04:11:07Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 2,
   "scene_count": 1,
-  "checkpoint_counter": 38,
+  "checkpoint_counter": 39,
   "last_checkpoint": {
-    "id": "038",
-    "name": "round 2: Kelda agrees to give Orik up",
-    "at": "2026-12-01T20:25:52Z",
-    "slug": "round-2-kelda-agrees-to-give-orik-up"
+    "id": "039",
+    "name": "round 2: Shavi offers Orik to the goblins; parley fails, Hero Point offered",
+    "at": "2026-12-02T04:11:07Z",
+    "slug": "round-2-shavi-offers-orik-to-the-goblins-parley-fails-hero-p"
   },
   "time": {
     "calendar": "golarion",
@@ -295,8 +295,8 @@
         "hp": null,
         "conditions": null,
         "dying": null,
-        "actions_remaining": 3,
-        "actions_spent": 0,
+        "actions_remaining": 0,
+        "actions_spent": 3,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
@@ -305,7 +305,7 @@
         "persistent": [],
         "sustained": [],
         "level": null,
-        "notes": "Delayed in round 1 (21 -> 19). Round 1: Versatile Action on Hunt Prey (commando). Hunting: goblin commando. Shield raised until start of next turn (AC 20).",
+        "notes": "Delayed in round 1 (21 -> 19). Hunting: goblin commando. Round 2: Diplomacy parley (failed 6 vs DC 13; Hero Point reroll offered), Raise a Shield via the Versatile Action (AC 20 until start of next turn), READIED: one-action Elemental Blast when a goblin attacks (MAP 0; Gravity Weapon applies if infused, first Strike this round).",
         "defeated": false
       },
       {
@@ -371,6 +371,6 @@
     "situation": "Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast has just walked out of the dark from the east, bound with chewed goblin cord, counting paces (his count matches Thrain's), asking if it's still the same shift. Kelda's hand is raised to make the sign at the seal.",
     "next_beats": "Play Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2. Off-screen prep: gm-private/prep/001-2026-11-30.md.",
     "present": "Shavi Beifong, Kelda Vornshield, Orik Hammerfast",
-    "pending": "Round 2, Shavi's turn (init 19), 4 actions; shield down; 10/31 HP. Kelda agreed to give Orik up (oracle yes-and): the goblins won't shoot along a line through Orik and must come into the light to take him. Awaiting the player's choice."
+    "pending": "Round 2, end of Shavi's turn. Diplomacy parley failed (6 vs 13); Hero Point reroll offered to the player before the goblins respond. Shield raised; readied blast on a goblin attack. Orik told to stand and come behind Shavi (moves on his turn)."
   }
 }
