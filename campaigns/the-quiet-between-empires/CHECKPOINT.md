@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **045** the deep cut: Kelda tells how Thorn Vigil was mislaid
-- Rendered at: 2026-12-02T16:49:35Z
+- Checkpoint: **046** the deep cut: Shavi refocuses while Kelda talks
+- Rendered at: 2026-12-02T16:50:18Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,7 +12,7 @@
 ## Scene
 
 - **Where:** the deep cut, behind the opened seal, at the bottom of Kelda's survey shaft (about 500 ft below the shaft head)
-- **When:** 18 Arodus -1000 AR, 13:55
+- **When:** 18 Arodus -1000 AR, 14:05
 
 Session 2, scene 2. The deep cut, 14:05 on 18 Arodus. Kelda has told Shavi how Thorn Vigil died: 'mislaid'. The wall marks are a map she copied upside down. Shavi 24/31, Focus 1/1 (refocused). Shavi intends to come back for Orik later.
 
@@ -21,7 +21,7 @@ Session 2, scene 2. The deep cut, 14:05 on 18 Arodus. Kelda has told Shavi how T
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 24/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 (refocused) | — |
+| Shavi Beifong | 24/31 | 18 | +9 | +6 | +4 | +6 | 0 | 1/1 (refocused) | — |
 
 ## Money and carried items
 

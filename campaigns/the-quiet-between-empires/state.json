@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-02T16:49:35Z",
+  "updated_at": "2026-12-02T16:50:18Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 2,
   "scene_count": 2,
-  "checkpoint_counter": 45,
+  "checkpoint_counter": 46,
   "last_checkpoint": {
-    "id": "045",
-    "name": "the deep cut: Kelda tells how Thorn Vigil was mislaid",
-    "at": "2026-12-02T16:49:35Z",
-    "slug": "the-deep-cut-kelda-tells-how-thorn-vigil-was-mislaid"
+    "id": "046",
+    "name": "the deep cut: Shavi refocuses while Kelda talks",
+    "at": "2026-12-02T16:50:18Z",
+    "slug": "the-deep-cut-shavi-refocuses-while-kelda-talks"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 18,
-    "minute_of_day": 835,
-    "elapsed_minutes": 355
+    "minute_of_day": 845,
+    "elapsed_minutes": 365
   },
   "location": "the deep cut, behind the opened seal, at the bottom of Kelda's survey shaft (about 500 ft below the shaft head)",
   "party": {
@@ -94,7 +94,7 @@
       "hero_points": 0,
       "hero_points_max": 3,
       "focus": {
-        "current": 0,
+        "current": 1,
         "max": 1,
         "refocus_available": false
       },
