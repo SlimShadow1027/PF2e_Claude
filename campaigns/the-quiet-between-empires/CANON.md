@@ -128,6 +128,7 @@ contradicted but also are not treated as something the character has heard.
 | 112 | 18 Arodus -1000 AR | In Dagmar's guardroom Shavi told her that her barricade had failed, that she was acting a fool out of stubborn pride, and that he would go back for Orik, alone if need be, once he had rested and tended his wounds. It went badly (Make an Impression, critical failure). | session 2, scene 3 | known |
 | 113 | 18 Arodus -1000 AR | Dagmar ordered Shavi and Kelda shut in **the powder store** off her guardroom and Kelda's satchel taken, "until the clan elders have heard what Kelda Vornshield did in my mountain." | session 2, scene 3 | known |
 | 114 | 18 Arodus -1000 AR | Thrain heard through the barricade that Orik is alive. He stood up and said, "I know. The count's still going," and went on counting. | session 2, scene 3 | known |
+| 115 | 18 Arodus -1000 AR | Shavi sighed and went quietly. At about 15:25 Shavi and Kelda were shut in **the powder store** off Dagmar's guardroom by the main lift. Kelda's satchel of notes was taken by Dagmar's guards. Shavi kept his own gear. | session 2, scene 3 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

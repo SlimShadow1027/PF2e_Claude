@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-02T20:17:59Z",
+  "updated_at": "2026-12-02T21:07:28Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
-  "session_in_progress": true,
+  "session_in_progress": false,
   "session_number": 2,
   "scene_count": 3,
-  "checkpoint_counter": 49,
+  "checkpoint_counter": 50,
   "last_checkpoint": {
-    "id": "049",
-    "name": "Dagmar's guardroom: Make an Impression crit-fails; ordered into the powder store",
-    "at": "2026-12-02T20:17:59Z",
-    "slug": "dagmar-s-guardroom-make-an-impression-crit-fails-ordered-int"
+    "id": "050",
+    "name": "session 2: The Seal and the Warden",
+    "at": "2026-12-02T21:07:28Z",
+    "slug": "session-2-the-seal-and-the-warden"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 18,
-    "minute_of_day": 922,
-    "elapsed_minutes": 442
+    "minute_of_day": 925,
+    "elapsed_minutes": 445
   },
-  "location": "Dagmar Stonewell's post at the main-lift barricade, lowest worked level of The Long Quiet",
+  "location": "the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)",
   "party": {
     "level": 1,
     "xp": 190,
@@ -220,18 +220,18 @@
   "quests": {
     "Kelda's descent": {
       "status": "active",
-      "lead": "The deep cut is reached and Kelda's notes are corrected. She now wants up at once, out through the fourth-landing vent and Sigrun's level to Dagmar, to have the lower workings cleared. Pay: 15 gp on return to the surface alive."
+      "lead": "Done in substance: the deep cut was reached and Kelda corrected her notes. She and Shavi are held in Dagmar's powder store; her satchel is confiscated. She means to tell the warden what the map shows. Pay due on return to the surface alive: 15 gp plus 5 sp a day."
     },
     "Orik Hammerfast": {
       "status": "active",
-      "lead": "Given up to the goblin escort at the seal, ~12:54, alive; taken east along the survey gallery. Shavi means to come back for him once Kelda's business is done and he is stronger."
+      "lead": "Surrendered to the goblin escort at the seal ~12:54, alive; taken east along the survey gallery toward the impossible gallery. Thrain: 'The count's still going.' Shavi means to go back for him after resting. Dagmar wants the clan elders to give leave."
     }
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 2, scene 3. Dagmar's guardroom, 15:22 on 18 Arodus. Shavi's Make an Impression critically failed; Dagmar (hostile) ordered Shavi and Kelda shut in the powder store and Kelda's satchel taken until the clan elders hear of it. Guards are laying hands on them. Thrain heard Orik is alive: 'The count's still going.'",
-    "next_beats": "Kelda wants to climb to the fourth landing and go out through the vent to Sigrun and Dagmar. Dagmar's guards reach the vent at about 18:00 (GM-side, CANON 81). The Band Roused is 3/4 if they use the upper workings instead. Orik was taken east; Shavi means to come back for him. Milestone: level 2 at the end of session 2.",
-    "present": "Shavi Beifong, Kelda Vornshield, Dagmar Stonewell, Sigrun Truehammer, Thrain Deepdelve, Astrid Orebound, Dagmar's guards",
+    "situation": "Session 2 ended. The powder store off Dagmar's guardroom at the main lift, 15:25 on 18 Arodus. Shavi and Kelda are held there on Dagmar's order until the clan elders hear of it; Kelda's satchel is confiscated. Shavi 24/31, Focus 1/1, Hero Points 0. Orik is alive in goblin hands, taken east. Thrain and Astrid are at the barricade; Sigrun gave Shavi a look.",
+    "next_beats": "Level 2 is due (milestone, end of session 2): run /levelup at the top of session 3, before play. Then the long rest in the powder store, unless something interrupts it. Who sees reason first: Sigrun, Thrain, Astrid, or the elders? Kelda has not yet told the full map reading. The Band Roused is 3/4. Dagmar's vent guards (CANON 81) are moot now.",
+    "present": "Shavi Beifong, Kelda Vornshield",
     "pending": "none"
   }
 }

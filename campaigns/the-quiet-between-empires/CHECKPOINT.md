@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **049** Dagmar's guardroom: Make an Impression crit-fails; ordered into the powder store
-- Rendered at: 2026-12-02T20:17:59Z
-- Session: 2 (in progress)
+- Checkpoint: **050** session 2: The Seal and the Warden
+- Rendered at: 2026-12-02T21:07:28Z
+- Session: 2 (not in session)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** Dagmar Stonewell's post at the main-lift barricade, lowest worked level of The Long Quiet
-- **When:** 18 Arodus -1000 AR, 15:22
+- **Where:** the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)
+- **When:** 18 Arodus -1000 AR, 15:25
 
-Session 2, scene 3. Dagmar's guardroom, 15:22 on 18 Arodus. Shavi's Make an Impression critically failed; Dagmar (hostile) ordered Shavi and Kelda shut in the powder store and Kelda's satchel taken until the clan elders hear of it. Guards are laying hands on them. Thrain heard Orik is alive: 'The count's still going.'
+Session 2 ended. The powder store off Dagmar's guardroom at the main lift, 15:25 on 18 Arodus. Shavi and Kelda are held there on Dagmar's order until the clan elders hear of it; Kelda's satchel is confiscated. Shavi 24/31, Focus 1/1, Hero Points 0. Orik is alive in goblin hands, taken east. Thrain and Astrid are at the barricade; Sigrun gave Shavi a look.
 
 ## Party
 
@@ -36,12 +36,12 @@ Session 2, scene 3. Dagmar's guardroom, 15:22 on 18 Arodus. Shavi's Make an Impr
 
 ## Quests
 
-- **Kelda's descent** — active · next lead: The deep cut is reached and Kelda's notes are corrected. She now wants up at once, out through the fourth-landing vent and Sigrun's level to Dagmar, to have the lower workings cleared. Pay: 15 gp on return to the surface alive.
-- **Orik Hammerfast** — active · next lead: Given up to the goblin escort at the seal, ~12:54, alive; taken east along the survey gallery. Shavi means to come back for him once Kelda's business is done and he is stronger.
+- **Kelda's descent** — active · next lead: Done in substance: the deep cut was reached and Kelda corrected her notes. She and Shavi are held in Dagmar's powder store; her satchel is confiscated. She means to tell the warden what the map shows. Pay due on return to the surface alive: 15 gp plus 5 sp a day.
+- **Orik Hammerfast** — active · next lead: Surrendered to the goblin escort at the seal ~12:54, alive; taken east along the survey gallery toward the impossible gallery. Thrain: 'The count's still going.' Shavi means to go back for him after resting. Dagmar wants the clan elders to give leave.
 
 ## Next likely beats
 
-Kelda wants to climb to the fourth landing and go out through the vent to Sigrun and Dagmar. Dagmar's guards reach the vent at about 18:00 (GM-side, CANON 81). The Band Roused is 3/4 if they use the upper workings instead. Orik was taken east; Shavi means to come back for him. Milestone: level 2 at the end of session 2.
+Level 2 is due (milestone, end of session 2): run /levelup at the top of session 3, before play. Then the long rest in the powder store, unless something interrupts it. Who sees reason first: Sigrun, Thrain, Astrid, or the elders? Kelda has not yet told the full map reading. The Band Roused is 3/4. Dagmar's vent guards (CANON 81) are moot now.
 
 ---
 
