@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **046** the deep cut: Shavi refocuses while Kelda talks
-- Rendered at: 2026-12-02T16:50:18Z
+- Checkpoint: **047** the deep cut: Kelda refuses to go on and wants out through the warden's mine
+- Rendered at: 2026-12-02T17:14:40Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -36,12 +36,12 @@ Session 2, scene 2. The deep cut, 14:05 on 18 Arodus. Kelda has told Shavi how T
 
 ## Quests
 
-- **Kelda's descent** — active · next lead: The seal is open and the deep cut is as she left it, with the old marks on its walls. She promised to say what killed Thorn Vigil once Shavi had seen the walls.
+- **Kelda's descent** — active · next lead: The deep cut is reached and Kelda's notes are corrected. She now wants up at once, out through the fourth-landing vent and Sigrun's level to Dagmar, to have the lower workings cleared. Pay: 15 gp on return to the surface alive.
 - **Orik Hammerfast** — active · next lead: Given up to the goblin escort at the seal, ~12:54, alive; taken east along the survey gallery. Shavi means to come back for him once Kelda's business is done and he is stronger.
 
 ## Next likely beats
 
-Play Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2. Off-screen prep: gm-private/prep/001-2026-11-30.md.
+Kelda wants to climb to the fourth landing and go out through the vent to Sigrun and Dagmar. Dagmar's guards reach the vent at about 18:00 (GM-side, CANON 81). The Band Roused is 3/4 if they use the upper workings instead. Orik was taken east; Shavi means to come back for him. Milestone: level 2 at the end of session 2.
 
 ---
 
