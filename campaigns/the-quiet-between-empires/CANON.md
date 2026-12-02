@@ -111,6 +111,9 @@ contradicted but also are not treated as something the character has heard.
 | 95 | 18 Arodus -1000 AR | At 2 HP, Shavi dropped behind his shield, called "We surrender. Take him and go," and sent Orik forward. Orik walked east to the goblins without protest, still counting. | session 2, scene 1, round 3 | known |
 | 96 | 18 Arodus -1000 AR | The goblins took Orik and went **east** along the survey gallery, the way they came, **not up the shaft**. They made no further attack. Orik is alive in their hands. | session 2, scene 1 (oracle: yes, and) | known |
 | 97 | 18 Arodus -1000 AR | At the shaft bottom Shavi drew the arrows and dressed his own wounds with Kelda's healer's toolkit, 12:54-13:04. | session 2, scene 2 | known |
+| 98 | 18 Arodus -1000 AR | Shavi kept treating his wounds until 13:54. In that hour nothing came up the gallery or down the shaft, and the mountain went **completely silent**: no clicking from above, no draught in the shaft, no settling of rock. Kelda said it was holding its breath. | session 2, scene 2 (oracle: no, and) | known |
+| 99 | 18 Arodus -1000 AR | At about 13:55 Kelda made the Vornshield sign at the seal of the deep cut, and the stone plug opened. | session 2, scene 2 | known |
+| 100 | 18 Arodus -1000 AR | Behind the seal, **the deep cut is as Kelda left it**: a short dead-end cut chamber in dwarven work, and on its walls the old marks, older than any dwarven work, finer than any chisel. Faded chalk survey marks in the crossed-tally form of Kelda's crews are on the dwarven parts of the walls. | session 2, scene 2 (oracle scene: as expected) | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
