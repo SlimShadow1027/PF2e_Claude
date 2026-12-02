@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-02T04:27:57Z",
+  "updated_at": "2026-12-02T04:44:46Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 2,
   "scene_count": 1,
-  "checkpoint_counter": 40,
+  "checkpoint_counter": 41,
   "last_checkpoint": {
-    "id": "040",
-    "name": "round 2: Hero Point reroll on the parley fails; paused on a readied-blast ruling",
-    "at": "2026-12-02T04:27:57Z",
-    "slug": "round-2-hero-point-reroll-on-the-parley-fails-paused-on-a-re"
+    "id": "041",
+    "name": "round 3: two arrows drop Shavi to 2 HP",
+    "at": "2026-12-02T04:44:46Z",
+    "slug": "round-3-two-arrows-drop-shavi-to-2-hp"
   },
   "time": {
     "calendar": "golarion",
@@ -78,7 +78,7 @@
       "kind": "pc",
       "level": 1,
       "hp": {
-        "current": 10,
+        "current": 2,
         "max": 31,
         "temp": 0
       },
@@ -231,7 +231,7 @@
     "name": "The searchers at the seal",
     "objective": "Keep Orik: the goblins win if they drag him 60 ft east of the seal into the dark. If a goblin climbs the ladder out of sight, the band hears (The Band Roused +1).",
     "map": "survey-gallery",
-    "round": 2,
+    "round": 3,
     "turn_index": 2,
     "started_at": "2026-12-01T15:51:02Z",
     "combatants": [
@@ -254,12 +254,12 @@
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "T1",
+        "position": "Y1",
         "squad": null,
         "persistent": [],
         "sustained": [],
         "level": -1,
-        "notes": "Monster Core p.174. HIDDEN from Shavi at T1 (Sneak failed 15 vs DC 16, round 2); observed by Kelda",
+        "notes": "Monster Core p.174. Hidden from Shavi at Y1 (seen withdrawing into darkness, round 3); observed by Kelda",
         "defeated": false
       },
       {
@@ -272,8 +272,8 @@
         "hp": null,
         "conditions": null,
         "dying": null,
-        "actions_remaining": 2,
-        "actions_spent": 1,
+        "actions_remaining": 3,
+        "actions_spent": 0,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
@@ -295,17 +295,17 @@
         "hp": null,
         "conditions": null,
         "dying": null,
-        "actions_remaining": 0,
-        "actions_spent": 3,
+        "actions_remaining": 3,
+        "actions_spent": 0,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "D2",
+        "position": "I2",
         "squad": null,
         "persistent": [],
         "sustained": [],
         "level": null,
-        "notes": "Delayed in round 1 (21 -> 19). Hunting: goblin commando. Round 2: Diplomacy parley failed (6, Hero Point reroll 12, vs DC 13); Raise a Shield via the Versatile Action (AC 20 until start of next turn); READIED one-action Elemental Blast on a goblin attack. NOTE: Weapon Infusion has no trigger, so it cannot be used off-turn; the readied blast is uninfused, 30 ft range. GM missed this at declaration; player offered a redo of the 2 Ready actions.",
+        "notes": "Delayed in round 1 (21 -> 19). Hunting: goblin commando. Round 2: Diplomacy parley failed (6; Hero Point reroll 12; DC 13); Raise a Shield via Versatile Action (AC 20 until start of next turn); Ready taken back (GM error); Stride D2->I2; volley blast at commando, nat 1 miss.",
         "defeated": false
       },
       {
@@ -327,12 +327,12 @@
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "R1",
+        "position": "W1",
         "squad": null,
         "persistent": [],
         "sustained": [],
         "level": 1,
-        "notes": "Monster Core p.174. HIDDEN from Shavi at R1 (Kelda's Point Out, round 2); observed by Kelda",
+        "notes": "Monster Core p.174. Hidden from Shavi at W1 (seen withdrawing into darkness, round 2); observed by Kelda",
         "defeated": false
       },
       {
@@ -349,12 +349,12 @@
         },
         "conditions": [],
         "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
+        "actions_remaining": 1,
+        "actions_spent": 2,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "C1",
+        "position": "H2",
         "squad": null,
         "persistent": [],
         "sustained": [],
@@ -371,6 +371,6 @@
     "situation": "Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast has just walked out of the dark from the east, bound with chewed goblin cord, counting paces (his count matches Thrain's), asking if it's still the same shift. Kelda's hand is raised to make the sign at the seal.",
     "next_beats": "Play Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2. Off-screen prep: gm-private/prep/001-2026-11-30.md.",
     "present": "Shavi Beifong, Kelda Vornshield, Orik Hammerfast",
-    "pending": "Paused before the commando's round-2 turn: GM error. The readied blast cannot be infused off-turn (30 ft range; goblins at 70 and 80 ft). Player offered: keep the Ready, or redo those 2 actions. Diplomacy (failed twice), Raise a Shield and the Hero Point spend all stand."
+    "pending": "Round 3, Shavi's turn (init 19), 4 actions; shield down; 2/31 HP; Hero Points 0. Warrior hidden at Y1 (80 ft), commando hidden at W1 (70 ft), both in darkness. Orik at H2 behind Shavi; Kelda alone at C2. Gravity Weapon active (round 3 of 10)."
   }
 }

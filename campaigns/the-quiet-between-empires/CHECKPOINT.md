@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **040** round 2: Hero Point reroll on the parley fails; paused on a readied-blast ruling
-- Rendered at: 2026-12-02T04:27:57Z
+- Checkpoint: **041** round 3: two arrows drop Shavi to 2 HP
+- Rendered at: 2026-12-02T04:44:46Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -21,7 +21,7 @@ Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 10/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 (refocused) | — |
+| Shavi Beifong | 2/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 (refocused) | — |
 
 ## Money and carried items
 
@@ -42,15 +42,15 @@ Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast 
 ## Live encounter
 
 ```
-The searchers at the seal — round 2, objective: Keep Orik: the goblins win if they drag him 60 ft east of the seal into the dark. If a goblin climbs the ladder out of sight, the band hears (The Band Roused +1).
+The searchers at the seal — round 3, objective: Keep Orik: the goblins win if they drag him 60 ft east of the seal into the dark. If a goblin climbs the ladder out of sight, the band hears (The Band Roused +1).
 map: maps/survey-gallery.md
 
    combatant              init           HP act   MAP rxn  pos   conditions
-   Goblin Warrior           25          6/6 ◇◇◇     0 yes  T1    
-   Kelda Vornshield         20        13/13 ◆◆◇     0 yes  C2    
-→  Shavi Beifong            19        10/31 ◇◇◇     0 yes  D2    
-   Goblin Commando          12        18/18 ◇◇◇     0 yes  R1    
-   Orik Hammerfast           -          0/0 ◆◆◆     0 yes  C1    
+   Goblin Warrior           25          6/6 ◇◇◇     0 yes  Y1    
+   Kelda Vornshield         20        13/13 ◆◆◆     0 yes  C2    
+→  Shavi Beifong            19         2/31 ◆◆◆     0 yes  I2    
+   Goblin Commando          12        18/18 ◇◇◇     0 yes  W1    
+   Orik Hammerfast           -          0/0 ◆◇◇     0 yes  H2    
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
