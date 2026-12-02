@@ -125,6 +125,9 @@ contradicted but also are not treated as something the character has heard.
 | 109 | 18 Arodus -1000 AR | **Thrain Deepdelve** was sitting at the barricade at the foot of the main lift when they came through, counting aloud, asking the guards to let him down. His sister Astrid was with him. | session 2, scene 3 | known |
 | 110 | 18 Arodus -1000 AR | **Dagmar Stonewell**, mine-warden, met Kelda and Shavi at her post by the main lift at about 15:20 and was **hostile**. She knew Kelda's name from her grandmother. She ordered them both held and Kelda's satchel taken. | session 2, scene 3 (oracle reaction: hostile) | known |
 | 111 | 18 Arodus -1000 AR | As Dagmar's guards moved, Kelda told the warden what the map in the deep cut is: **a map of The Long Quiet, every gallery cut and others not yet cut, drawn "not under us, through us."** | session 2, scene 3, Kelda | known |
+| 112 | 18 Arodus -1000 AR | In Dagmar's guardroom Shavi told her that her barricade had failed, that she was acting a fool out of stubborn pride, and that he would go back for Orik, alone if need be, once he had rested and tended his wounds. It went badly (Make an Impression, critical failure). | session 2, scene 3 | known |
+| 113 | 18 Arodus -1000 AR | Dagmar ordered Shavi and Kelda shut in **the powder store** off her guardroom and Kelda's satchel taken, "until the clan elders have heard what Kelda Vornshield did in my mountain." | session 2, scene 3 | known |
+| 114 | 18 Arodus -1000 AR | Thrain heard through the barricade that Orik is alive. He stood up and said, "I know. The count's still going," and went on counting. | session 2, scene 3 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

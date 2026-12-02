@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **048** up the shaft to the warden; Dagmar orders them held
-- Rendered at: 2026-12-02T17:47:27Z
+- Checkpoint: **049** Dagmar's guardroom: Make an Impression crit-fails; ordered into the powder store
+- Rendered at: 2026-12-02T20:17:59Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,9 +12,9 @@
 ## Scene
 
 - **Where:** Dagmar Stonewell's post at the main-lift barricade, lowest worked level of The Long Quiet
-- **When:** 18 Arodus -1000 AR, 15:20
+- **When:** 18 Arodus -1000 AR, 15:22
 
-Session 2, scene 3. Dagmar's post at the main-lift barricade, 15:20 on 18 Arodus. Dagmar is hostile and has ordered Shavi and Kelda held and Kelda's satchel taken. Kelda has just told her the map is of The Long Quiet. Thrain and Astrid are at the barricade; Sigrun brought them. Shavi 24/31, Focus 1/1.
+Session 2, scene 3. Dagmar's guardroom, 15:22 on 18 Arodus. Shavi's Make an Impression critically failed; Dagmar (hostile) ordered Shavi and Kelda shut in the powder store and Kelda's satchel taken until the clan elders hear of it. Guards are laying hands on them. Thrain heard Orik is alive: 'The count's still going.'
 
 ## Party
 
