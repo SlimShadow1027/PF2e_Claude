@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-02T05:14:36Z",
+  "updated_at": "2026-12-02T14:44:56Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 2,
-  "scene_count": 1,
-  "checkpoint_counter": 42,
+  "scene_count": 2,
+  "checkpoint_counter": 43,
   "last_checkpoint": {
-    "id": "042",
-    "name": "searchers at the seal: Shavi surrenders Orik at 2 HP; the goblins go east",
-    "at": "2026-12-02T05:14:36Z",
-    "slug": "searchers-at-the-seal-shavi-surrenders-orik-at-2-hp-the-gobl"
+    "id": "043",
+    "name": "Shavi treats his wounds at the shaft bottom (13/31)",
+    "at": "2026-12-02T14:44:56Z",
+    "slug": "shavi-treats-his-wounds-at-the-shaft-bottom-13-31"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 18,
-    "minute_of_day": 774,
-    "elapsed_minutes": 294
+    "minute_of_day": 784,
+    "elapsed_minutes": 304
   },
   "location": "bottom of Kelda's survey shaft: the survey gallery beside the seal of the deep cut (about 500 ft below the shaft head)",
   "party": {
@@ -78,7 +78,7 @@
       "kind": "pc",
       "level": 1,
       "hp": {
-        "current": 2,
+        "current": 13,
         "max": 31,
         "temp": 0
       },
@@ -99,17 +99,7 @@
         "refocus_available": false
       },
       "spell_slots": {},
-      "conditions": [
-        {
-          "name": "prone",
-          "value": null,
-          "duration": {
-            "kind": "until-removed",
-            "remaining": null
-          },
-          "source": "Dropped prone and Took Cover, round 3"
-        }
-      ],
+      "conditions": [],
       "dying": 0,
       "wounded": 0,
       "doomed": 0,
@@ -214,7 +204,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Kinetic aura active. Gravity Weapon expired (12:54). Prone at the shaft bottom."
+      "notes": "Kinetic aura active. Gravity Weapon expired (12:54). Treat Wounds success at 12:54-13:04 (healed 11 of a 2d8 roll); immune to Treat Wounds until 13:54. Continuing the same treatment to a full hour would double it (+11 more, no new roll)."
     }
   },
   "clocks": {
@@ -239,7 +229,7 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 2, scene 1 just ended. Survey gallery at the seal, 12:54 on 18 Arodus. Shavi surrendered Orik to the goblin escort at 2/31 HP; they took him east along the survey gallery and did not go up the shaft. Shavi is prone beside Kelda at the shaft bottom. The seal is still unopened.",
+    "situation": "Session 2, scene 2. Shaft bottom by the seal, 13:04 on 18 Arodus. Shavi has treated his own wounds (13/31). Orik was given up to the goblin escort, who took him east. The seal is still unopened. Kelda is shaken: 'He called me survey-mistress. And they looked at me.'",
     "next_beats": "Play Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2. Off-screen prep: gm-private/prep/001-2026-11-30.md.",
     "present": "Shavi Beifong, Kelda Vornshield",
     "pending": "none"

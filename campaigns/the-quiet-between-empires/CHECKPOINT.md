@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **042** searchers at the seal: Shavi surrenders Orik at 2 HP; the goblins go east
-- Rendered at: 2026-12-02T05:14:36Z
+- Checkpoint: **043** Shavi treats his wounds at the shaft bottom (13/31)
+- Rendered at: 2026-12-02T14:44:56Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,16 +12,16 @@
 ## Scene
 
 - **Where:** bottom of Kelda's survey shaft: the survey gallery beside the seal of the deep cut (about 500 ft below the shaft head)
-- **When:** 18 Arodus -1000 AR, 12:54
+- **When:** 18 Arodus -1000 AR, 13:04
 
-Session 2, scene 1 just ended. Survey gallery at the seal, 12:54 on 18 Arodus. Shavi surrendered Orik to the goblin escort at 2/31 HP; they took him east along the survey gallery and did not go up the shaft. Shavi is prone beside Kelda at the shaft bottom. The seal is still unopened.
+Session 2, scene 2. Shaft bottom by the seal, 13:04 on 18 Arodus. Shavi has treated his own wounds (13/31). Orik was given up to the goblin escort, who took him east. The seal is still unopened. Kelda is shaken: 'He called me survey-mistress. And they looked at me.'
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 2/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 (refocused) | prone |
+| Shavi Beifong | 13/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 (refocused) | — |
 
 ## Money and carried items
 

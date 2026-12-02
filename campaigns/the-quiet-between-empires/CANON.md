@@ -110,6 +110,7 @@ contradicted but also are not treated as something the character has heard.
 | 94 | 18 Arodus -1000 AR | The two goblins of the escort: one small and wiry with a horsechopper taller than itself and a bow across its back, and one scrawny archer. Both are gray-green under rock dust with bone pins through their ears. Each time Shavi's light reached them, they stepped back into the dark. | session 2, scene 1 | known |
 | 95 | 18 Arodus -1000 AR | At 2 HP, Shavi dropped behind his shield, called "We surrender. Take him and go," and sent Orik forward. Orik walked east to the goblins without protest, still counting. | session 2, scene 1, round 3 | known |
 | 96 | 18 Arodus -1000 AR | The goblins took Orik and went **east** along the survey gallery, the way they came, **not up the shaft**. They made no further attack. Orik is alive in their hands. | session 2, scene 1 (oracle: yes, and) | known |
+| 97 | 18 Arodus -1000 AR | At the shaft bottom Shavi drew the arrows and dressed his own wounds with Kelda's healer's toolkit, 12:54-13:04. | session 2, scene 2 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
