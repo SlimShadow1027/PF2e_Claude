@@ -7,7 +7,7 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 |---|---|---|---|---|---|---|
 | Thrain Deepdelve | miner; the only one back from the impossible gallery | The Long Quiet | indifferent, frightened; spoke to Shavi | alive | Astrid's house / 18 Arodus -1000 AR | — |
 | Sigrun Truehammer | foreman on the worked level beside the shaft's fourth landing; Orik's crew boss | The Long Quiet (Dagmar's people) | indifferent | alive | through the vent, 4th landing / 18 Arodus -1000 AR | — |
-| Orik Hammerfast | miner; Thrain's shift-partner; returned from the impossible gallery | The Long Quiet | — (dazed) | alive, found | survey gallery by the seal / 18 Arodus -1000 AR | — |
+| Orik Hammerfast | miner; Thrain's shift-partner; returned from the impossible gallery | The Long Quiet | — (dazed; heard Shavi and Kelda agree to give him up) | alive, taken by the goblin escort east along the survey gallery | survey gallery by the seal / 18 Arodus -1000 AR, ~12:54 | — |
 | Astrid Orebound | Thrain Deepdelve's sister; householder, lower terraces | The Long Quiet | helpful (Diplomacy crit; dislikes Kelda) | alive | her house / 18 Arodus -1000 AR | — |
 | Dolf Emberhand | keeper of Emberhand's alehouse | The Long Quiet | indifferent | alive | Emberhand's / 18 Arodus -1000 AR | — |
 | Kelda Vornshield | the Last Witness; employer; GM-run sidekick | none now (retired clan archivist) | friendly (employer; Shavi accepted her terms) | alive | Emberhand's, The Long Quiet / 18 Arodus -1000 AR | `npcs/kelda-vornshield.md` |

@@ -107,6 +107,9 @@ contradicted but also are not treated as something the character has heard.
 | 91 | 18 Arodus -1000 AR | On Shavi's word, Orik left the seal and went back to Kelda by the shaft bottom. He keeps counting, but in a whisper. | session 2, scene 1 | known |
 | 92 | 18 Arodus -1000 AR | Two goblins came out of the dark east of the seal for Orik, a long-axe (horsechopper) bearer and an archer, and shot at Shavi from beyond the lantern light. An arrow through the hip and a critical arrow through the forearm left Shavi at 10 HP. | session 2, scene 1, rounds 1-2 | known |
 | 93 | 18 Arodus -1000 AR | Asked whether to give Orik up, Kelda said yes, at once and with relief: he is Sigrun's and the mountain's, and she would rather he were not near her. She observed that no goblin arrow had gone near Orik, that they want him whole, and that to take him they must come into the light. Orik heard this and said nothing. | session 2, scene 1 (oracle: yes, and) | known |
+| 94 | 18 Arodus -1000 AR | The two goblins of the escort: one small and wiry with a horsechopper taller than itself and a bow across its back, and one scrawny archer. Both are gray-green under rock dust with bone pins through their ears. Each time Shavi's light reached them, they stepped back into the dark. | session 2, scene 1 | known |
+| 95 | 18 Arodus -1000 AR | At 2 HP, Shavi dropped behind his shield, called "We surrender. Take him and go," and sent Orik forward. Orik walked east to the goblins without protest, still counting. | session 2, scene 1, round 3 | known |
+| 96 | 18 Arodus -1000 AR | The goblins took Orik and went **east** along the survey gallery, the way they came, **not up the shaft**. They made no further attack. Orik is alive in their hands. | session 2, scene 1 (oracle: yes, and) | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

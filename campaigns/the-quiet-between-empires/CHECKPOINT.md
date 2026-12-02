@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **041** round 3: two arrows drop Shavi to 2 HP
-- Rendered at: 2026-12-02T04:44:46Z
+- Checkpoint: **042** searchers at the seal: Shavi surrenders Orik at 2 HP; the goblins go east
+- Rendered at: 2026-12-02T05:14:36Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,16 +12,16 @@
 ## Scene
 
 - **Where:** bottom of Kelda's survey shaft: the survey gallery beside the seal of the deep cut (about 500 ft below the shaft head)
-- **When:** 18 Arodus -1000 AR, 12:52
+- **When:** 18 Arodus -1000 AR, 12:54
 
-Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast has just walked out of the dark from the east, bound with chewed goblin cord, counting paces (his count matches Thrain's), asking if it's still the same shift. Kelda's hand is raised to make the sign at the seal.
+Session 2, scene 1 just ended. Survey gallery at the seal, 12:54 on 18 Arodus. Shavi surrendered Orik to the goblin escort at 2/31 HP; they took him east along the survey gallery and did not go up the shaft. Shavi is prone beside Kelda at the shaft bottom. The seal is still unopened.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 2/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 (refocused) | — |
+| Shavi Beifong | 2/31 | 18 | +9 | +6 | +4 | +6 | 0 | 0/1 (refocused) | prone |
 
 ## Money and carried items
 
@@ -37,24 +37,7 @@ Session 2 open. Bottom of the survey shaft, 12:52 on 18 Arodus. Orik Hammerfast 
 ## Quests
 
 - **Kelda's descent** — active · next lead: Open the seal of the deep cut (Kelda knows the sign). The goblin path east leads toward the impossible gallery.
-- **Orik Hammerfast** — active · next lead: Found alive by the seal, 18 Arodus 12:52, counting. Get him to safety and back to Sigrun or Thrain, and find out why the goblins were taking him up the shaft.
-
-## Live encounter
-
-```
-The searchers at the seal — round 3, objective: Keep Orik: the goblins win if they drag him 60 ft east of the seal into the dark. If a goblin climbs the ladder out of sight, the band hears (The Band Roused +1).
-map: maps/survey-gallery.md
-
-   combatant              init           HP act   MAP rxn  pos   conditions
-   Goblin Warrior           25          6/6 ◇◇◇     0 yes  Y1    
-   Kelda Vornshield         20        13/13 ◆◆◆     0 yes  C2    
-→  Shavi Beifong            19         2/31 ◆◆◆     0 yes  I2    
-   Goblin Commando          12        18/18 ◇◇◇     0 yes  W1    
-   Orik Hammerfast           -          0/0 ◆◇◇     0 yes  H2    
-```
-
-This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
-initiative order, current turn, actions spent, MAP step, reactions, HP, conditions and positions.
+- **Orik Hammerfast** — active · next lead: Given up to the goblin escort at the seal, 18 Arodus ~12:54, alive. They took him east along the survey gallery toward the impossible gallery, not up the shaft. Sigrun asked for him, or word of him.
 
 ## Next likely beats
 
