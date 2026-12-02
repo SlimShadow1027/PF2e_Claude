@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **044** the seal of the deep cut opens; the chamber is as Kelda left it
-- Rendered at: 2026-12-02T15:10:36Z
+- Checkpoint: **045** the deep cut: Kelda tells how Thorn Vigil was mislaid
+- Rendered at: 2026-12-02T16:49:35Z
 - Session: 2 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -14,7 +14,7 @@
 - **Where:** the deep cut, behind the opened seal, at the bottom of Kelda's survey shaft (about 500 ft below the shaft head)
 - **When:** 18 Arodus -1000 AR, 13:55
 
-Session 2, scene 2. The deep cut, 13:55 on 18 Arodus. Kelda opened the seal; the chamber is as she left it, with the old marks on its walls. Shavi 24/31. The mountain has gone completely silent. Orik was taken east by the goblins at 12:54.
+Session 2, scene 2. The deep cut, 14:05 on 18 Arodus. Kelda has told Shavi how Thorn Vigil died: 'mislaid'. The wall marks are a map she copied upside down. Shavi 24/31, Focus 1/1 (refocused). Shavi intends to come back for Orik later.
 
 ## Party
 
@@ -37,7 +37,7 @@ Session 2, scene 2. The deep cut, 13:55 on 18 Arodus. Kelda opened the seal; the
 ## Quests
 
 - **Kelda's descent** — active · next lead: The seal is open and the deep cut is as she left it, with the old marks on its walls. She promised to say what killed Thorn Vigil once Shavi had seen the walls.
-- **Orik Hammerfast** — active · next lead: Given up to the goblin escort at the seal, 18 Arodus ~12:54, alive. They took him east along the survey gallery toward the impossible gallery, not up the shaft. Sigrun asked for him, or word of him.
+- **Orik Hammerfast** — active · next lead: Given up to the goblin escort at the seal, ~12:54, alive; taken east along the survey gallery. Shavi means to come back for him once Kelda's business is done and he is stronger.
 
 ## Next likely beats
 
