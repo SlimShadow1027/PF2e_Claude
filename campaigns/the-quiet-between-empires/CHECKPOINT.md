@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **061** the powder store door ends: Sigrun objects; Dagmar walks Shavi to the elders
-- Rendered at: 2026-12-03T17:15:49Z
+- Checkpoint: **062** the elders' sitting: Dagmar's charge; Hilde denies
+- Rendered at: 2026-12-03T17:21:48Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** walking from Dagmar's guardroom toward the elders' sitting, on the lowest worked level of The Long Quiet
-- **When:** 19 Arodus -1000 AR, 06:01
+- **Where:** the elders' sitting in the shift hall beside the main lift, lowest worked level of The Long Quiet
+- **When:** 19 Arodus -1000 AR, 06:10
 
-Session 3, scene 3 ends. 06:01, 19 Arodus. Dagmar is walking an unresisting Shavi (Armor in Earth and aura still up) from the powder store to the elders' sitting. Sigrun Truehammer objected and will speak for Shavi; her crew follows. The night guard refused Dagmar's order. Hilde Vornshield sits among the elders, and her lie about the elders' leave is now known to Dagmar. Kelda is on the surface.
+Session 3, scene 4. 06:10, 19 Arodus, the elders' sitting in the shift hall. Six elders, Balin Coalmarrow presiding, Hilde Vornshield among them. Dagmar has laid her charge. Hilde denied claiming the elders' leave (says the guard misheard). The sitting is unfriendly to Shavi. Sigrun and her crew are present to speak. Balin has turned to Shavi.
 
 ## Party
 

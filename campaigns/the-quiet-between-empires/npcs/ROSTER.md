@@ -12,7 +12,8 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 | Dolf Emberhand | keeper of Emberhand's alehouse | The Long Quiet | indifferent | alive | Emberhand's / 18 Arodus -1000 AR | — |
 | Kelda Vornshield | the Last Witness; employer; GM-run sidekick | none now (retired clan archivist) | friendly (employer; Shavi accepted her terms) | alive; released Shavi; gone up on the midnight lift with Hilde | the powder store, leaving at midnight / 18 Arodus -1000 AR, 24:00 | `npcs/kelda-vornshield.md` |
 | Dagmar Stonewell | mine-warden of The Long Quiet | The Long Quiet | **hostile** (oracle reaction −1) | alive | her post at the main-lift barricade / 18 Arodus -1000 AR, 15:20 | — |
-| Hilde Vornshield | clan elder of the Vornshields; Kelda's sister's granddaughter | The Long Quiet (Vornshield clan elders) | friendly (oracle reaction 17); wants Kelda out of the mountain before council | alive | the powder store, taking Kelda to the midnight lift / 18 Arodus -1000 AR, 24:00 | — |
+| Hilde Vornshield | clan elder of the Vornshields; Kelda's sister's granddaughter | The Long Quiet (Vornshield clan elders) | friendly (oracle reaction 17); wants Kelda out of the mountain before council | alive; denied before the sitting that she claimed the elders' leave | the shift hall, sitting as elder / 19 Arodus -1000 AR, 06:10 | — |
+| Balin Coalmarrow | presiding clan elder of The Long Quiet | The Long Quiet (clan elders) | unfriendly (the sitting as a body, oracle reaction 5) | alive | the shift hall, presiding / 19 Arodus -1000 AR, 06:10 | — |
 
 Disposition scale: `hostile` · `unfriendly` · `wary` · `indifferent` · `friendly` ·
 `helpful` · `devoted`
@@ -36,6 +37,7 @@ One line each so nobody starts sounding like everybody else.
 | Dagmar Stonewell | short, flat, procedural; a working miner's words | clipped, gives orders as statements | counts heads in any room she walks into, aloud, under her breath |
 | Sigrun Truehammer | plain and blunt | steady | taps a knuckle on stone while thinking |
 | Hilde Vornshield | plain, clipped, a councillor's care with words | fast and low, as if overheard | will not say Kelda's name aloud; "my grandmother's sister" |
+| Balin Coalmarrow | formal, old council phrasing; uses full names and clan names | slow and deliberate, lets silences run | turns a ring of clan-iron on his thumb while others talk |
 | Kelda Vornshield | long, ornamented sentences, courtly and condescending; surveyor's precision underneath | languid, theatrical, darkly funny | calls the protagonist by the wrong name — a human guide dead two centuries — and corrects herself late or not at all |
 
 
