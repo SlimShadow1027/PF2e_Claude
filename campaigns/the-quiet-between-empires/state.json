@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T17:21:48Z",
+  "updated_at": "2026-12-03T17:41:46Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
   "scene_count": 4,
-  "checkpoint_counter": 62,
+  "checkpoint_counter": 63,
   "last_checkpoint": {
-    "id": "062",
-    "name": "the elders' sitting: Dagmar's charge; Hilde denies",
-    "at": "2026-12-03T17:21:48Z",
-    "slug": "the-elders-sitting-dagmar-s-charge-hilde-denies"
+    "id": "063",
+    "name": "the sitting: Shavi testifies; Sigrun speaks for her",
+    "at": "2026-12-03T17:41:46Z",
+    "slug": "the-sitting-shavi-testifies-sigrun-speaks-for-her"
   },
   "time": {
     "calendar": "golarion",
@@ -204,7 +204,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Kinetic aura ACTIVE. Armor in Earth ACTIVE; stone shield 32/32 HP (Hardness 4, BT 16), lowered. Breastplate and wooden shield left on the powder-store floor. Languages include Goblin."
+      "notes": "Level 2. Kinetic aura and Armor in Earth DISMISSED before the elders (stone shield gone with it, 32/32, re-forms with Armor in Earth). Breastplate and wooden shield on the powder-store floor. Languages include Goblin. Sigrun's Aid (+1 circumstance) is banked for Shavi's Make an Impression before the sitting."
     }
   },
   "clocks": {
@@ -232,6 +232,6 @@
     "situation": "Session 3, scene 4. 06:10, 19 Arodus, the elders' sitting in the shift hall. Six elders, Balin Coalmarrow presiding, Hilde Vornshield among them. Dagmar has laid her charge. Hilde denied claiming the elders' leave (says the guard misheard). The sitting is unfriendly to Shavi. Sigrun and her crew are present to speak. Balin has turned to Shavi.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
     "present": "Shavi Beifong, the six elders (Balin Coalmarrow presiding, Hilde Vornshield), Dagmar Stonewell, Sigrun Truehammer and crew, guards",
-    "pending": "Shavi's testimony to the elders"
+    "pending": "Shavi continues her testimony after Sigrun; then Make an Impression (Diplomacy +1, +1 Sigrun's Aid) vs DC 18 with the sitting"
   }
 }
