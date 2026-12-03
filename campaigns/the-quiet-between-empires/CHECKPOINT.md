@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **067** interrupted on the way to Kelda: two cast-out goblins in daylight want to trade
-- Rendered at: 2026-12-03T18:23:37Z
+- Checkpoint: **068** shade for the goblins; they offer the band chief's heir; clicking in the adit
+- Rendered at: 2026-12-03T18:34:35Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,9 +12,9 @@
 ## Scene
 
 - **Where:** the path below the upper lift-head of The Long Quiet, toward the terraces (surface), morning
-- **When:** 19 Arodus -1000 AR, 06:45
+- **When:** 19 Arodus -1000 AR, 06:46
 
-Session 3, scene 6. 06:45, 19 Arodus, the path down from the upper lift-head. On the way to find Kelda for her fee, Shavi is interrupted by two goblins (Karg and Sszarn) out of a side-adit of the dead workings, in daylight, their ear-pins torn out, asking in Goblin to trade. Kelda is somewhere on the terraces.
+Session 3, scene 6. 06:46, 19 Arodus, beside a boarded adit of the dead workings, below the upper lift-head. Shavi has made shade with Stepping Stones (sustained, aura up). Karg and Sszarn, cast-out goblins, want money urgently and offer to sell the band chief's infant heir, which Sszarn carries. Searchers of the band are clicking behind the adit boards, close.
 
 ## Party
 
