@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T16:17:16Z",
+  "updated_at": "2026-12-03T16:22:10Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
   "scene_count": 3,
-  "checkpoint_counter": 58,
+  "checkpoint_counter": 59,
   "last_checkpoint": {
-    "id": "058",
-    "name": "powder store door, round 1: Dagmar grabs Shavi; Shavi to act",
-    "at": "2026-12-03T16:17:16Z",
-    "slug": "powder-store-door-round-1-dagmar-grabs-shavi-shavi-to-act"
+    "id": "059",
+    "name": "round 1: Shavi raises her shield and pleads; the plea fails; Hero Point offer",
+    "at": "2026-12-03T16:22:10Z",
+    "slug": "round-1-shavi-raises-her-shield-and-pleads-the-plea-fails-he"
   },
   "time": {
     "calendar": "golarion",
@@ -214,7 +214,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Kinetic aura ACTIVE (channelled in meditation). Armor in Earth ACTIVE; stone shield 32/32 HP (Hardness 4, BT 16), not raised. Breastplate off, on the floor with the wooden shield. Languages include Goblin."
+      "notes": "Level 2. Kinetic aura ACTIVE. Armor in Earth ACTIVE; stone shield 32/32 HP (Hardness 4, BT 16), RAISED (round 1, until start of her next turn). Breastplate on the floor with the wooden shield. Languages include Goblin."
     }
   },
   "clocks": {
@@ -282,8 +282,8 @@
         "hp": null,
         "conditions": null,
         "dying": null,
-        "actions_remaining": 3,
-        "actions_spent": 0,
+        "actions_remaining": 2,
+        "actions_spent": 1,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
