@@ -175,6 +175,10 @@ contradicted but also are not treated as something the character has heard.
 | 159 | 19 Arodus -1000 AR | Shavi channelled her element and set Stepping Stones disks into the rock face beside the adit at head height, making a small stone awning. The goblins crowded into its shade. | session 3, scene 6 | known |
 | 160 | 19 Arodus -1000 AR | Karg wants **money, urgently**, and will not say why. His trade is not word of Orik. Sszarn carries, wrapped in rags against her chest, **a goblin infant**: Karg calls it "boss-whelp," the heir of the band's chief, and offers to sell it. | session 3, scene 6 (NPC Wants: money; oracle: no, and; meaning Modest / An heir) | known |
 | 161 | 19 Arodus -1000 AR | **Paired clicking** sounded behind the adit boards: the band wants what the two took, and its searchers are still in the workings, close. | session 3, scene 6 (random event: someone else wanted it, and is still in the building) | known |
+| 162 | 19 Arodus -1000 AR | No searchers followed Shavi and the two goblins into daylight. Instead, hammering and the scrape of wedges from the adit: **the band is boarding the upper adit shut from the inside**, sealing the dead upper workings. | session 3, scene 6 (oracle: No, and) |
+| 163 | 19 Arodus -1000 AR | No trees grow near the lift-head; the slope is scree and stunted heather. About 20 minutes down stands a **roofless charcoal-burner's hut** with a stone lintel and a cold beehive kiln that throws a band of real shade. | session 3, scene 6 (oracle: No, but) |
+| 164 | 19 Arodus -1000 AR | Shavi raised Stepping Stones awnings along the way so the goblins could walk in shade. | session 3, scene 6 |
+| 165 | 19 Arodus -1000 AR | Shavi offered **1 sp** for the infant heir. Karg refused it and countered at **8 sp**. | session 3, scene 6 (oracle: No; counter rolled) |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

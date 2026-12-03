@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **068** shade for the goblins; they offer the band chief's heir; clicking in the adit
-- Rendered at: 2026-12-03T18:34:35Z
+- Checkpoint: **069** walked the goblins to the burner's hut; Karg counters 8 sp for the heir
+- Rendered at: 2026-12-03T18:42:59Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the path below the upper lift-head of The Long Quiet, toward the terraces (surface), morning
-- **When:** 19 Arodus -1000 AR, 06:46
+- **Where:** a roofless charcoal-burner's hut off the terrace path, below the upper lift-head of The Long Quiet (surface), morning
+- **When:** 19 Arodus -1000 AR, 07:06
 
-Session 3, scene 6. 06:46, 19 Arodus, beside a boarded adit of the dead workings, below the upper lift-head. Shavi has made shade with Stepping Stones (sustained, aura up). Karg and Sszarn, cast-out goblins, want money urgently and offer to sell the band chief's infant heir, which Sszarn carries. Searchers of the band are clicking behind the adit boards, close.
+Shavi has led Karg and Sszarn ~20 minutes down off the lift-head path, raising Stepping Stones awnings as she goes, to a roofless charcoal-burner's hut with a stone lintel and a cold kiln that throws shade. No searchers followed into daylight; instead the adit is being boarded and wedged shut from inside (the band is sealing the dead upper workings). Shavi offered 1 sp for the infant heir; Karg refused and countered at 8 sp. Decision pending.
 
 ## Party
 

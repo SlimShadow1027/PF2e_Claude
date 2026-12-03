@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T18:34:35Z",
+  "updated_at": "2026-12-03T18:42:59Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
   "scene_count": 6,
-  "checkpoint_counter": 68,
+  "checkpoint_counter": 69,
   "last_checkpoint": {
-    "id": "068",
-    "name": "shade for the goblins; they offer the band chief's heir; clicking in the adit",
-    "at": "2026-12-03T18:34:35Z",
-    "slug": "shade-for-the-goblins-they-offer-the-band-chief-s-heir-click"
+    "id": "069",
+    "name": "walked the goblins to the burner's hut; Karg counters 8 sp for the heir",
+    "at": "2026-12-03T18:42:59Z",
+    "slug": "walked-the-goblins-to-the-burner-s-hut-karg-counters-8-sp-fo"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 406,
-    "elapsed_minutes": 1366
+    "minute_of_day": 426,
+    "elapsed_minutes": 1386
   },
-  "location": "the path below the upper lift-head of The Long Quiet, toward the terraces (surface), morning",
+  "location": "a roofless charcoal-burner's hut off the terrace path, below the upper lift-head of The Long Quiet (surface), morning",
   "party": {
     "level": 2,
     "xp": 190,
@@ -221,7 +221,7 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 3, scene 6. 06:46, 19 Arodus, beside a boarded adit of the dead workings, below the upper lift-head. Shavi has made shade with Stepping Stones (sustained, aura up). Karg and Sszarn, cast-out goblins, want money urgently and offer to sell the band chief's infant heir, which Sszarn carries. Searchers of the band are clicking behind the adit boards, close.",
+    "situation": "Shavi has led Karg and Sszarn ~20 minutes down off the lift-head path, raising Stepping Stones awnings as she goes, to a roofless charcoal-burner's hut with a stone lintel and a cold kiln that throws shade. No searchers followed into daylight; instead the adit is being boarded and wedged shut from inside (the band is sealing the dead upper workings). Shavi offered 1 sp for the infant heir; Karg refused and countered at 8 sp. Decision pending.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
     "present": "Shavi Beifong, Karg, Sszarn",
     "pending": "Shavi's response: the infant, the goblins, the clicking behind the boards"
