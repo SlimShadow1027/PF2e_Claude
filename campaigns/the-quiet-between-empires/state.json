@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-02T21:07:28Z",
+  "updated_at": "2026-12-03T01:47:34Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
-  "session_in_progress": false,
-  "session_number": 2,
-  "scene_count": 3,
-  "checkpoint_counter": 50,
+  "session_in_progress": true,
+  "session_number": 3,
+  "scene_count": 1,
+  "checkpoint_counter": 51,
   "last_checkpoint": {
-    "id": "050",
-    "name": "session 2: The Seal and the Warden",
-    "at": "2026-12-02T21:07:28Z",
-    "slug": "session-2-the-seal-and-the-warden"
+    "id": "051",
+    "name": "session 3 opens: Hilde Vornshield at the powder store door",
+    "at": "2026-12-03T01:47:34Z",
+    "slug": "session-3-opens-hilde-vornshield-at-the-powder-store-door"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 18,
-    "minute_of_day": 925,
-    "elapsed_minutes": 445
+    "minute_of_day": 1120,
+    "elapsed_minutes": 640
   },
   "location": "the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)",
   "party": {
@@ -91,7 +91,7 @@
       "perception": 6,
       "speed": 25,
       "str_mod": 4,
-      "hero_points": 0,
+      "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
         "current": 1,
@@ -229,9 +229,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 2 ended. The powder store off Dagmar's guardroom at the main lift, 15:25 on 18 Arodus. Shavi and Kelda are held there on Dagmar's order until the clan elders hear of it; Kelda's satchel is confiscated. Shavi 24/31, Focus 1/1, Hero Points 0. Orik is alive in goblin hands, taken east. Thrain and Astrid are at the barricade; Sigrun gave Shavi a look.",
-    "next_beats": "Level 2 is due (milestone, end of session 2): run /levelup at the top of session 3, before play. Then the long rest in the powder store, unless something interrupts it. Who sees reason first: Sigrun, Thrain, Astrid, or the elders? Kelda has not yet told the full map reading. The Band Roused is 3/4. Dagmar's vent guards (CANON 81) are moot now.",
-    "present": "Shavi Beifong, Kelda Vornshield",
-    "pending": "none"
+    "situation": "Session 3, scene 1. The powder store, 18:40 on 18 Arodus. Hilde Vornshield (clan elder, Kelda's grand-niece) has come without the elders' leave and offers to smuggle Kelda and Shavi up on the midnight lift run, before the elders sit at first shift. Awaiting Shavi's answer. The long rest has not begun. Level 2 is pending the player's Pathbuilder export; the rest's HP is held until then.",
+    "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
+    "present": "Shavi Beifong, Kelda Vornshield, Hilde Vornshield",
+    "pending": "Shavi's answer to Hilde's offer; armour on or off for the rest; Pathbuilder export"
   }
 }

@@ -3,25 +3,25 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **050** session 2: The Seal and the Warden
-- Rendered at: 2026-12-02T21:07:28Z
-- Session: 2 (not in session)
+- Checkpoint: **051** session 3 opens: Hilde Vornshield at the powder store door
+- Rendered at: 2026-12-03T01:47:34Z
+- Session: 3 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
 - **Where:** the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)
-- **When:** 18 Arodus -1000 AR, 15:25
+- **When:** 18 Arodus -1000 AR, 18:40
 
-Session 2 ended. The powder store off Dagmar's guardroom at the main lift, 15:25 on 18 Arodus. Shavi and Kelda are held there on Dagmar's order until the clan elders hear of it; Kelda's satchel is confiscated. Shavi 24/31, Focus 1/1, Hero Points 0. Orik is alive in goblin hands, taken east. Thrain and Astrid are at the barricade; Sigrun gave Shavi a look.
+Session 3, scene 1. The powder store, 18:40 on 18 Arodus. Hilde Vornshield (clan elder, Kelda's grand-niece) has come without the elders' leave and offers to smuggle Kelda and Shavi up on the midnight lift run, before the elders sit at first shift. Awaiting Shavi's answer. The long rest has not begun. Level 2 is pending the player's Pathbuilder export; the rest's HP is held until then.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 24/31 | 18 | +9 | +6 | +4 | +6 | 0 | 1/1 (refocused) | — |
+| Shavi Beifong | 24/31 | 18 | +9 | +6 | +4 | +6 | 1 | 1/1 (refocused) | — |
 
 ## Money and carried items
 
@@ -41,7 +41,7 @@ Session 2 ended. The powder store off Dagmar's guardroom at the main lift, 15:25
 
 ## Next likely beats
 
-Level 2 is due (milestone, end of session 2): run /levelup at the top of session 3, before play. Then the long rest in the powder store, unless something interrupts it. Who sees reason first: Sigrun, Thrain, Astrid, or the elders? Kelda has not yet told the full map reading. The Band Roused is 3/4. Dagmar's vent guards (CANON 81) are moot now.
+Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.
 
 ---
 

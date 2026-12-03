@@ -12,6 +12,7 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 | Dolf Emberhand | keeper of Emberhand's alehouse | The Long Quiet | indifferent | alive | Emberhand's / 18 Arodus -1000 AR | — |
 | Kelda Vornshield | the Last Witness; employer; GM-run sidekick | none now (retired clan archivist) | friendly (employer; Shavi accepted her terms) | alive | Dagmar's post, main lift / 18 Arodus -1000 AR, 15:20 | `npcs/kelda-vornshield.md` |
 | Dagmar Stonewell | mine-warden of The Long Quiet | The Long Quiet | **hostile** (oracle reaction −1) | alive | her post at the main-lift barricade / 18 Arodus -1000 AR, 15:20 | — |
+| Hilde Vornshield | clan elder of the Vornshields; Kelda's sister's granddaughter | The Long Quiet (Vornshield clan elders) | friendly (oracle reaction 17); wants Kelda out of the mountain before council | alive | the powder store / 18 Arodus -1000 AR, 18:40 | — |
 
 Disposition scale: `hostile` · `unfriendly` · `wary` · `indifferent` · `friendly` ·
 `helpful` · `devoted`
@@ -34,6 +35,7 @@ One line each so nobody starts sounding like everybody else.
 | Dolf Emberhand | few words, all practical | slow and flat | wipes the same spot on the bar while someone else is talking |
 | Dagmar Stonewell | short, flat, procedural; a working miner's words | clipped, gives orders as statements | counts heads in any room she walks into, aloud, under her breath |
 | Sigrun Truehammer | plain and blunt | steady | taps a knuckle on stone while thinking |
+| Hilde Vornshield | plain, clipped, a councillor's care with words | fast and low, as if overheard | will not say Kelda's name aloud; "my grandmother's sister" |
 | Kelda Vornshield | long, ornamented sentences, courtly and condescending; surveyor's precision underneath | languid, theatrical, darkly funny | calls the protagonist by the wrong name — a human guide dead two centuries — and corrects herself late or not at all |
 
 

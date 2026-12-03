@@ -6,6 +6,7 @@ appear in `CHECKPOINT.md`.
 
 - **Player:** player
 - **Kind:** pc
+- **Pronouns / presentation:** she/her. Androgynous and intersex (hermaphroditic); generally taken for a woman. Set by the player 2026-12-03.
 - **Level:** 1
 - **Ancestry / heritage:** Human — [Versatile Human](https://2e.aonprd.com/Heritages.aspx?ID=262) (Player Core p.63)
 - **Background:** [Waste Walker](https://2e.aonprd.com/Backgrounds.aspx?ID=279) (Guns & Gears (Remastered) p.123)
