@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T02:17:01Z",
+  "updated_at": "2026-12-03T03:13:50Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
-  "scene_count": 1,
-  "checkpoint_counter": 52,
+  "scene_count": 2,
+  "checkpoint_counter": 53,
   "last_checkpoint": {
-    "id": "052",
-    "name": "Kelda releases Shavi and takes Hilde's lift",
-    "at": "2026-12-03T02:17:01Z",
-    "slug": "kelda-releases-shavi-and-takes-hilde-s-lift"
+    "id": "053",
+    "name": "the night in the powder store: Kelda goes up at midnight; Shavi rests",
+    "at": "2026-12-03T03:13:50Z",
+    "slug": "the-night-in-the-powder-store-kelda-goes-up-at-midnight-shav"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
-    "day": 18,
-    "minute_of_day": 1120,
-    "elapsed_minutes": 640
+    "day": 19,
+    "minute_of_day": 240,
+    "elapsed_minutes": 1200
   },
   "location": "the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)",
   "party": {
@@ -96,7 +96,7 @@
       "focus": {
         "current": 1,
         "max": 1,
-        "refocus_available": false
+        "refocus_available": true
       },
       "spell_slots": {},
       "conditions": [],
@@ -229,9 +229,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 3, scene 1. The powder store, about 18:45 on 18 Arodus. Kelda has released Shavi and will go up with Hilde Vornshield on the midnight lift. Shavi means to go back down for Orik. Hilde is waiting to hear what Shavi does; the door locks behind them either way. The long rest has not begun; Shavi will sleep out of armour. Level 2 is pending the Pathbuilder export.",
+    "situation": "Session 3, scene 2. The powder store, 04:00 on 19 Arodus. Kelda left with Hilde on the midnight lift; Shavi is alone, rested (out of armour) and prepared. The elders sit at first shift; Dagmar has not yet opened the door. Shavi's level 2 is under review: HP is held at 24 until the build is confirmed, after which level-up and the rest bring her to full.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
-    "present": "Shavi Beifong, Kelda Vornshield, Hilde Vornshield",
-    "pending": "Shavi's next words to Hilde (stay locked in, or ask for something); Pathbuilder export for level 2"
+    "present": "Shavi Beifong",
+    "pending": "Level 2 build confirmation (feat feedback, the export's unexplained awarded feats, Stonebound access); then HP to full. Then Shavi's move before first shift."
   }
 }

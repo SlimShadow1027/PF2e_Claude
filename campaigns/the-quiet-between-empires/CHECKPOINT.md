@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **052** Kelda releases Shavi and takes Hilde's lift
-- Rendered at: 2026-12-03T02:17:01Z
+- Checkpoint: **053** the night in the powder store: Kelda goes up at midnight; Shavi rests
+- Rendered at: 2026-12-03T03:13:50Z
 - Session: 3 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,16 +12,16 @@
 ## Scene
 
 - **Where:** the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)
-- **When:** 18 Arodus -1000 AR, 18:40
+- **When:** 19 Arodus -1000 AR, 04:00
 
-Session 3, scene 1. The powder store, about 18:45 on 18 Arodus. Kelda has released Shavi and will go up with Hilde Vornshield on the midnight lift. Shavi means to go back down for Orik. Hilde is waiting to hear what Shavi does; the door locks behind them either way. The long rest has not begun; Shavi will sleep out of armour. Level 2 is pending the Pathbuilder export.
+Session 3, scene 2. The powder store, 04:00 on 19 Arodus. Kelda left with Hilde on the midnight lift; Shavi is alone, rested (out of armour) and prepared. The elders sit at first shift; Dagmar has not yet opened the door. Shavi's level 2 is under review: HP is held at 24 until the build is confirmed, after which level-up and the rest bring her to full.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 24/31 | 18 | +9 | +6 | +4 | +6 | 1 | 1/1 (refocused) | — |
+| Shavi Beifong | 24/31 | 18 | +9 | +6 | +4 | +6 | 1 | 1/1 | — |
 
 ## Money and carried items
 

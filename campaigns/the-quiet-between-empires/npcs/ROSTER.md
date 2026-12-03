@@ -10,9 +10,9 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 | Orik Hammerfast | miner; Thrain's shift-partner; returned from the impossible gallery | The Long Quiet | — (dazed; heard Shavi and Kelda agree to give him up) | alive, taken by the goblin escort east along the survey gallery | survey gallery by the seal / 18 Arodus -1000 AR, ~12:54 | — |
 | Astrid Orebound | Thrain Deepdelve's sister; householder, lower terraces | The Long Quiet | helpful (Diplomacy crit; dislikes Kelda) | alive | main-lift barricade, with Thrain / 18 Arodus -1000 AR, 15:20 | — |
 | Dolf Emberhand | keeper of Emberhand's alehouse | The Long Quiet | indifferent | alive | Emberhand's / 18 Arodus -1000 AR | — |
-| Kelda Vornshield | the Last Witness; employer; GM-run sidekick | none now (retired clan archivist) | friendly (employer; Shavi accepted her terms) | alive | Dagmar's post, main lift / 18 Arodus -1000 AR, 15:20 | `npcs/kelda-vornshield.md` |
+| Kelda Vornshield | the Last Witness; employer; GM-run sidekick | none now (retired clan archivist) | friendly (employer; Shavi accepted her terms) | alive; released Shavi; gone up on the midnight lift with Hilde | the powder store, leaving at midnight / 18 Arodus -1000 AR, 24:00 | `npcs/kelda-vornshield.md` |
 | Dagmar Stonewell | mine-warden of The Long Quiet | The Long Quiet | **hostile** (oracle reaction −1) | alive | her post at the main-lift barricade / 18 Arodus -1000 AR, 15:20 | — |
-| Hilde Vornshield | clan elder of the Vornshields; Kelda's sister's granddaughter | The Long Quiet (Vornshield clan elders) | friendly (oracle reaction 17); wants Kelda out of the mountain before council | alive | the powder store / 18 Arodus -1000 AR, 18:40 | — |
+| Hilde Vornshield | clan elder of the Vornshields; Kelda's sister's granddaughter | The Long Quiet (Vornshield clan elders) | friendly (oracle reaction 17); wants Kelda out of the mountain before council | alive | the powder store, taking Kelda to the midnight lift / 18 Arodus -1000 AR, 24:00 | — |
 
 Disposition scale: `hostile` · `unfriendly` · `wary` · `indifferent` · `friendly` ·
 `helpful` · `devoted`

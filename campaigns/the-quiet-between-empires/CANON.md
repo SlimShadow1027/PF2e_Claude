@@ -140,6 +140,9 @@ contradicted but also are not treated as something the character has heard.
 | 124 | 18 Arodus -1000 AR | Shavi told Hilde she was here for Kelda, not for Shavi, and asked Kelda whether she had more need of her: Shavi wants to go back for Orik. | session 3, scene 1 | known |
 | 125 | 18 Arodus -1000 AR | Kelda said she has no more need of Shavi: the deep cut is reached, and she is going up. She **will not tell Shavi the rest of what the map shows** while Shavi means to go east: "A map is a thing one follows, Haldren." Her fee for Shavi (15 gp plus 5 sp a day, as agreed) waits on the surface, due when Shavi comes up alive. | session 3, scene 1 (oracle: no, and) | known |
 | 126 | 18 Arodus -1000 AR | Kelda accepted Hilde's offer. She will go up on the midnight lift run. | session 3, scene 1 (oracle: yes) | known |
+| 127 | 18 Arodus -1000 AR | Shavi let Hilde and Kelda go without asking anything of Hilde. Hilde left the powder store at about 18:45 and the door was barred behind her. | session 3, scene 1 | known |
+| 128 | 18 Arodus -1000 AR | Shavi slept out of her breastplate from about 19:00. At midnight the bar lifted, Hilde came back, and Kelda left with her for the midnight lift run. The door was barred again behind them. Shavi woke for it and slept on. | session 3, scene 2 (Hilde's plan: "it works perfectly") | known |
+| 129 | 19 Arodus -1000 AR | Shavi woke at about 03:00 in the powder store, alone, and made her daily preparations by about 04:00. Nobody had come for her. | session 3, scene 2 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
