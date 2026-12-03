@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T16:22:10Z",
+  "updated_at": "2026-12-03T17:07:32Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
   "scene_count": 3,
-  "checkpoint_counter": 59,
+  "checkpoint_counter": 60,
   "last_checkpoint": {
-    "id": "059",
-    "name": "round 1: Shavi raises her shield and pleads; the plea fails; Hero Point offer",
-    "at": "2026-12-03T16:22:10Z",
-    "slug": "round-1-shavi-raises-her-shield-and-pleads-the-plea-fails-he"
+    "id": "060",
+    "name": "round 1: readied Demoralize frightens the guard; his grab critically fails",
+    "at": "2026-12-03T17:07:32Z",
+    "slug": "round-1-readied-demoralize-frightens-the-guard-his-grab-crit"
   },
   "time": {
     "calendar": "golarion",
@@ -242,7 +242,7 @@
     "objective": "Dagmar's side: pin Shavi and haul her to the elders. Shavi: defend without striking back until Dagmar backs down or witnesses arrive (the brawl raises the alarm; more guards and onlookers in about 5 rounds)",
     "map": null,
     "round": 1,
-    "turn_index": 1,
+    "turn_index": 2,
     "started_at": "2026-12-03T16:16:42Z",
     "combatants": [
       {
@@ -282,11 +282,11 @@
         "hp": null,
         "conditions": null,
         "dying": null,
-        "actions_remaining": 2,
-        "actions_spent": 1,
+        "actions_remaining": 0,
+        "actions_spent": 3,
         "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
+        "reaction_available": false,
+        "reaction_used_for": "Ready: Demoralize the guard",
         "position": "back of the powder store",
         "squad": null,
         "persistent": [],
@@ -307,14 +307,20 @@
           "max": 20,
           "temp": 0
         },
-        "conditions": [],
+        "conditions": [
+          {
+            "name": "frightened",
+            "value": 1,
+            "source": "Shavi Demoralize, round 1"
+          }
+        ],
         "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
+        "actions_remaining": 1,
+        "actions_spent": 2,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "guardroom, behind Dagmar",
+        "position": "adjacent to Shavi, beside Dagmar",
         "squad": null,
         "persistent": [],
         "sustained": [],
@@ -331,6 +337,6 @@
     "situation": "Session 3, scene 3. 06:00, 19 Arodus, the powder store doorway. Shavi called Dagmar a coward and refused to go before the elders. Dagmar ordered her guards to take Shavi by force; the night guard refused to move. Dagmar (reskin Watch Officer, lvl 3) and one guard (reskin Guard, lvl 1) are coming in to seize her, nonlethally. Initiative not yet rolled; awaiting Shavi's intent.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
     "present": "Shavi Beifong, Dagmar Stonewell, two of Dagmar's guards",
-    "pending": "Shavi's intent as Dagmar and the guard come in (sets the initiative skill)"
+    "pending": "Guard's Grapple critically failed: Shavi chooses to grab him, knock him prone, or do neither. Guard has 1 action left."
   }
 }

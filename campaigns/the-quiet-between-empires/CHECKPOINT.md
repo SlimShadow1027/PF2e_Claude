@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **059** round 1: Shavi raises her shield and pleads; the plea fails; Hero Point offer
-- Rendered at: 2026-12-03T16:22:10Z
+- Checkpoint: **060** round 1: readied Demoralize frightens the guard; his grab critically fails
+- Rendered at: 2026-12-03T17:07:32Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -46,8 +46,8 @@ The powder store door — round 1, objective: Dagmar's side: pin Shavi and haul 
 
    combatant              init           HP act   MAP rxn  pos   conditions
    Dagmar                   27        45/45 ◇◇◇     2 yes  adjacent to Shavi, in the powder store 
-→  Shavi Beifong            25        56/56 ◆◆◇     0 yes  back of the powder store grabbed
-   Guard                    20        20/20 ◆◆◆     0 yes  guardroom, behind Dagmar 
+   Shavi Beifong            25        56/56 ◇◇◇     0 used back of the powder store grabbed
+→  Guard                    20        20/20 ◆◇◇     0 yes  adjacent to Shavi, beside Dagmar frightened 1
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
