@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **064** the sitting: the lie is caught; Make an Impression fails; Hero Point offer
-- Rendered at: 2026-12-03T17:59:58Z
+- Checkpoint: **065** the sitting rules: Shavi put out of the hold, the dead workings excepted
+- Rendered at: 2026-12-03T18:10:15Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,16 +12,16 @@
 ## Scene
 
 - **Where:** the elders' sitting in the shift hall beside the main lift, lowest worked level of The Long Quiet
-- **When:** 19 Arodus -1000 AR, 06:10
+- **When:** 19 Arodus -1000 AR, 06:15
 
-Session 3, scene 4. 06:10, 19 Arodus, the elders' sitting in the shift hall. Six elders, Balin Coalmarrow presiding, Hilde Vornshield among them. Dagmar has laid her charge. Hilde denied claiming the elders' leave (says the guard misheard). The sitting is unfriendly to Shavi. Sigrun and her crew are present to speak. Balin has turned to Shavi.
+Session 3, scene 4. 06:25, 19 Arodus, the shift hall. The elders' sitting is hostile to Shavi and has put her out of the hold: up the main lift, forbidden the worked and lower levels. Balin ruled the dead upper workings are not the hold's concern. Hilde did not vote for it and will be dealt with separately. Shavi has 0 Hero Points.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 | — |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 0 | 1/1 | — |
 
 ## Money and carried items
 
@@ -37,7 +37,7 @@ Session 3, scene 4. 06:10, 19 Arodus, the elders' sitting in the shift hall. Six
 ## Quests
 
 - **Kelda's descent** — active · next lead: Kelda has released Shavi: no more need of her. Kelda goes up on Hilde's midnight lift run. Shavi's fee (15 gp plus 5 sp a day) waits on the surface, due when she comes up alive. Kelda will not tell the rest of the map while Shavi means to go east.
-- **Orik Hammerfast** — active · next lead: Surrendered to the goblin escort at the seal ~12:54, alive; taken east along the survey gallery toward the impossible gallery. Thrain: 'The count's still going.' Shavi means to go back for him after resting. Dagmar wants the clan elders to give leave.
+- **Orik Hammerfast** — active · next lead: Shavi is banished from the worked and lower levels by the elders' sitting, but Balin ruled the dead upper workings are not the hold's. Kelda's survey shaft starts in the upper workings and still carries the goblin rope; at its bottom, the seal and the gallery east where the goblins took Orik. The Band Roused stands at 3/4 in those workings.
 
 ## Next likely beats
 
