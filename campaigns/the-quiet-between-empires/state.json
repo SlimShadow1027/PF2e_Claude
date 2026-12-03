@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T17:41:46Z",
+  "updated_at": "2026-12-03T17:59:58Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
   "scene_count": 4,
-  "checkpoint_counter": 63,
+  "checkpoint_counter": 64,
   "last_checkpoint": {
-    "id": "063",
-    "name": "the sitting: Shavi testifies; Sigrun speaks for her",
-    "at": "2026-12-03T17:41:46Z",
-    "slug": "the-sitting-shavi-testifies-sigrun-speaks-for-her"
+    "id": "064",
+    "name": "the sitting: the lie is caught; Make an Impression fails; Hero Point offer",
+    "at": "2026-12-03T17:59:58Z",
+    "slug": "the-sitting-the-lie-is-caught-make-an-impression-fails-hero-"
   },
   "time": {
     "calendar": "golarion",
@@ -232,6 +232,6 @@
     "situation": "Session 3, scene 4. 06:10, 19 Arodus, the elders' sitting in the shift hall. Six elders, Balin Coalmarrow presiding, Hilde Vornshield among them. Dagmar has laid her charge. Hilde denied claiming the elders' leave (says the guard misheard). The sitting is unfriendly to Shavi. Sigrun and her crew are present to speak. Balin has turned to Shavi.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
     "present": "Shavi Beifong, the six elders (Balin Coalmarrow presiding, Hilde Vornshield), Dagmar Stonewell, Sigrun Truehammer and crew, guards",
-    "pending": "Shavi continues her testimony after Sigrun; then Make an Impression (Diplomacy +1, +1 Sigrun's Aid) vs DC 18 with the sitting"
+    "pending": "Make an Impression on the sitting rolled 11 vs DC 18 (failure). Hero Point reroll offered before the verdict. The sitting caught Shavi's lie about the night (+4 vs further lies)."
   }
 }
