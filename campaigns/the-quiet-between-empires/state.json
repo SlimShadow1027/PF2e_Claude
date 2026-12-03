@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T16:09:44Z",
+  "updated_at": "2026-12-03T16:17:16Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
   "scene_count": 3,
-  "checkpoint_counter": 57,
+  "checkpoint_counter": 58,
   "last_checkpoint": {
-    "id": "057",
-    "name": "Shavi calls Dagmar a coward; Dagmar orders her taken",
-    "at": "2026-12-03T16:09:44Z",
-    "slug": "shavi-calls-dagmar-a-coward-dagmar-orders-her-taken"
+    "id": "058",
+    "name": "powder store door, round 1: Dagmar grabs Shavi; Shavi to act",
+    "at": "2026-12-03T16:17:16Z",
+    "slug": "powder-store-door-round-1-dagmar-grabs-shavi-shavi-to-act"
   },
   "time": {
     "calendar": "golarion",
@@ -99,7 +99,17 @@
         "refocus_available": true
       },
       "spell_slots": {},
-      "conditions": [],
+      "conditions": [
+        {
+          "name": "grabbed",
+          "value": null,
+          "duration": {
+            "kind": "until-removed",
+            "remaining": null
+          },
+          "source": "Dagmar's Grapple, round 1; ends at the end of Dagmar's next turn unless she Grapples again"
+        }
+      ],
       "dying": 0,
       "wounded": 0,
       "doomed": 0,
@@ -227,7 +237,96 @@
       "lead": "Surrendered to the goblin escort at the seal ~12:54, alive; taken east along the survey gallery toward the impossible gallery. Thrain: 'The count's still going.' Shavi means to go back for him after resting. Dagmar wants the clan elders to give leave."
     }
   },
-  "encounter": null,
+  "encounter": {
+    "name": "The powder store door",
+    "objective": "Dagmar's side: pin Shavi and haul her to the elders. Shavi: defend without striking back until Dagmar backs down or witnesses arrive (the brawl raises the alarm; more guards and onlookers in about 5 rounds)",
+    "map": null,
+    "round": 1,
+    "turn_index": 1,
+    "started_at": "2026-12-03T16:16:42Z",
+    "combatants": [
+      {
+        "id": "dagmar",
+        "name": "Dagmar",
+        "side": "adversary",
+        "ref": null,
+        "initiative": 27,
+        "initiative_natural": null,
+        "hp": {
+          "current": 45,
+          "max": 45,
+          "temp": 0
+        },
+        "conditions": [],
+        "dying": 0,
+        "actions_remaining": 0,
+        "actions_spent": 3,
+        "map_step": 2,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "adjacent to Shavi, in the powder store",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": 3,
+        "notes": "",
+        "defeated": false
+      },
+      {
+        "id": "shavi-beifong",
+        "name": "Shavi Beifong",
+        "side": "party",
+        "ref": "shavi-beifong",
+        "initiative": 25,
+        "initiative_natural": null,
+        "hp": null,
+        "conditions": null,
+        "dying": null,
+        "actions_remaining": 3,
+        "actions_spent": 0,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "back of the powder store",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": null,
+        "notes": "",
+        "defeated": false
+      },
+      {
+        "id": "guard",
+        "name": "Guard",
+        "side": "adversary",
+        "ref": null,
+        "initiative": 20,
+        "initiative_natural": null,
+        "hp": {
+          "current": 20,
+          "max": 20,
+          "temp": 0
+        },
+        "conditions": [],
+        "dying": 0,
+        "actions_remaining": 3,
+        "actions_spent": 0,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "guardroom, behind Dagmar",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": 1,
+        "notes": "",
+        "defeated": false
+      }
+    ],
+    "log": [],
+    "telegraphed": true,
+    "telegraph_text": "Dagmar and one guard come in to pin Shavi and haul her before the elders, nonlethally; the night guard holds back; a brawl at the main lift raises the alarm, with more people in about 5 rounds"
+  },
   "notes": {
     "situation": "Session 3, scene 3. 06:00, 19 Arodus, the powder store doorway. Shavi called Dagmar a coward and refused to go before the elders. Dagmar ordered her guards to take Shavi by force; the night guard refused to move. Dagmar (reskin Watch Officer, lvl 3) and one guard (reskin Guard, lvl 1) are coming in to seize her, nonlethally. Initiative not yet rolled; awaiting Shavi's intent.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",

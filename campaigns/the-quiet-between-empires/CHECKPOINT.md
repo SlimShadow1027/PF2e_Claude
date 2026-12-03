@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **057** Shavi calls Dagmar a coward; Dagmar orders her taken
-- Rendered at: 2026-12-03T16:09:44Z
+- Checkpoint: **058** powder store door, round 1: Dagmar grabs Shavi; Shavi to act
+- Rendered at: 2026-12-03T16:17:16Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -21,7 +21,7 @@ Session 3, scene 3. 06:00, 19 Arodus, the powder store doorway. Shavi called Dag
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 | — |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 | grabbed |
 
 ## Money and carried items
 
@@ -38,6 +38,20 @@ Session 3, scene 3. 06:00, 19 Arodus, the powder store doorway. Shavi called Dag
 
 - **Kelda's descent** — active · next lead: Kelda has released Shavi: no more need of her. Kelda goes up on Hilde's midnight lift run. Shavi's fee (15 gp plus 5 sp a day) waits on the surface, due when she comes up alive. Kelda will not tell the rest of the map while Shavi means to go east.
 - **Orik Hammerfast** — active · next lead: Surrendered to the goblin escort at the seal ~12:54, alive; taken east along the survey gallery toward the impossible gallery. Thrain: 'The count's still going.' Shavi means to go back for him after resting. Dagmar wants the clan elders to give leave.
+
+## Live encounter
+
+```
+The powder store door — round 1, objective: Dagmar's side: pin Shavi and haul her to the elders. Shavi: defend without striking back until Dagmar backs down or witnesses arrive (the brawl raises the alarm; more guards and onlookers in about 5 rounds)
+
+   combatant              init           HP act   MAP rxn  pos   conditions
+   Dagmar                   27        45/45 ◇◇◇     2 yes  adjacent to Shavi, in the powder store 
+→  Shavi Beifong            25        56/56 ◆◆◆     0 yes  back of the powder store grabbed
+   Guard                    20        20/20 ◆◆◆     0 yes  guardroom, behind Dagmar 
+```
+
+This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
+initiative order, current turn, actions spent, MAP step, reactions, HP, conditions and positions.
 
 ## Next likely beats
 
