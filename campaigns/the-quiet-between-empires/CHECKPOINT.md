@@ -3,9 +3,9 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **070** bought the heir for a gold piece; paid off by Kelda; on the valley road
-- Rendered at: 2026-12-03T19:09:20Z
-- Session: 3 (in progress)
+- Checkpoint: **071** session 3: Carried Out
+- Rendered at: 2026-12-03T19:32:32Z
+- Session: 3 (not in session)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
@@ -36,12 +36,12 @@ On the valley road below The Long Quiet's terraces, ~07:51 on 19 Arodus, carryin
 
 ## Quests
 
-- **Kelda's descent** — active · next lead: Kelda has released Shavi: no more need of her. Kelda goes up on Hilde's midnight lift run. Shavi's fee (15 gp plus 5 sp a day) waits on the surface, due when she comes up alive. Kelda will not tell the rest of the map while Shavi means to go east.
-- **Orik Hammerfast** — active · next lead: Shavi is banished from the worked and lower levels by the elders' sitting, but Balin ruled the dead upper workings are not the hold's. Kelda's survey shaft starts in the upper workings and still carries the goblin rope; at its bottom, the seal and the gallery east where the goblins took Orik. The Band Roused stands at 3/4 in those workings.
+- **Kelda's descent** — completed · next lead: Completed 19 Arodus: Kelda paid 16 gp and gave the healer's toolkit; she waits at Emberhand's for her satchel.
+- **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
 
 ## Next likely beats
 
-End of session 3 likely. Open threads: the band and its missing heir (clock The Band Roused 3/4); Orik still held east; Kelda's satchel with Dagmar; Hilde's denial; caring for an infant goblin on the road; new work via the ore-trains.
+Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Ask the overdue difficulty check-in at session open.
 
 ---
 

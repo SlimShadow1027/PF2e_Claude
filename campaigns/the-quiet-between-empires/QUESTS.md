@@ -8,45 +8,33 @@ no memory reads to know where to point.
 
 ## Active
 
-### Kelda's descent
-
-- **Status:** active (accepted 18 Arodus -1000 AR)
-- **Given by:** Kelda Vornshield, at Emberhand's in The Long Quiet
-- **What is wanted:** guide and guard Kelda down to the deep cut below The Long Quiet. Her route runs
-  through the abandoned upper workings, where the organised goblins are, then down her old survey shaft.
-  This bypasses Dagmar Stonewell's barricade at the main lift.
-- **Next lead:** at the seal of the deep cut, bottom of the survey shaft. It is intact and Kelda knows the
-  sign that opens it. Goblin tracks run east along the survey gallery toward the impossible gallery.
-  Dagmar learns of the shaft at shift's end (about 18:00, 18 Arodus).
-- **What is at stake:** Kelda's life (13 HP, 20 ft Speed) and whatever is at the bottom. A miner is
-  missing in the gallery that should not exist.
-- **Reward discussed:** 5 sp per day, plus 15 gp on returning to the surface alive.
-
-### Orik Hammerfast
-
-- **Status:** active (found alive, 18 Arodus -1000 AR, 12:52)
-- **Given by:** Sigrun Truehammer, his crew boss ("I'll take a boot"). Thrain Deepdelve keeps his count.
-- **What is wanted:** bring Orik, or word of him, back to Sigrun and Thrain.
-- **Next lead:** he's standing in front of you at the seal, bound with goblin cord, counting. Find out where
-  the goblins were taking him and why, and whether he is what he seems.
-- **What is at stake:** a man three weeks lost, and the only other witness to the impossible gallery.
-- **Reward discussed:** none.
+_None active. The road is open._
 
 ## Dormant
 
 Threads that have gone quiet but are not finished.
 
-### _Quest name_
+### Orik Hammerfast
 
-- **Status:** dormant since _(in-world date)_
-- **Why it stalled:**
-- **What would wake it:**
+- **Status:** dormant since 19 Arodus -1000 AR (found alive 18 Arodus, 12:52; surrendered to the goblins)
+- **Given by:** Sigrun Truehammer, his crew boss ("I'll take a boot"). Thrain Deepdelve keeps his count.
+- **What is wanted:** bring Orik, or word of him, back to Sigrun and Thrain.
+- **Next lead:** taken **east** along the survey gallery from the seal by the goblin escort (18 Arodus). Shavi is
+  banished from the worked and lower levels, but Balin ruled the dead upper workings are "between you and the
+  goblins": Kelda's survey shaft starts there and leads to the seal. The band has sealed the upper adit from
+  inside. Thrain: "He's not dead. The count's still going."
+- **What is at stake:** a man three weeks lost, and the only other witness to the impossible gallery.
+- **Reward discussed:** none.
+- **Why it stalled:** Shavi was banished from the hold and went to look for new work elsewhere, meaning to come
+  back once stronger.
+- **What would wake it:** Shavi returning to the dead upper workings; word of Orik from Sigrun, Thrain or Kelda;
+  the band moving.
 
 ## Completed
 
 | Quest | Finished (in-world) | Outcome | Reward taken |
 |---|---|---|---|
-| | | | |
+| Kelda's descent | 19 Arodus -1000 AR | Kelda reached the deep cut, read its map, and came up alive (by Hilde's midnight lift). Shavi was banished from the hold for it. | 16 gp (15 gp + 5 sp/day for 2 days), and the healer's toolkit as a gift |
 
 ## Failed or abandoned
 
@@ -58,4 +46,9 @@ Threads that have gone quiet but are not finished.
 
 Loose ends: a name overheard, a door not opened, a debt unpaid.
 
-- _(thread)_
+- **Little Karg**, the goblin boss's infant heir, bought for 1 gp from the outcasts Karg and Sszarn. Shavi carries it.
+- Why Karg needs money urgently; why the two were cast out.
+- Kelda's satchel, held by Dagmar; the rest of the map. Kelda waits at Emberhand's.
+- Hilde Vornshield's conduct, to be judged by the sitting.
+- The necklace of dwarven teeth, taken by the sitting "for the dead."
+- The ore-trains on the valley road hire guards (Kelda).
