@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **065** the sitting rules: Shavi put out of the hold, the dead workings excepted
-- Rendered at: 2026-12-03T18:10:15Z
+- Checkpoint: **066** Shavi's parting words; the necklace taken; up the lift to the surface
+- Rendered at: 2026-12-03T18:19:22Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the elders' sitting in the shift hall beside the main lift, lowest worked level of The Long Quiet
-- **When:** 19 Arodus -1000 AR, 06:15
+- **Where:** the upper lift-head of The Long Quiet, on the flank of Maza-Khad (surface), morning
+- **When:** 19 Arodus -1000 AR, 06:40
 
-Session 3, scene 4. 06:25, 19 Arodus, the shift hall. The elders' sitting is hostile to Shavi and has put her out of the hold: up the main lift, forbidden the worked and lower levels. Balin ruled the dead upper workings are not the hold's concern. Hilde did not vote for it and will be dealt with separately. Shavi has 0 Hero Points.
+Session 3, scene 5. 06:40, 19 Arodus, the upper lift-head on the surface. Shavi is banished from the worked and lower levels; the dead upper workings are not the hold's concern. Her breastplate and shield were returned; the necklace of dwarven teeth was confiscated. Kelda is somewhere on the surface with Shavi's fee. Orik is below, east of the seal. The Band Roused is 3/4.
 
 ## Party
 
@@ -28,7 +28,7 @@ Session 3, scene 4. 06:25, 19 Arodus, the shift hall. The elders' sitting is hos
 - **Purse:** 2 gp, 2 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
 - **Shavi Beifong** Bulk 6.4 (encumbered after 9, max 14)
-  - Shavi Beifong: Breastplate (worn), Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Healer's toolkit (bought by Kelda, lent to Shavi), Caltrops, Necklace of dwarven teeth (from the goblin commando)
+  - Shavi Beifong: Breastplate (worn), Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Healer's toolkit (bought by Kelda, lent to Shavi), Caltrops
 
 ## Clocks
 
