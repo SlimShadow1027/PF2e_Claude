@@ -144,8 +144,8 @@ penalty applies.
 ### Stone shield (homebrew, part of Armor in Earth)
 
 Hardness = armour proficiency bonus (**4** at level 2); HP = 8 × Hardness (**32**); broken threshold half (**16**).
-Forms with Armor in Earth and lasts as long as it does. Current HP is tracked in `state.json` notes. Recovery rule
-pending. The wooden shield is now a spare.
+Forms with Armor in Earth and lasts as long as it does. Current HP is tracked in `state.json` notes. **Recovery:** 10 minutes re-channelling out of combat restores all HP;
+destroyed means it cannot re-form until the next daily preparations. The wooden shield is now a spare.
 
 ## Opening round
 

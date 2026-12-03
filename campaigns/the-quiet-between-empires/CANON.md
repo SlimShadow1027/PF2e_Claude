@@ -145,6 +145,8 @@ contradicted but also are not treated as something the character has heard.
 | 129 | 19 Arodus -1000 AR | Shavi woke at about 03:00 in the powder store, alone, and made her daily preparations by about 04:00. Nobody had come for her. | session 3, scene 2 | known |
 | 130 | 19 Arodus -1000 AR | From about 04:00 to first shift Shavi sat in meditation in the powder store, drawing earth into herself. Stone gathered over her arms into armour; a stone shield formed on one arm and the shape of a hammer in the other hand. | session 3, scene 3 (player narration of level 2) | known |
 | 131 | 19 Arodus -1000 AR | At first shift, about 06:00, **Dagmar Stonewell** lifted the bar of the powder store herself, with two guards. | session 3, scene 3 (oracle scene: as expected) | known |
+| 132 | 19 Arodus -1000 AR | Shavi told Dagmar that Kelda wasn't there, that she had no idea how Kelda got through the barred door, and suggested the door had not been barred and Kelda had simply walked out. Dagmar did not believe her (Lie failed). | session 3, scene 3 | known |
+| 133 | 19 Arodus -1000 AR | The guard who stood the powder-store door overnight told Dagmar that **Elder Hilde Vornshield** came twice, in the evening and at the midnight lift, saying the elders had sent her, and left with Kelda the second time. He said the outlander never came past the doorway and was asleep. | session 3, scene 3 (oracle: yes, and) | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

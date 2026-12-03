@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **055** house rules settled; first shift: Dagmar opens the door
-- Rendered at: 2026-12-03T13:36:36Z
+- Checkpoint: **056** Dagmar at the door: the lie fails; the guard names Hilde
+- Rendered at: 2026-12-03T14:05:39Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -14,7 +14,7 @@
 - **Where:** the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)
 - **When:** 19 Arodus -1000 AR, 06:00
 
-Session 3, scene 3. 06:00, 19 Arodus, first shift. Dagmar Stonewell and two guards have lifted the bar of the powder store and found Shavi alone, sitting in Armor in Earth with her kinetic aura up. Kelda is gone (up on Hilde's midnight lift; Dagmar does not yet know how). The elders sit this shift.
+Session 3, scene 3. 06:00, 19 Arodus, the powder store doorway. Shavi's Lie to Dagmar failed: Dagmar has +4 against further lies in this conversation. The night guard named Elder Hilde Vornshield as the one who came twice, claiming the elders' leave, and took Kelda at midnight; he said Shavi never left the room. Dagmar knows the elders are sitting now. Shavi is in Armor in Earth with her aura up.
 
 ## Party
 
