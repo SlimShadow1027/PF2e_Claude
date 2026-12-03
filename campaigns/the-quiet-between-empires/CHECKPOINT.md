@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **069** walked the goblins to the burner's hut; Karg counters 8 sp for the heir
-- Rendered at: 2026-12-03T18:42:59Z
+- Checkpoint: **070** bought the heir for a gold piece; paid off by Kelda; on the valley road
+- Rendered at: 2026-12-03T19:09:20Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** a roofless charcoal-burner's hut off the terrace path, below the upper lift-head of The Long Quiet (surface), morning
-- **When:** 19 Arodus -1000 AR, 07:06
+- **Where:** the valley road below the terraces of The Long Quiet (surface), heading away, morning
+- **When:** 19 Arodus -1000 AR, 07:51
 
-Shavi has led Karg and Sszarn ~20 minutes down off the lift-head path, raising Stepping Stones awnings as she goes, to a roofless charcoal-burner's hut with a stone lintel and a cold kiln that throws shade. No searchers followed into daylight; instead the adit is being boarded and wedged shut from inside (the band is sealing the dead upper workings). Shavi offered 1 sp for the infant heir; Karg refused and countered at 8 sp. Decision pending.
+On the valley road below The Long Quiet's terraces, ~07:51 on 19 Arodus, carrying the goblin boss's infant heir (Little Karg) bought from the outcasts Karg and Sszarn for 1 gp. Paid off by Kelda (16 gp + the healer's toolkit); Kelda stays at Emberhand's until she gets her satchel back from Dagmar. The band sealed the upper adit from inside; whether it hunts for the heir after nightfall is open. Shavi is looking for new work; the ore-trains down the valley road hire guards.
 
 ## Party
 
@@ -25,10 +25,10 @@ Shavi has led Karg and Sszarn ~20 minutes down off the lift-head path, raising S
 
 ## Money and carried items
 
-- **Purse:** 2 gp, 2 sp, 7 cp
+- **Purse:** 17 gp, 2 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
 - **Shavi Beifong** Bulk 6.4 (encumbered after 9, max 14)
-  - Shavi Beifong: Breastplate (worn), Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Healer's toolkit (bought by Kelda, lent to Shavi), Caltrops
+  - Shavi Beifong: Breastplate (worn), Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda)
 
 ## Clocks
 
@@ -41,7 +41,7 @@ Shavi has led Karg and Sszarn ~20 minutes down off the lift-head path, raising S
 
 ## Next likely beats
 
-Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.
+End of session 3 likely. Open threads: the band and its missing heir (clock The Band Roused 3/4); Orik still held east; Kelda's satchel with Dagmar; Hilde's denial; caring for an infant goblin on the road; new work via the ore-trains.
 
 ---
 

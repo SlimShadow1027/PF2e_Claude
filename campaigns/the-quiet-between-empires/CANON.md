@@ -179,6 +179,15 @@ contradicted but also are not treated as something the character has heard.
 | 163 | 19 Arodus -1000 AR | No trees grow near the lift-head; the slope is scree and stunted heather. About 20 minutes down stands a **roofless charcoal-burner's hut** with a stone lintel and a cold beehive kiln that throws a band of real shade. | session 3, scene 6 (oracle: No, but) |
 | 164 | 19 Arodus -1000 AR | Shavi raised Stepping Stones awnings along the way so the goblins could walk in shade. | session 3, scene 6 |
 | 165 | 19 Arodus -1000 AR | Shavi offered **1 sp** for the infant heir. Karg refused it and countered at **8 sp**. | session 3, scene 6 (oracle: No; counter rolled) |
+| 166 | 19 Arodus -1000 AR | Shavi flicked Karg **a gold piece** (more than the 8 sp he asked), took the infant and left at a run. Karg and Sszarn stayed in the shade of the burner's hut, stuck there until nightfall. | session 3, scene 6 |
+| 167 | 19 Arodus -1000 AR | Sszarn gave the infant up willingly. She handed over her **rag sling** with it and told Shavi in Goblin: it eats soft meat, grubs and goat's milk, and it bites. | session 3, scene 6 (oracle: Yes, and) |
+| 168 | 19 Arodus -1000 AR | The infant heir is called **"Little Karg."** Per Sszarn, the boss named it for Karg "back when Karg was something." | session 3, scene 6 (name rolled on Goblin Names: 12) |
+| 169 | 19 Arodus -1000 AR | Shavi found Kelda at **Emberhand's** on the terraces at about 07:30 and gave her a hurried account: the failed lie, the elders' sitting, Hilde's denial, the banishment, and the goblins. | session 3, scene 7 (oracle: Yes) |
+| 170 | 19 Arodus -1000 AR | Kelda paid Shavi's fee in full on the spot: **16 gp** (15 gp, plus 5 sp a day for 18–19 Arodus). | session 3, scene 7 (oracle: Yes, and) |
+| 171 | 19 Arodus -1000 AR | Kelda gave Shavi the **healer's toolkit** outright. | session 3, scene 7 (oracle: Yes, and) |
+| 172 | 19 Arodus -1000 AR | Kelda reacted to the goblin infant with open delight and said why: in her long life she has seen dwarves wall up a problem and call it solved a hundred times, and this is the first time she has seen anyone **carry one out**. | session 3, scene 7 (oracle reaction 20: helpful) |
+| 173 | 19 Arodus -1000 AR | Kelda is staying at Emberhand's for now: she will not leave the mountain without her satchel, which Dagmar still holds. She told Shavi the ore-trains go down the **valley road** and always hire guards, and that she can be found at Emberhand's while her satchel stays in the mountain. | session 3, scene 7 |
+| 174 | 19 Arodus -1000 AR | By about 07:51 Shavi was on the valley road below the terraces, heading away, carrying Little Karg. | session 3, scene 7 |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

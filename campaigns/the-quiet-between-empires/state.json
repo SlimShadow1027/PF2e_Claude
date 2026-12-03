@@ -3,34 +3,34 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T18:42:59Z",
+  "updated_at": "2026-12-03T19:09:20Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
-  "scene_count": 6,
-  "checkpoint_counter": 69,
+  "scene_count": 13,
+  "checkpoint_counter": 70,
   "last_checkpoint": {
-    "id": "069",
-    "name": "walked the goblins to the burner's hut; Karg counters 8 sp for the heir",
-    "at": "2026-12-03T18:42:59Z",
-    "slug": "walked-the-goblins-to-the-burner-s-hut-karg-counters-8-sp-fo"
+    "id": "070",
+    "name": "bought the heir for a gold piece; paid off by Kelda; on the valley road",
+    "at": "2026-12-03T19:09:20Z",
+    "slug": "bought-the-heir-for-a-gold-piece-paid-off-by-kelda-on-the-va"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 426,
-    "elapsed_minutes": 1386
+    "minute_of_day": 471,
+    "elapsed_minutes": 1431
   },
-  "location": "a roofless charcoal-burner's hut off the terrace path, below the upper lift-head of The Long Quiet (surface), morning",
+  "location": "the valley road below the terraces of The Long Quiet (surface), heading away, morning",
   "party": {
     "level": 2,
     "xp": 190,
     "gold": {
       "pp": 0,
-      "gp": 2,
+      "gp": 17,
       "sp": 2,
       "cp": 7
     },
@@ -179,24 +179,24 @@
           "level": null
         },
         {
-          "name": "Healer's toolkit (bought by Kelda, lent to Shavi)",
-          "qty": 1,
-          "bulk": "1",
-          "kind": "gear",
-          "charges": null,
-          "level": 0
-        },
-        {
           "name": "Caltrops",
           "qty": 1,
           "bulk": "L",
           "kind": "consumable",
           "charges": null,
           "level": null
+        },
+        {
+          "name": "Healer's toolkit (gift from Kelda)",
+          "qty": 1,
+          "bulk": "1",
+          "kind": "gear",
+          "charges": null,
+          "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Kinetic aura ACTIVE. Stepping Stones sustained as an awning on the rock face (shade for the goblins). Armor in Earth not up. Breastplate carried, not worn. Banished from the worked and lower levels. Languages include Goblin."
+      "notes": "Level 2. Kinetic aura ACTIVE. Armor in Earth not up. Breastplate carried, not worn. Banished from the worked and lower levels. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling: it eats soft meat, grubs, goat's milk; it bites."
     }
   },
   "clocks": {
@@ -221,8 +221,8 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Shavi has led Karg and Sszarn ~20 minutes down off the lift-head path, raising Stepping Stones awnings as she goes, to a roofless charcoal-burner's hut with a stone lintel and a cold kiln that throws shade. No searchers followed into daylight; instead the adit is being boarded and wedged shut from inside (the band is sealing the dead upper workings). Shavi offered 1 sp for the infant heir; Karg refused and countered at 8 sp. Decision pending.",
-    "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
+    "situation": "On the valley road below The Long Quiet's terraces, ~07:51 on 19 Arodus, carrying the goblin boss's infant heir (Little Karg) bought from the outcasts Karg and Sszarn for 1 gp. Paid off by Kelda (16 gp + the healer's toolkit); Kelda stays at Emberhand's until she gets her satchel back from Dagmar. The band sealed the upper adit from inside; whether it hunts for the heir after nightfall is open. Shavi is looking for new work; the ore-trains down the valley road hire guards.",
+    "next_beats": "End of session 3 likely. Open threads: the band and its missing heir (clock The Band Roused 3/4); Orik still held east; Kelda's satchel with Dagmar; Hilde's denial; caring for an infant goblin on the road; new work via the ore-trains.",
     "present": "Shavi Beifong, Karg, Sszarn",
     "pending": "Shavi's response: the infant, the goblins, the clicking behind the boards"
   }

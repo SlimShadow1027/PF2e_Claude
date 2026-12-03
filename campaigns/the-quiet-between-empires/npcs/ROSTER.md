@@ -10,12 +10,13 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 | Orik Hammerfast | miner; Thrain's shift-partner; returned from the impossible gallery | The Long Quiet | — (dazed; heard Shavi and Kelda agree to give him up) | alive, taken by the goblin escort east along the survey gallery | survey gallery by the seal / 18 Arodus -1000 AR, ~12:54 | — |
 | Astrid Orebound | Thrain Deepdelve's sister; householder, lower terraces | The Long Quiet | helpful (Diplomacy crit; dislikes Kelda) | alive | main-lift barricade, with Thrain / 18 Arodus -1000 AR, 15:20 | — |
 | Dolf Emberhand | keeper of Emberhand's alehouse | The Long Quiet | indifferent | alive | Emberhand's / 18 Arodus -1000 AR | — |
-| Kelda Vornshield | the Last Witness; employer; GM-run sidekick | none now (retired clan archivist) | friendly (employer; Shavi accepted her terms) | alive; released Shavi; gone up on the midnight lift with Hilde | the powder store, leaving at midnight / 18 Arodus -1000 AR, 24:00 | `npcs/kelda-vornshield.md` |
+| Kelda Vornshield | the Last Witness; former employer; GM-run sidekick | none now (retired clan archivist) | **helpful** (reaction 20, to the goblin infant); paid Shavi in full | alive; staying until she has her satchel back from Dagmar | Emberhand's, the terraces / 19 Arodus -1000 AR, ~07:45 | `npcs/kelda-vornshield.md` |
 | Dagmar Stonewell | mine-warden of The Long Quiet | The Long Quiet | **hostile** (oracle reaction −1) | alive | her post at the main-lift barricade / 18 Arodus -1000 AR, 15:20 | — |
 | Hilde Vornshield | clan elder of the Vornshields; Kelda's sister's granddaughter | The Long Quiet (Vornshield clan elders) | friendly (oracle reaction 17); wants Kelda out of the mountain before council | alive; denied before the sitting that she claimed the elders' leave | the shift hall, sitting as elder / 19 Arodus -1000 AR, 06:10 | — |
 | Balin Coalmarrow | presiding clan elder of The Long Quiet | The Long Quiet (clan elders) | **hostile** (the sitting as a body; Make an Impression critical failure) | alive | the shift hall, presiding / 19 Arodus -1000 AR, 06:10 | — |
-| Karg the Regrettable | goblin, cast out of the band (ear-pins torn out) | none now (formerly the goblin band) | indifferent (oracle reaction 14); wants to trade | alive | path below the upper lift-head, in daylight / 19 Arodus -1000 AR, 06:45 | `bestiary/goblin-warrior.md` |
-| Sszarn Dustwing | goblin, cast out with Karg | none now (formerly the goblin band) | indifferent | alive | with Karg / 19 Arodus -1000 AR, 06:45 | `bestiary/goblin-warrior.md` |
+| Karg the Regrettable | goblin, cast out of the band (ear-pins torn out) | none now (formerly the goblin band) | indifferent; sold the heir for 1 gp | alive | roofless charcoal-burner's hut, waiting for nightfall / 19 Arodus -1000 AR, ~07:10 | `bestiary/goblin-warrior.md` |
+| Sszarn Dustwing | goblin, cast out with Karg | none now (formerly the goblin band) | indifferent to warm (gave the infant up willingly, with care instructions) | alive | with Karg at the burner's hut / 19 Arodus -1000 AR, ~07:10 | `bestiary/goblin-warrior.md` |
+| Little Karg | goblin infant; heir of the band's boss | the goblin band (by blood) | — (an infant; bites) | alive | carried by Shavi in Sszarn's rag sling / 19 Arodus -1000 AR, 07:51 | — |
 
 Disposition scale: `hostile` · `unfriendly` · `wary` · `indifferent` · `friendly` ·
 `helpful` · `devoted`
@@ -40,7 +41,7 @@ One line each so nobody starts sounding like everybody else.
 | Sigrun Truehammer | plain and blunt | steady | taps a knuckle on stone while thinking |
 | Hilde Vornshield | plain, clipped, a councillor's care with words | fast and low, as if overheard | will not say Kelda's name aloud; "my grandmother's sister" |
 | Balin Coalmarrow | formal, old council phrasing; uses full names and clan names | slow and deliberate, lets silences run | turns a ring of clan-iron on his thumb while others talk |
-| Kelda Vornshield | long, ornamented sentences, courtly and condescending; surveyor's precision underneath | languid, theatrical, darkly funny | calls the protagonist by the wrong name — a human guide dead two centuries — and corrects herself late or not at all |
+| Kelda Vornshield | the Last Witness; former employer; GM-run sidekick | none now (retired clan archivist) | **helpful** (reaction 20, to the goblin infant); paid Shavi in full | alive; staying until she has her satchel back from Dagmar | Emberhand's, the terraces / 19 Arodus -1000 AR, ~07:45 | `npcs/kelda-vornshield.md` |
 
 
 ## The Last Witness — Kelda Vornshield (built 2026-10-12 — `npcs/kelda-vornshield.md`)
