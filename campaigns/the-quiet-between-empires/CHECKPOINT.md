@@ -3,10 +3,10 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **053** the night in the powder store: Kelda goes up at midnight; Shavi rests
-- Rendered at: 2026-12-03T03:13:50Z
+- Checkpoint: **054** level 2
+- Rendered at: 2026-12-03T05:02:54Z
 - Session: 3 (in progress)
-- Party level 1, 190 XP
+- Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
@@ -14,14 +14,14 @@
 - **Where:** the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)
 - **When:** 19 Arodus -1000 AR, 04:00
 
-Session 3, scene 2. The powder store, 04:00 on 19 Arodus. Kelda left with Hilde on the midnight lift; Shavi is alone, rested (out of armour) and prepared. The elders sit at first shift; Dagmar has not yet opened the door. Shavi's level 2 is under review: HP is held at 24 until the build is confirmed, after which level-up and the rest bring her to full.
+Session 3, scene 2. The powder store, 04:00 on 19 Arodus. Kelda left with Hilde on the midnight lift; Shavi is alone, rested and prepared, now level 2 at 56/56. The elders sit at first shift; Dagmar has not yet opened the door.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 24/31 | 18 | +9 | +6 | +4 | +6 | 1 | 1/1 | — |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 | — |
 
 ## Money and carried items
 

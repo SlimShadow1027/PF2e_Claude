@@ -84,6 +84,8 @@ Anything here is this table's invention and is marked as such.
 | **Kelda's HP and Speed** | The sidekick's Court Historian base (NPC Core p.12, −1) runs at **13 HP** (not 7) and **20 ft** (not 25) | Player's derivation from dwarf ancestry: 10 + 4 − 1 Con; dwarf Speed | slightly easier — she survives one early hit; slower to evacuate |
 | **Bonus Lore: Underground** | Shavi is trained in Underground Lore outside the build's skill count | On-theme grant at the player's request; Warfare Lore dropped | negligible |
 | **Gloomseer prerequisite waived** | Gloomseer (Character Guide p.12, legacy) lists *Nidalese ethnicity* as a prerequisite; ignored here | Player's choice. In the fiction, Shavi's eyes adapted from long years among dwarves and underground | minor — low-light vision |
+| **Favored Terrain and own impulses** | Difficult terrain created by Shavi's own earth impulses (e.g. Tremor) counts as non-magical for her Favored Terrain | As written, Favored Terrain ignores only non-magical difficult terrain, and an impulse's terrain is magical; player wanted the Tremor + Favored Terrain synergy | slightly easier — only Shavi's own movement |
+| **Stonebound Dedication access** | The uncommon Stonebound archetype (Pathfinder #195 p.83) is available | On-theme for an earth kineticist among dwarves | neutral — access, not numbers |
 | **ABP attack potency on impulses** | Automatic Bonus Progression's attack potency (+1 at 2, +2 at 10, +3 at 16) also applies to **impulse attack rolls**, Elemental Blast included | As written it covers only "weapons and unarmed attacks" (GM Core p.83); a blast is neither, and the kineticist's usual source, a gate attenuator, has no place under ABP | neutral — keeps the blast on the published curve rather than above it |
 | **Dual-class HP stacks** | A dual-class character gains **both** classes' HP per level, not the higher | Player's choice; published Dual Class grants only the higher | much easier — see the trajectory below |
 
@@ -249,3 +251,4 @@ change and not a math change.
 | 2026-11-30 | 18 Arodus -1000 AR | Advancement switched from XP to **milestone**; level 2 is expected at the end of session 2. XP is still tallied as a record | player, at the close of session 1 |
 | 2026-12-03 | 18 Arodus -1000 AR | ABP attack potency extended to impulse attack rolls (homebrew) | player accepted the GM's recommendation at the level 2 level-up; as written a blast never gets the bonus |
 | 2026-12-03 | 18 Arodus -1000 AR | Mythic start held past level 2, to arrive at a fitting narrative moment rather than a fixed level | player |
+| 2026-12-03 | 19 Arodus -1000 AR | Favored Terrain treats Shavi's own impulse terrain as non-magical (homebrew); Stonebound access granted | level 2, player |

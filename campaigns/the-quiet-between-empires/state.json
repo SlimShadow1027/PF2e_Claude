@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T03:13:50Z",
+  "updated_at": "2026-12-03T05:02:54Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
   "scene_count": 2,
-  "checkpoint_counter": 53,
+  "checkpoint_counter": 54,
   "last_checkpoint": {
-    "id": "053",
-    "name": "the night in the powder store: Kelda goes up at midnight; Shavi rests",
-    "at": "2026-12-03T03:13:50Z",
-    "slug": "the-night-in-the-powder-store-kelda-goes-up-at-midnight-shav"
+    "id": "054",
+    "name": "level 2",
+    "at": "2026-12-03T05:02:54Z",
+    "slug": "level-2"
   },
   "time": {
     "calendar": "golarion",
@@ -26,7 +26,7 @@
   },
   "location": "the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)",
   "party": {
-    "level": 1,
+    "level": 2,
     "xp": 190,
     "gold": {
       "pp": 0,
@@ -40,7 +40,7 @@
     "kelda-vornshield": {
       "name": "Kelda Vornshield",
       "kind": "sidekick",
-      "level": -1,
+      "level": 2,
       "hp": {
         "current": 13,
         "max": 13,
@@ -76,19 +76,19 @@
     "shavi-beifong": {
       "name": "Shavi Beifong",
       "kind": "pc",
-      "level": 1,
+      "level": 2,
       "hp": {
-        "current": 24,
-        "max": 31,
+        "current": 56,
+        "max": 56,
         "temp": 0
       },
-      "ac": 18,
+      "ac": 19,
       "saves": {
-        "fortitude": 9,
-        "reflex": 6,
-        "will": 4
+        "fortitude": 10,
+        "reflex": 7,
+        "will": 6
       },
-      "perception": 6,
+      "perception": 8,
       "speed": 25,
       "str_mod": 4,
       "hero_points": 1,
@@ -204,7 +204,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Kinetic aura active. Gravity Weapon expired (12:54). Treat Wounds for a full hour 12:54-13:54 (2d8 = 11, doubled to 22). Treat Wounds immunity ends 13:54."
+      "notes": "Level 2. Kinetic aura inactive (slept). Breastplate off, beside her with the shield. Languages now include Goblin. Skill Paragon feats pending definition."
     }
   },
   "clocks": {
@@ -229,9 +229,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 3, scene 2. The powder store, 04:00 on 19 Arodus. Kelda left with Hilde on the midnight lift; Shavi is alone, rested (out of armour) and prepared. The elders sit at first shift; Dagmar has not yet opened the door. Shavi's level 2 is under review: HP is held at 24 until the build is confirmed, after which level-up and the rest bring her to full.",
+    "situation": "Session 3, scene 2. The powder store, 04:00 on 19 Arodus. Kelda left with Hilde on the midnight lift; Shavi is alone, rested and prepared, now level 2 at 56/56. The elders sit at first shift; Dagmar has not yet opened the door.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
     "present": "Shavi Beifong",
-    "pending": "Level 2 build confirmation (feat feedback, the export's unexplained awarded feats, Stonebound access); then HP to full. Then Shavi's move before first shift."
+    "pending": "Skill Paragon definition; stone-shield homebrew details (Shield Block, broken threshold, recovery); scope of the Weapon Infusion 'counts as a weapon' rule. Then Shavi's move before first shift."
   }
 }
