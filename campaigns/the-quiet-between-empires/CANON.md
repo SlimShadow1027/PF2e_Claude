@@ -143,6 +143,8 @@ contradicted but also are not treated as something the character has heard.
 | 127 | 18 Arodus -1000 AR | Shavi let Hilde and Kelda go without asking anything of Hilde. Hilde left the powder store at about 18:45 and the door was barred behind her. | session 3, scene 1 | known |
 | 128 | 18 Arodus -1000 AR | Shavi slept out of her breastplate from about 19:00. At midnight the bar lifted, Hilde came back, and Kelda left with her for the midnight lift run. The door was barred again behind them. Shavi woke for it and slept on. | session 3, scene 2 (Hilde's plan: "it works perfectly") | known |
 | 129 | 19 Arodus -1000 AR | Shavi woke at about 03:00 in the powder store, alone, and made her daily preparations by about 04:00. Nobody had come for her. | session 3, scene 2 | known |
+| 130 | 19 Arodus -1000 AR | From about 04:00 to first shift Shavi sat in meditation in the powder store, drawing earth into herself. Stone gathered over her arms into armour; a stone shield formed on one arm and the shape of a hammer in the other hand. | session 3, scene 3 (player narration of level 2) | known |
+| 131 | 19 Arodus -1000 AR | At first shift, about 06:00, **Dagmar Stonewell** lifted the bar of the powder store herself, with two guards. | session 3, scene 3 (oracle scene: as expected) | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

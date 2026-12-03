@@ -59,7 +59,8 @@ penalty applies.
 - Impulse attack = 4 Con + 4 trained + **1 ABP attack potency** (homebrew: ABP potency applies to impulse attacks, `RULES_DELTAS.md`). Melee blast adds Str; a 2-action blast adds Con as a status bonus.
 - Fist = 4 Str + 4 trained + 1 ABP attack potency.
 - **Precision** (Hunter's Edge): the first hit on your hunted prey each round deals +1d8 precision. Works on blasts.
-- **Gravity Weapon** (house rule): +2 status to damage on the first **Weapon Infusion**-shaped blast each round.
+- **Gravity Weapon:** +2 status to damage on the first **Weapon Infusion**-shaped blast each round (infused blasts count as weapons for features, homebrew).
+- **Infused blasts count as weapons** for class, archetype and spell features (homebrew): reload 0 when ranged; reload-1 features need a 2-action blast. No runes or striking dice.
 - **Weapon Infusion, ranged options:** 100 ft increment + volley 30 ft; 50 ft + propulsive; or 20 ft + thrown.
 - The Pathbuilder export's "+1 composite longbow" and "+1 warhammer" are stand-ins for the infused ranged and melee blast. Shavi owns no weapons.
 
@@ -117,8 +118,9 @@ penalty applies.
 - **Skill feats:** Forager (Waste Walker); **[Battle Medicine](https://2e.aonprd.com/Feats.aspx?ID=5125)** (level 2,
   Player Core p.253: ◆, Medicine vs the Treat Wounds DC, restores the Treat Wounds amount; target immune to your
   Battle Medicine for a day; needs a healer's toolkit held or worn).
-  **Pending — "Skill Paragon" (Pathbuilder option, not yet defined in `RULES_DELTAS.md`):** Assurance, Survey Wildlife,
-  Terrain Expertise, Experienced Tracker. Not in play until the variant is defined and adopted.
+  **Skill Paragon — Survival** (homebrew, `RULES_DELTAS.md`): [Assurance](https://2e.aonprd.com/Feats.aspx?ID=5121) (Survival; Survival is a Ranger class skill),
+  [Survey Wildlife](https://2e.aonprd.com/Feats.aspx?ID=5221), [Terrain Expertise](https://2e.aonprd.com/Feats.aspx?ID=5223) (underground),
+  [Experienced Tracker](https://2e.aonprd.com/Feats.aspx?ID=5146) — all Player Core level-1 Survival feats. Free Survival expert at 3, master at 7, legendary at 15.
 - **General feats:** Toughness
 - **Archetype feats:** **[Stonebound Dedication](https://2e.aonprd.com/Feats.aspx?ID=4377)** (Free Archetype 2;
   Pathfinder #195 p.83, **uncommon — access granted**): trained in Plane of Earth Lore; a language (Goblin, since
@@ -137,7 +139,13 @@ penalty applies.
 
 | Reaction | Trigger | Effect |
 |---|---|---|
-| — | — | **None.** The shield can be raised but there is no Shield Block. |
+| Shield Block | stone shield raised; you would take physical damage from an attack | the shield takes the damage first, reducing it by its Hardness (4); you and the shield take the rest. **Only with the stone shield** (homebrew) |
+
+### Stone shield (homebrew, part of Armor in Earth)
+
+Hardness = armour proficiency bonus (**4** at level 2); HP = 8 × Hardness (**32**); broken threshold half (**16**).
+Forms with Armor in Earth and lasts as long as it does. Current HP is tracked in `state.json` notes. Recovery rule
+pending. The wooden shield is now a spare.
 
 ## Opening round
 
@@ -174,4 +182,4 @@ Shavi to take her into the depths of Maza-Khad, where the Labyrinth is rumoured 
 |---|---|---|
 | 1 | 2026-10-12 | Character created — Pathbuilder export re-derived; Calling stripped; HP 31 (stacking); Perception +6 (expert) |
 | 1 | 2026-10-12 | Feats confirmed: Gloomseer, Monster Hunter. Warfare Lore dropped; Underground Lore kept as a bonus Lore |
-| 2 | 2026-12-03 | Milestone level 2 (end of session 2). Wis 12 → 14. Feats: Favored Terrain (underground), Tremor, Battle Medicine, Stonebound Dedication (+Goblin). HP 31 → 56; AC 19; Fort +10, Ref +7, Will +6, Perception +8; class DC 18; blast +9 (incl. ABP-on-impulses homebrew). Every level-1 number re-derived: **no prior errors found.** Mythic held; Skill Paragon feats pending; export's longbow, warhammer and gear ignored (stand-ins / not owned) |
+| 2 | 2026-12-03 | Milestone level 2 (end of session 2). Wis 12 → 14. Feats: Favored Terrain (underground), Tremor, Battle Medicine, Stonebound Dedication (+Goblin). HP 31 → 56; AC 19; Fort +10, Ref +7, Will +6, Perception +8; class DC 18; blast +9 (incl. ABP-on-impulses homebrew). Every level-1 number re-derived: **no prior errors found.** Mythic held; Skill Paragon (Survival) adopted: Assurance, Survey Wildlife, Terrain Expertise, Experienced Tracker; stone shield and Shield Block (homebrew); export's longbow, warhammer and gear ignored (stand-ins / not owned) |

@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T05:02:54Z",
+  "updated_at": "2026-12-03T13:36:36Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
-  "scene_count": 2,
-  "checkpoint_counter": 54,
+  "scene_count": 3,
+  "checkpoint_counter": 55,
   "last_checkpoint": {
-    "id": "054",
-    "name": "level 2",
-    "at": "2026-12-03T05:02:54Z",
-    "slug": "level-2"
+    "id": "055",
+    "name": "house rules settled; first shift: Dagmar opens the door",
+    "at": "2026-12-03T13:36:36Z",
+    "slug": "house-rules-settled-first-shift-dagmar-opens-the-door"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 240,
-    "elapsed_minutes": 1200
+    "minute_of_day": 360,
+    "elapsed_minutes": 1320
   },
   "location": "the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)",
   "party": {
@@ -204,7 +204,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Kinetic aura inactive (slept). Breastplate off, beside her with the shield. Languages now include Goblin. Skill Paragon feats pending definition."
+      "notes": "Level 2. Kinetic aura ACTIVE (channelled in meditation). Armor in Earth ACTIVE; stone shield 32/32 HP (Hardness 4, BT 16), not raised. Breastplate off, on the floor with the wooden shield. Languages include Goblin."
     }
   },
   "clocks": {
@@ -229,9 +229,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 3, scene 2. The powder store, 04:00 on 19 Arodus. Kelda left with Hilde on the midnight lift; Shavi is alone, rested and prepared, now level 2 at 56/56. The elders sit at first shift; Dagmar has not yet opened the door.",
+    "situation": "Session 3, scene 3. 06:00, 19 Arodus, first shift. Dagmar Stonewell and two guards have lifted the bar of the powder store and found Shavi alone, sitting in Armor in Earth with her kinetic aura up. Kelda is gone (up on Hilde's midnight lift; Dagmar does not yet know how). The elders sit this shift.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
-    "present": "Shavi Beifong",
-    "pending": "Skill Paragon definition; stone-shield homebrew details (Shield Block, broken threshold, recovery); scope of the Weapon Infusion 'counts as a weapon' rule. Then Shavi's move before first shift."
+    "present": "Shavi Beifong, Dagmar Stonewell, two of Dagmar's guards",
+    "pending": "Shavi's response to Dagmar. Stone-shield recovery rule (options A/B/C)."
   }
 }
