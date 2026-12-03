@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **051** session 3 opens: Hilde Vornshield at the powder store door
-- Rendered at: 2026-12-03T01:47:34Z
+- Checkpoint: **052** Kelda releases Shavi and takes Hilde's lift
+- Rendered at: 2026-12-03T02:17:01Z
 - Session: 3 (in progress)
 - Party level 1, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -14,7 +14,7 @@
 - **Where:** the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)
 - **When:** 18 Arodus -1000 AR, 18:40
 
-Session 3, scene 1. The powder store, 18:40 on 18 Arodus. Hilde Vornshield (clan elder, Kelda's grand-niece) has come without the elders' leave and offers to smuggle Kelda and Shavi up on the midnight lift run, before the elders sit at first shift. Awaiting Shavi's answer. The long rest has not begun. Level 2 is pending the player's Pathbuilder export; the rest's HP is held until then.
+Session 3, scene 1. The powder store, about 18:45 on 18 Arodus. Kelda has released Shavi and will go up with Hilde Vornshield on the midnight lift. Shavi means to go back down for Orik. Hilde is waiting to hear what Shavi does; the door locks behind them either way. The long rest has not begun; Shavi will sleep out of armour. Level 2 is pending the Pathbuilder export.
 
 ## Party
 
@@ -36,7 +36,7 @@ Session 3, scene 1. The powder store, 18:40 on 18 Arodus. Hilde Vornshield (clan
 
 ## Quests
 
-- **Kelda's descent** — active · next lead: Done in substance: the deep cut was reached and Kelda corrected her notes. She and Shavi are held in Dagmar's powder store; her satchel is confiscated. She means to tell the warden what the map shows. Pay due on return to the surface alive: 15 gp plus 5 sp a day.
+- **Kelda's descent** — active · next lead: Kelda has released Shavi: no more need of her. Kelda goes up on Hilde's midnight lift run. Shavi's fee (15 gp plus 5 sp a day) waits on the surface, due when she comes up alive. Kelda will not tell the rest of the map while Shavi means to go east.
 - **Orik Hammerfast** — active · next lead: Surrendered to the goblin escort at the seal ~12:54, alive; taken east along the survey gallery toward the impossible gallery. Thrain: 'The count's still going.' Shavi means to go back for him after resting. Dagmar wants the clan elders to give leave.
 
 ## Next likely beats

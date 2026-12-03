@@ -137,6 +137,9 @@ contradicted but also are not treated as something the character has heard.
 | 121 | 18 Arodus -1000 AR | Per Hilde, the clan elders sit at **first shift on 19 Arodus**. Dagmar will put the whole matter to them as Vornshield business, and the clan will be made to answer for it. Hilde: "I won't have it said in council. Not again." | session 3, scene 1, Hilde | known |
 | 122 | 18 Arodus -1000 AR | Hilde's offer: the night crew on the main lift owes her. At the **midnight run** the cage goes up two kegs short of its manifest, with Kelda and Shavi in the space, and by morning they are on the surface and out of the mountain. | session 3, scene 1, Hilde (NPC Wants: Out; What Goes Wrong: it works perfectly, and the result is not what was wanted) | known |
 | 123 | 18 Arodus -1000 AR | If it is found out that Hilde lied to the guard about the elders' leave, it will disgrace her before the council. | session 3, scene 1 (oracle: no, and) | GM-side truth |
+| 124 | 18 Arodus -1000 AR | Shavi told Hilde she was here for Kelda, not for Shavi, and asked Kelda whether she had more need of her: Shavi wants to go back for Orik. | session 3, scene 1 | known |
+| 125 | 18 Arodus -1000 AR | Kelda said she has no more need of Shavi: the deep cut is reached, and she is going up. She **will not tell Shavi the rest of what the map shows** while Shavi means to go east: "A map is a thing one follows, Haldren." Her fee for Shavi (15 gp plus 5 sp a day, as agreed) waits on the surface, due when Shavi comes up alive. | session 3, scene 1 (oracle: no, and) | known |
+| 126 | 18 Arodus -1000 AR | Kelda accepted Hilde's offer. She will go up on the midnight lift run. | session 3, scene 1 (oracle: yes) | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

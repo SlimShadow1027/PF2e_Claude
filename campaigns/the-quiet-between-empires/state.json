@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T01:47:34Z",
+  "updated_at": "2026-12-03T02:17:01Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 3,
   "scene_count": 1,
-  "checkpoint_counter": 51,
+  "checkpoint_counter": 52,
   "last_checkpoint": {
-    "id": "051",
-    "name": "session 3 opens: Hilde Vornshield at the powder store door",
-    "at": "2026-12-03T01:47:34Z",
-    "slug": "session-3-opens-hilde-vornshield-at-the-powder-store-door"
+    "id": "052",
+    "name": "Kelda releases Shavi and takes Hilde's lift",
+    "at": "2026-12-03T02:17:01Z",
+    "slug": "kelda-releases-shavi-and-takes-hilde-s-lift"
   },
   "time": {
     "calendar": "golarion",
@@ -220,7 +220,7 @@
   "quests": {
     "Kelda's descent": {
       "status": "active",
-      "lead": "Done in substance: the deep cut was reached and Kelda corrected her notes. She and Shavi are held in Dagmar's powder store; her satchel is confiscated. She means to tell the warden what the map shows. Pay due on return to the surface alive: 15 gp plus 5 sp a day."
+      "lead": "Kelda has released Shavi: no more need of her. Kelda goes up on Hilde's midnight lift run. Shavi's fee (15 gp plus 5 sp a day) waits on the surface, due when she comes up alive. Kelda will not tell the rest of the map while Shavi means to go east."
     },
     "Orik Hammerfast": {
       "status": "active",
@@ -229,9 +229,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 3, scene 1. The powder store, 18:40 on 18 Arodus. Hilde Vornshield (clan elder, Kelda's grand-niece) has come without the elders' leave and offers to smuggle Kelda and Shavi up on the midnight lift run, before the elders sit at first shift. Awaiting Shavi's answer. The long rest has not begun. Level 2 is pending the player's Pathbuilder export; the rest's HP is held until then.",
+    "situation": "Session 3, scene 1. The powder store, about 18:45 on 18 Arodus. Kelda has released Shavi and will go up with Hilde Vornshield on the midnight lift. Shavi means to go back down for Orik. Hilde is waiting to hear what Shavi does; the door locks behind them either way. The long rest has not begun; Shavi will sleep out of armour. Level 2 is pending the Pathbuilder export.",
     "next_beats": "Shavi's answer to Hilde. Then the long rest (here or on the surface), or the elders at first shift. Level-up to 2 on the export: one Ranger feat, one Kineticist feat, one skill feat, one Free Archetype feat, one gradual boost; Mythic start (level 2 or 3) and ABP on impulses to settle.",
     "present": "Shavi Beifong, Kelda Vornshield, Hilde Vornshield",
-    "pending": "Shavi's answer to Hilde's offer; armour on or off for the rest; Pathbuilder export"
+    "pending": "Shavi's next words to Hilde (stay locked in, or ask for something); Pathbuilder export for level 2"
   }
 }

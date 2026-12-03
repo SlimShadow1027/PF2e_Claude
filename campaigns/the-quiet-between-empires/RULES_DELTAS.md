@@ -24,7 +24,7 @@ Each of these is a published GM Core variant. `off` unless the player said yes.
 | Proficiency Without Level | off | Removes level from proficiency; flattens the math | wider level range stays relevant |
 | Gradual Attribute Boosts | **on** | Boosts spread across levels instead of in lumps | neutral |
 | Stamina | off | A stamina pool with easy between-encounter recovery | much easier attrition |
-| Mythic / Mythic Callings | **on from level 2 or 3** — Calling + Rewrite Fate, 3 points/session; mythic monster templates from the same point | Mythic destinies and mythic points | large power spike |
+| Mythic / Mythic Callings | **on, start held** — Calling + Rewrite Fate, 3 points/session; mythic monster templates from the same point. Was "from level 2 or 3"; the player has chosen to wait for a fitting narrative moment | Mythic destinies and mythic points | large power spike |
 | Advancement | **milestone** — levels at story milestones (next: the end of session 2); XP is still tallied as a record but does not trigger levels | GM Core variant: milestone advancement | neutral — pacing, not power |
 | Elite / Weak adjustments | **on** — Elite on significant enemies | ±2 to most numbers, ±HP by level | direct difficulty dial |
 
@@ -84,6 +84,7 @@ Anything here is this table's invention and is marked as such.
 | **Kelda's HP and Speed** | The sidekick's Court Historian base (NPC Core p.12, −1) runs at **13 HP** (not 7) and **20 ft** (not 25) | Player's derivation from dwarf ancestry: 10 + 4 − 1 Con; dwarf Speed | slightly easier — she survives one early hit; slower to evacuate |
 | **Bonus Lore: Underground** | Shavi is trained in Underground Lore outside the build's skill count | On-theme grant at the player's request; Warfare Lore dropped | negligible |
 | **Gloomseer prerequisite waived** | Gloomseer (Character Guide p.12, legacy) lists *Nidalese ethnicity* as a prerequisite; ignored here | Player's choice. In the fiction, Shavi's eyes adapted from long years among dwarves and underground | minor — low-light vision |
+| **ABP attack potency on impulses** | Automatic Bonus Progression's attack potency (+1 at 2, +2 at 10, +3 at 16) also applies to **impulse attack rolls**, Elemental Blast included | As written it covers only "weapons and unarmed attacks" (GM Core p.83); a blast is neither, and the kineticist's usual source, a gate attenuator, has no place under ABP | neutral — keeps the blast on the published curve rather than above it |
 | **Dual-class HP stacks** | A dual-class character gains **both** classes' HP per level, not the higher | Player's choice; published Dual Class grants only the higher | much easier — see the trajectory below |
 
 ### Gravity Weapon on an infused Elemental Blast
@@ -246,3 +247,5 @@ change and not a math change.
 | 2026-10-12 | 18 Arodus -1000 AR | Gloomseer's Nidalese prerequisite waived; Hunt Prey via the Versatile Action keeps Monster Hunter's Recall Knowledge; standalone skill actions on the Versatile Action left open | player |
 | 2026-10-13 | 18 Arodus -1000 AR | Standalone skill actions (Recall Knowledge included) confirmed excluded from the Versatile Action; the Monster Hunter check inside Hunt Prey still allowed | player, session 1 open |
 | 2026-11-30 | 18 Arodus -1000 AR | Advancement switched from XP to **milestone**; level 2 is expected at the end of session 2. XP is still tallied as a record | player, at the close of session 1 |
+| 2026-12-03 | 18 Arodus -1000 AR | ABP attack potency extended to impulse attack rolls (homebrew) | player accepted the GM's recommendation at the level 2 level-up; as written a blast never gets the bonus |
+| 2026-12-03 | 18 Arodus -1000 AR | Mythic start held past level 2, to arrive at a fitting narrative moment rather than a fixed level | player |
