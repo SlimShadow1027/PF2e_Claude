@@ -14,6 +14,8 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 | Dagmar Stonewell | mine-warden of The Long Quiet | The Long Quiet | **hostile** (oracle reaction −1) | alive | her post at the main-lift barricade / 18 Arodus -1000 AR, 15:20 | — |
 | Hilde Vornshield | clan elder of the Vornshields; Kelda's sister's granddaughter | The Long Quiet (Vornshield clan elders) | friendly (oracle reaction 17); wants Kelda out of the mountain before council | alive; denied before the sitting that she claimed the elders' leave | the shift hall, sitting as elder / 19 Arodus -1000 AR, 06:10 | — |
 | Balin Coalmarrow | presiding clan elder of The Long Quiet | The Long Quiet (clan elders) | **hostile** (the sitting as a body; Make an Impression critical failure) | alive | the shift hall, presiding / 19 Arodus -1000 AR, 06:10 | — |
+| Karg the Regrettable | goblin, cast out of the band (ear-pins torn out) | none now (formerly the goblin band) | indifferent (oracle reaction 14); wants to trade | alive | path below the upper lift-head, in daylight / 19 Arodus -1000 AR, 06:45 | `bestiary/goblin-warrior.md` |
+| Sszarn Dustwing | goblin, cast out with Karg | none now (formerly the goblin band) | indifferent | alive | with Karg / 19 Arodus -1000 AR, 06:45 | `bestiary/goblin-warrior.md` |
 
 Disposition scale: `hostile` · `unfriendly` · `wary` · `indifferent` · `friendly` ·
 `helpful` · `devoted`

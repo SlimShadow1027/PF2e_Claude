@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **066** Shavi's parting words; the necklace taken; up the lift to the surface
-- Rendered at: 2026-12-03T18:19:22Z
+- Checkpoint: **067** interrupted on the way to Kelda: two cast-out goblins in daylight want to trade
+- Rendered at: 2026-12-03T18:23:37Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the upper lift-head of The Long Quiet, on the flank of Maza-Khad (surface), morning
-- **When:** 19 Arodus -1000 AR, 06:40
+- **Where:** the path below the upper lift-head of The Long Quiet, toward the terraces (surface), morning
+- **When:** 19 Arodus -1000 AR, 06:45
 
-Session 3, scene 5. 06:40, 19 Arodus, the upper lift-head on the surface. Shavi is banished from the worked and lower levels; the dead upper workings are not the hold's concern. Her breastplate and shield were returned; the necklace of dwarven teeth was confiscated. Kelda is somewhere on the surface with Shavi's fee. Orik is below, east of the seal. The Band Roused is 3/4.
+Session 3, scene 6. 06:45, 19 Arodus, the path down from the upper lift-head. On the way to find Kelda for her fee, Shavi is interrupted by two goblins (Karg and Sszarn) out of a side-adit of the dead workings, in daylight, their ear-pins torn out, asking in Goblin to trade. Kelda is somewhere on the terraces.
 
 ## Party
 
