@@ -61,3 +61,19 @@ with "How to", "Template" or "Format".
 - **Treasure:** none
 - **Conditions that persisted afterward:** Shavi prone (stands when chosen). Shavi at 2/31 HP.
 - **Difficulty landed as:** brutal. This is the opposite of encounter 001. Light and vision decided it: two archers with darkvision against a lantern-bearer with low-light vision, in a bare gallery with no cover. Severe threat came within one arrow of dropping Shavi. Two GM errors are recorded: the Weapon Infusion and Ready interaction was not flagged when Ready was declared (the actions were offered back), and the light radius was misstated once (column S, correctly U). For the 3-session check-in: severe threat *can* threaten HP when the terrain favours the enemy.
+
+## 003 — The powder store door (19 Arodus -1000 AR)
+
+- **Objective:** Dagmar's side: pin Shavi and haul her before the elders. Shavi's own: defend without striking back until Dagmar backs down or witnesses arrive (the brawl raises the alarm; more people in about 5 rounds). **Split result:** Dagmar keeps hold and walks Shavi out, unresisting. Shavi gets her witnesses: the night guard refused the order, and Sigrun Truehammer objected out loud in front of her crew.
+- **Telegraphed:** yes. Dagmar said what she wanted; the alarm timer and the nonlethal intent were stated before initiative.
+- **Party level / size:** 2 / 1 (Shavi; Kelda gone)
+- **Budget:** extreme on paper (90 against a party of one: `pf2e.py encounter --party-level 2 --party-size 1 --add dagmar:3 --add guard:1`), but nonlethal and never a killing fight.
+- **Opposition:** Dagmar Stonewell (reskin of Watch Officer, NPC Core p.113, lvl 3); mine guard ×1 (reskin of Guard, NPC Core p.110, lvl 1). A second guard refused to take part.
+- **Rounds:** 1, then resolved at the top of round 2
+- **Outcome:** Dagmar grabbed Shavi on her second try (14, then 21, against Fortitude DC 20). Shavi raised her shield, pleaded with the guards (Diplomacy 12 against DC 15, failed), and readied a Demoralize that frightened the guard (22 against DC 15). The guard's grabs went 10 (critical failure; Shavi declined to grab or trip him) and 18. Sigrun arrived and objected (oracle: yes, and). Dagmar would not let go (oracle: no). Shavi did not resist being moved, so Dagmar walked her out.
+- **Lowest HP reached:** Shavi 56/56 · **Dying reached:** no
+- **Resources spent:** none
+- **XP awarded:** 0. Nothing defeated; advancement is milestone.
+- **Treasure:** none
+- **Conditions that persisted afterward:** none. Armor in Earth and the kinetic aura are still up.
+- **Difficulty landed as:** never a threat to HP, by design on both sides. The player chose non-resistance, which made it a social scene played out on the initiative track.

@@ -6,7 +6,7 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 | Name | Role | Faction | Disposition to the party | Status | Last seen (where / when) | File |
 |---|---|---|---|---|---|---|
 | Thrain Deepdelve | miner; the only one back from the impossible gallery | The Long Quiet | indifferent, frightened; spoke to Shavi | alive | main-lift barricade, counting / 18 Arodus -1000 AR, 15:20 | — |
-| Sigrun Truehammer | foreman on the worked level beside the shaft's fourth landing; Orik's crew boss | The Long Quiet (Dagmar's people) | indifferent; told Orik is alive and taken | alive | Dagmar's post, main lift / 18 Arodus -1000 AR, 15:20 | — |
+| Sigrun Truehammer | foreman on the worked level beside the shaft's fourth landing; Orik's crew boss | The Long Quiet (Dagmar's people) | friendly (oracle: yes, and); objected to Dagmar's handling of Shavi and will speak before the elders | alive | Dagmar's guardroom, first shift / 19 Arodus -1000 AR, 06:01 | — |
 | Orik Hammerfast | miner; Thrain's shift-partner; returned from the impossible gallery | The Long Quiet | — (dazed; heard Shavi and Kelda agree to give him up) | alive, taken by the goblin escort east along the survey gallery | survey gallery by the seal / 18 Arodus -1000 AR, ~12:54 | — |
 | Astrid Orebound | Thrain Deepdelve's sister; householder, lower terraces | The Long Quiet | helpful (Diplomacy crit; dislikes Kelda) | alive | main-lift barricade, with Thrain / 18 Arodus -1000 AR, 15:20 | — |
 | Dolf Emberhand | keeper of Emberhand's alehouse | The Long Quiet | indifferent | alive | Emberhand's / 18 Arodus -1000 AR | — |
