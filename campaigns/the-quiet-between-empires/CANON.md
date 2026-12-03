@@ -147,6 +147,8 @@ contradicted but also are not treated as something the character has heard.
 | 131 | 19 Arodus -1000 AR | At first shift, about 06:00, **Dagmar Stonewell** lifted the bar of the powder store herself, with two guards. | session 3, scene 3 (oracle scene: as expected) | known |
 | 132 | 19 Arodus -1000 AR | Shavi told Dagmar that Kelda wasn't there, that she had no idea how Kelda got through the barred door, and suggested the door had not been barred and Kelda had simply walked out. Dagmar did not believe her (Lie failed). | session 3, scene 3 | known |
 | 133 | 19 Arodus -1000 AR | The guard who stood the powder-store door overnight told Dagmar that **Elder Hilde Vornshield** came twice, in the evening and at the midnight lift, saying the elders had sent her, and left with Kelda the second time. He said the outlander never came past the doorway and was asleep. | session 3, scene 3 (oracle: yes, and) | known |
+| 134 | 19 Arodus -1000 AR | Shavi refused to go before the elders: "I'm not your guard, I owe you nothing. You captured me for helping your comrade when you wouldn't. You're a coward." She said it in front of Dagmar's guards. | session 3, scene 3 | known |
+| 135 | 19 Arodus -1000 AR | Dagmar ordered her guards to take Shavi by force. The guard who had stood the door overnight **did not move**; only Dagmar and the other guard came on. | session 3, scene 3 (oracle: yes, and) | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

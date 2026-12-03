@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **056** Dagmar at the door: the lie fails; the guard names Hilde
-- Rendered at: 2026-12-03T14:05:39Z
+- Checkpoint: **057** Shavi calls Dagmar a coward; Dagmar orders her taken
+- Rendered at: 2026-12-03T16:09:44Z
 - Session: 3 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -14,7 +14,7 @@
 - **Where:** the powder store off Dagmar Stonewell's guardroom, at the main-lift barricade on the lowest worked level of The Long Quiet (about 600 ft down)
 - **When:** 19 Arodus -1000 AR, 06:00
 
-Session 3, scene 3. 06:00, 19 Arodus, the powder store doorway. Shavi's Lie to Dagmar failed: Dagmar has +4 against further lies in this conversation. The night guard named Elder Hilde Vornshield as the one who came twice, claiming the elders' leave, and took Kelda at midnight; he said Shavi never left the room. Dagmar knows the elders are sitting now. Shavi is in Armor in Earth with her aura up.
+Session 3, scene 3. 06:00, 19 Arodus, the powder store doorway. Shavi called Dagmar a coward and refused to go before the elders. Dagmar ordered her guards to take Shavi by force; the night guard refused to move. Dagmar (reskin Watch Officer, lvl 3) and one guard (reskin Guard, lvl 1) are coming in to seize her, nonlethally. Initiative not yet rolled; awaiting Shavi's intent.
 
 ## Party
 
