@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "campaign": "stranger-in-a-strange-land",
+  "title": "Stranger in a Strange Land",
+  "created_at": "2026-11-25T17:00:13Z",
+  "updated_at": "2026-11-25T18:04:26Z",
+  "transparency": "standard",
+  "difficulty_preset": "Demigod (custom)",
+  "session_in_progress": false,
+  "session_number": 0,
+  "scene_count": 0,
+  "checkpoint_counter": 2,
+  "last_checkpoint": {
+    "id": "002",
+    "name": "levers confirmed; pitch B chosen, leading into C",
+    "at": "2026-11-25T18:04:26Z",
+    "slug": "levers-confirmed-pitch-b-chosen-leading-into-c"
+  },
+  "time": {
+    "calendar": "golarion",
+    "year": 4725,
+    "month": 1,
+    "day": 1,
+    "minute_of_day": 480,
+    "elapsed_minutes": 0
+  },
+  "location": "unset",
+  "party": {
+    "level": 2,
+    "xp": 0,
+    "gold": {
+      "pp": 0,
+      "gp": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "stash": []
+  },
+  "pcs": {},
+  "clocks": {},
+  "quests": {},
+  "encounter": null,
+  "notes": {
+    "situation": "Intake complete. Levers confirmed (Free Archetype, ABP, a 4th action every turn, minion mode). Opening chosen: Monster Country (Hohenwald) leading into the arena; The Burning Field saved for later.",
+    "next_beats": "World-build the Hohenwald starting region; character creation at level 2."
+  }
+}
