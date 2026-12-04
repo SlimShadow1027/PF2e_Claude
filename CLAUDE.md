@@ -48,6 +48,14 @@ Whatever is read stays in context and is re-sent every turn.
   player's combat turns, and on `status`.
 - One game session per conversation; after `end session`, the next one boots fresh.
 
+## Git branches — `main` holds every campaign
+
+- Play on a branch named `python3 tools/branch.py --campaign <slug> --create` makes from `main`:
+  `<code>-s<NN>-<DDMMMYY>-v<N>`, e.g. `qbe-s04-04DEC26-v1`. Non-play work: `--topic <words>`.
+  The player authorises this name in place of any platform-assigned branch.
+- At `end session`, after the final checkpoint: `git switch main && git merge --no-ff <branch> &&
+  git push origin main`. Never force-push or rewrite history. If the merge conflicts, stop and ask.
+
 ## `state.json` is canonical
 
 Volatile numbers live there and nowhere else: HP and temp HP, conditions with values and durations,

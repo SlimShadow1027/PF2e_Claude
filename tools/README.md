@@ -22,6 +22,7 @@ install. Every tool runs as `python3 tools/<name>.py`.
 | `dashboard.py` | One offline, self-contained HTML file per campaign, regenerated at every checkpoint. |
 | `brief.py` | The boot read: one compact print of everything the boot sequence needs, generated from the campaign files. |
 | `doc.py` | One section of a long markdown file (or its table of contents) instead of the whole thing. |
+| `branch.py` | The branch name for a session, by the convention `<code>-s<NN>-<DDMMMYY>-v<N>`; `--create` makes it from `main`. |
 
 Import graph, so a change stays predictable: `roll.py` depends on nothing; `pf2e.py` imports
 `roll.py` for its path helpers; everything else imports those two.
