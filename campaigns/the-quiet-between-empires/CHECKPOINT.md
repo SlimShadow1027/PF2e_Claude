@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **076** scene 2 close: two pints of milk, the smoke stopped, clicking with no direction
-- Rendered at: 2026-12-04T03:38:10Z
+- Checkpoint: **077** scene 2: the mountain lied — crit-failed read places the clicking below
+- Rendered at: 2026-12-04T03:55:25Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,9 +12,9 @@
 ## Scene
 
 - **Where:** the high grazing on the north slope below The Long Quiet, with the hold's unattended herd; smoke a mile upslope
-- **When:** 19 Arodus -1000 AR, 12:26
+- **When:** 19 Arodus -1000 AR, 12:36
 
-19 Arodus -1000 AR, 12:26, the high grazing. Shavi has 2 pints of goat's milk in her waterskin (sours within a day) after milking a nanny (Nature 16 vs DC 16). Little Karg back on her chest. The shieling smoke has STOPPED, not thinned — whatever happened up there is finished and nothing came down the path. Paired clicking heard far off, direction unplaceable (the bowl echoes). The herd has turned as one to face the path Shavi came up by. Open offer: lead a nanny away (theft from The Long Quiet) or keep to the skin. Heading for the ore-trains.
+19 Arodus -1000 AR, 12:36, the lip of the high grazing. Skin only — no nanny taken. Fed Little Karg a third of the milk; it sleeps. Shavi tried to place the clicking through the rock and CRITICALLY FAILED (Perception 11 vs DC 18, natural 1): she reads it as coming from directly below, inside the mountain, and knows the reading is unreliable. GM-side truth: it is actually across the valley on the far south slope — the band has spread across both slopes and the road runs down the seam. Her stated rule (go opposite the clicking) now points UP, at the shieling.
 
 ## Party
 
