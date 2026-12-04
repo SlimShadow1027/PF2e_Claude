@@ -139,8 +139,6 @@ always hire guards. By 07:51 Shavi was on the valley road, carrying Little Karg.
 - **Hilde** faces the sitting.
 - **"Survey-mistress"**, and the deep cut's passage ("somewhere else now"), carried over from
   session 2.
-- **The difficulty check-in** due at session 3 was offered once and not answered.
-- One player message ended with "Give me" and may have been cut off. Not yet followed up.
 
 ## What the player said they wanted to do next
 
@@ -152,6 +150,15 @@ hurriedly. And then get on the road rapidly while I consider my madness in doing
 and the update are done. **Next is the road and new work, with Little Karg in tow.** The ore-trains
 on the valley road were named as one lead. Earlier the player said they'd come back for Orik after
 growing stronger.
+
+## Difficulty check-in (answered after the close, 2026-12-04)
+
+> "Oh difficulty has been fine. I think Ive mostly been a bit unlucky with the DC's against my weaker
+> skills and making optimistic choices."
+
+No change to the preset. Read: the failures came from untrained or weak skills (Deception,
+Diplomacy) against hostile audiences, not from mistuned numbers. The stray "Give me" at the end of one
+message was unintentional; nothing was missing.
 
 ## Flags
 

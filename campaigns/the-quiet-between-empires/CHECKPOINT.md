@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **071** session 3: Carried Out
-- Rendered at: 2026-12-03T19:32:32Z
+- Checkpoint: **072** session 3 close: difficulty check-in answered (fine)
+- Rendered at: 2026-12-04T02:02:05Z
 - Session: 3 (not in session)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -41,7 +41,7 @@ On the valley road below The Long Quiet's terraces, ~07:51 on 19 Arodus, carryin
 
 ## Next likely beats
 
-Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Ask the overdue difficulty check-in at session open.
+Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.
 
 ---
 

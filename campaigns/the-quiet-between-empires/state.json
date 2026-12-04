@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-03T19:32:32Z",
+  "updated_at": "2026-12-04T02:02:05Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": false,
   "session_number": 3,
   "scene_count": 13,
-  "checkpoint_counter": 71,
+  "checkpoint_counter": 72,
   "last_checkpoint": {
-    "id": "071",
-    "name": "session 3: Carried Out",
-    "at": "2026-12-03T19:32:32Z",
-    "slug": "session-3-carried-out"
+    "id": "072",
+    "name": "session 3 close: difficulty check-in answered (fine)",
+    "at": "2026-12-04T02:02:05Z",
+    "slug": "session-3-close-difficulty-check-in-answered-fine"
   },
   "time": {
     "calendar": "golarion",
@@ -222,7 +222,7 @@
   "encounter": null,
   "notes": {
     "situation": "On the valley road below The Long Quiet's terraces, ~07:51 on 19 Arodus, carrying the goblin boss's infant heir (Little Karg) bought from the outcasts Karg and Sszarn for 1 gp. Paid off by Kelda (16 gp + the healer's toolkit); Kelda stays at Emberhand's until she gets her satchel back from Dagmar. The band sealed the upper adit from inside; whether it hunts for the heir after nightfall is open. Shavi is looking for new work; the ore-trains down the valley road hire guards.",
-    "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Ask the overdue difficulty check-in at session open.",
+    "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.",
     "present": "Shavi Beifong, Karg, Sszarn",
     "pending": "Shavi's response: the infant, the goblins, the clicking behind the boards"
   }
