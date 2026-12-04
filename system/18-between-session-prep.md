@@ -17,8 +17,8 @@ off.
 
 ### 1. Read
 
-The boot sequence files from `15-continuity-and-context-recovery.md`, plus `CLOCKS.md`,
-`npcs/ROSTER.md`, `QUESTS.md`, `FLAGS.md`, and the last session log.
+`python3 tools/brief.py --campaign <slug>`, which already carries `CLOCKS.md`, `npcs/ROSTER.md`,
+`QUESTS.md`, `FLAGS.md` and the last session log.
 
 ### 2. Advance the clocks
 
@@ -204,10 +204,9 @@ say why you stopped, and end the turn. Do not work around it.
 THEN read, in this order:
   CLAUDE.md
   system/18-between-session-prep.md   (this procedure, in full)
-  system/15-continuity-and-context-recovery.md
-  campaigns/<CAMPAIGN-SLUG>/CHECKPOINT.md, state.json, RULES_DELTAS.md, PLAYER_PREFS.md,
-    FLAGS.md, CANON.md, CLOCKS.md, QUESTS.md, npcs/ROSTER.md
-  the most recent file in campaigns/<CAMPAIGN-SLUG>/sessions/
+  python3 tools/brief.py --campaign <CAMPAIGN-SLUG>
+    (state, prefs, flags, rules, canon, clocks, quests, roster, the last session — in one read;
+    open a full file only where the brief points at it)
   the most recent file in campaigns/<CAMPAIGN-SLUG>/gm-private/prep/, if any
 Honour the `world_pace` and the per-pass cap in PLAYER_PREFS.md. If off-screen turns are
 switched off there, stop and say so.

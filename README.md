@@ -69,14 +69,14 @@ Three paths: **quick build** (playing in five minutes), **guided** (step by step
 ### 3. Play
 
 ```
-Read CLAUDE.md and campaigns/<slug>/. Begin session 1. Open on a scene that gives me something to
+Run python3 tools/brief.py --campaign <slug>. Begin session 1. Open on a scene that gives me something to
 decide in the first three sentences.
 ```
 
 ### 4. Resume, any time later
 
 ```
-Resume campaign <slug>. Run the boot sequence from system/15-continuity-and-context-recovery.md,
+Resume campaign <slug>. Run the boot sequence from CLAUDE.md (it starts with tools/brief.py),
 give me a recap, confirm the situation, then pick up where we left off.
 ```
 

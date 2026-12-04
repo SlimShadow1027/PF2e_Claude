@@ -112,7 +112,7 @@ they want. That is four lines and it is enough.
 
 ## Recurring-cast discipline
 
-`npcs/ROSTER.md` is the index. **Re-read it before any scene with NPCs.** It exists so the
+`npcs/ROSTER.md` is the index. **Check it before any scene with NPCs** — it is in the boot brief; re-read the file if it changed this session. It exists so the
 blacksmith's name and attitude do not drift between sessions, which is the single most common
 continuity failure in a long campaign run this way.
 

@@ -20,6 +20,8 @@ install. Every tool runs as `python3 tools/<name>.py`.
 | `graph.py` | The NPC relationship graph, as Mermaid, into `WORLD.md`. |
 | `analyze.py` | Reads the roll log back: fairness (public vs. private) and what the numbers say about play. |
 | `dashboard.py` | One offline, self-contained HTML file per campaign, regenerated at every checkpoint. |
+| `brief.py` | The boot read: one compact print of everything the boot sequence needs, generated from the campaign files. |
+| `doc.py` | One section of a long markdown file (or its table of contents) instead of the whole thing. |
 
 Import graph, so a change stays predictable: `roll.py` depends on nothing; `pf2e.py` imports
 `roll.py` for its path helpers; everything else imports those two.
@@ -72,6 +74,27 @@ the withheld numbers in a `> **GM-ONLY**` block, for when the GM needs to read i
 
 **Degrees of success are computed by the tool**, never by the GM, including the one-step shift
 on a natural 20 or a natural 1 — which is printed so the shift is visible.
+
+## `brief.py` and `doc.py` — reading less
+
+```
+python3 tools/brief.py --campaign X           # the boot brief
+python3 tools/brief.py --campaign X --stats   # its size against the files it replaces
+python3 tools/doc.py system/12-rules-quick-reference.md --toc
+python3 tools/doc.py system/12-rules-quick-reference.md "Frightened" "Flat checks"
+```
+
+`brief.py` prints, in one read, what the boot sequence used to open a dozen files for: state
+rendered from `state.json`, preferences and boundaries, flags, rules in force, every canon fact,
+quests, clocks, roster, the date-gated world view, the last session, the sheets in play and the
+validator verdict. It removes only text identical to the files' templates (the campaign's title,
+slug and dates are the only wildcards, so a filled-in answer is never mistaken for boilerplate),
+empty placeholder sections, CANON's date and provenance columns, and sections it replaces with
+line-numbered pointers. A file of an unexpected shape is printed whole, with a note.
+
+`doc.py` prints the sections whose heading contains the text given, with their line ranges. A
+subsection with no `Source:` line of its own gets its enclosing section's provenance appended,
+so a rules answer read this way can still cite its source.
 
 ## `state.py` — state
 

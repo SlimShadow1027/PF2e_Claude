@@ -3,36 +3,22 @@ description: Run the boot sequence for a campaign and pick up where we left off
 argument-hint: [campaign slug]
 ---
 
-Resume a campaign. Run the **boot sequence** from
-`system/15-continuity-and-context-recovery.md` in order, before narrating anything.
+Resume a campaign. Run the **boot sequence** from `CLAUDE.md`, in order, before narrating anything.
 
-1. `CLAUDE.md`, and the `system/` docs relevant to what is happening.
-2. `campaigns/$1/CHECKPOINT.md`, `state.json` (**canonical** for every volatile number),
-   `RULES_DELTAS.md`, `PLAYER_PREFS.md`, `FLAGS.md`.
-3. `CANON.md`, `QUESTS.md`, `CLOCKS.md`, `npcs/ROSTER.md`, `FLAGS.md` again.
-   If `CAMPAIGN.md` names a world, also load the **date-gated** view and nothing later:
+1. The brief — one read in place of the campaign files:
 
 ```
-python3 tools/world.py as-of <world> "<current in-world date>"
+python3 tools/brief.py --campaign $1
 ```
 
-4. The last one or two files in `sessions/`.
-5. The sheets of characters in play, and the bestiary entries for anything on screen. If a fight is
-   live, `encounters/active.md` and:
-
-```
-python3 tools/state.py --campaign $1 encounter status
-```
-
-6. Run the validator before the first roll, not after the first hour:
-
-```
-python3 tools/validate.py --campaign $1
-```
-
-7. **Give the recap and confirm the situation before narrating anything new.** Trailer (player-known
-   only) and plain facts, kept separate — `system/22-session-flow.md`. Then ask whether that is
-   right, and wait.
+   It carries state (rendered from `state.json`), boundaries and preferences, flags, rules in force,
+   every canon fact, quests, clocks, the roster, the date-gated world view and nothing later, the
+   last session, the sheets in play, and the validator verdict. Read nothing it already contains.
+2. If the brief says a fight is live: `encounters/active.md`, the bestiary entries on screen, and
+   `system/06-encounter-runner.md`. Otherwise open a full file only when the brief points at it.
+3. **Give the recap and confirm the situation before narrating anything new.** Trailer (player-known
+   only, 100–150 words, present tense, ending on the decision or the danger) and plain facts, kept
+   separate. Then ask whether that is right, and wait.
 
 If the last checkpoint was taken mid-combat, say out loud whose turn it is, how many actions they
 have left, and whether their reaction is available, before anything else.

@@ -9,49 +9,51 @@ assumption costs nothing.
 
 Run this before narrating anything, every time, in this order.
 
-### 1. The contract and the relevant rules
+### 1. The contract
 
-- `CLAUDE.md` (auto-loaded).
-- The `system/` documents relevant to what is happening. Not all of them — the file map in
-  `CLAUDE.md` says which by situation.
+`CLAUDE.md` (auto-loaded). `system/` documents only for what is happening, and by section
+(`python3 tools/doc.py <file> --toc`). The file map in `CLAUDE.md` says which by situation.
 
-### 2. The state
-
-- `campaigns/<slug>/CHECKPOINT.md` — the rendered snapshot.
-- `campaigns/<slug>/state.json` — **canonical** for every volatile number. Where it disagrees
-  with anything else, it wins.
-- `RULES_DELTAS.md` — which variants and levers are in force.
-- `PLAYER_PREFS.md` — boundaries, transparency mode, narration, rhythm.
-- `FLAGS.md` — what the player has said they want to see.
-
-### 3. The world as it stands
-
-- `CANON.md` — the facts that must not be contradicted, including the ones marked **GM-side
-  truth** which the player has not heard.
-- `QUESTS.md` — what is open, and the **next lead** for each.
-- `CLOCKS.md` — what the world is doing.
-- `npcs/ROSTER.md` — names, dispositions, statuses, last seen.
-- `FLAGS.md` again, deliberately: read it once as state and once when planning.
-
-**If `CAMPAIGN.md` names a world**, also load the date-gated view:
+### 2. The brief
 
 ```
-python3 tools/world.py as-of <world> "<current in-world date>"
+python3 tools/brief.py --campaign <slug>
 ```
 
-…and **nothing dated later**. The command prints what it withheld and why. See
-`21-shared-worlds.md`.
+One read in place of the dozen campaign files the boot sequence used to open. It prints, from
+the files themselves:
+
+- **State**, rendered from `state.json` by the same code as `CHECKPOINT.md`. `state.json` stays
+  canonical for every volatile number.
+- **`PLAYER_PREFS.md`** — boundaries, transparency, narration, rhythm.
+- **`FLAGS.md`**, **`RULES_DELTAS.md`** (lever and house-rule tables; long explanations become
+  pointers with line numbers), **`CANON.md`** (every fact, one line each, `[GM-side]` marked, with
+  the count), **`QUESTS.md`**, **`CLOCKS.md`** (meaning only; segments come from state),
+  **`npcs/ROSTER.md`**.
+- **The world view** from `world.py as-of` for the current date, **and nothing dated later**, if
+  `CAMPAIGN.md` names a world.
+- **The last session log** — what happened, what is unresolved, what the player wants next.
+- **The sheets** of the characters in `state.json` (gear and level-up history by pointer).
+- **The validator verdict.**
+
+What it leaves out is only text identical to the files' templates, empty placeholder sections,
+CANON's date and provenance columns, and the sections it names as pointers. A file that is not
+the expected shape is printed whole, and the brief says so.
+
+### 3. Flags, deliberately
+
+The flags are in the brief. Read them once as state and again when planning: they are the
+player's own words about what they want.
 
 ### 4. The recent past
 
-- The last one or two files in `sessions/`. The most useful line in each is "what the player said
-  they wanted to do next".
+The last session is in the brief. The older logs are named in its footer; open one only when the
+recap or the scene needs it.
 
 ### 5. What is on screen
 
-- The sheets of the characters currently in play — `characters/<name>.md`.
 - The bestiary entries for anything on screen — `bestiary/<name>.md`.
-- If a fight is live, `encounters/active.md` and `state.py encounter status`.
+- If a fight is live, `encounters/active.md` (the tracker itself is in the brief).
 - If a map is in play, `maps/<scene>.md`.
 
 ### 6. Confirm before narrating
@@ -68,14 +70,11 @@ The recap has two parts, kept apart (see `22-session-flow.md`):
 Then ask whether that is right, and wait. A session that opens on a wrong assumption spends the
 next hour compounding it.
 
-### A useful shortcut
+### The validator
 
-```
-python3 tools/validate.py --campaign <slug>
-```
-
-Run it as part of the boot sequence. It catches the mechanical drift before the first roll rather
-than after the first hour.
+`python3 tools/validate.py --campaign <slug>` runs inside the brief, whose last section is its
+verdict. Run it alone after any repair. It catches the mechanical drift before the first roll
+rather than after the first hour.
 
 ---
 
@@ -90,11 +89,11 @@ contradicted.
 Mark a fact the player has not learned as **GM-side truth**, so it cannot be contradicted later
 but is also not treated as something their character has heard.
 
-### Re-read the roster before NPC scenes
+### Check the roster before NPC scenes
 
-`npcs/ROSTER.md`, every time. The blacksmith's name, their disposition, and when the player last
-saw them. This is a two-line cost that prevents the most common continuity failure in a campaign
-run this way.
+The blacksmith's name, their disposition, and when the player last saw them. The roster is in the
+brief; re-read `npcs/ROSTER.md` itself if it has changed this session or the brief is no longer in
+context. This prevents the most common continuity failure in a campaign run this way.
 
 ### Never contradict `CANON.md`
 

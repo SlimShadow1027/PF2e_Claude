@@ -61,7 +61,7 @@ player wrote it there.
 
 ### Read the file
 
-During the **boot sequence** (`15-continuity-and-context-recovery.md`, step 2 and again at step 3),
+During the **boot sequence** (the FLAGS section of `tools/brief.py`; `15-continuity-and-context-recovery.md`, step 3),
 and again when **planning an arc** or running an **off-screen turn**.
 
 A flag read once at intake and never again is a flag that will not be delivered.

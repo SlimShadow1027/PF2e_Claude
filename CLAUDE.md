@@ -28,15 +28,25 @@ table. This file is auto-loaded; the detail lives in `system/`.
 
 ## Boot sequence — before narrating anything
 
-1. This file, then the `system/` docs for the situation at hand.
-2. `campaigns/<slug>/CHECKPOINT.md`, `state.json`, `RULES_DELTAS.md`, `PLAYER_PREFS.md`, `FLAGS.md`.
-3. `CANON.md`, `QUESTS.md`, `CLOCKS.md`, `npcs/ROSTER.md`, `FLAGS.md`.
-   If `CAMPAIGN.md` names a world: `python3 tools/world.py as-of <world> "<current date>"` —
-   **and nothing dated later.**
-4. The last one or two files in `sessions/`.
-5. Sheets of characters in play; bestiary entries for anything on screen.
-6. `python3 tools/validate.py --campaign <slug>`.
-7. **Recap and confirm the situation before narrating anything new.**
+1. `python3 tools/brief.py --campaign <slug>` — one read in place of the campaign files: state,
+   boundaries, prefs, flags, rules, all canon, quests, clocks, roster, the date-gated world view,
+   the last session, sheets in play, validator verdict. Template boilerplate is all it drops.
+2. Open a full file only when the brief points at it or the scene needs it (a `RULES_DELTAS.md`
+   detail section, bestiary on screen, `encounters/active.md` + `system/06` if a fight is live).
+3. **Recap and confirm before narrating anything new**: trailer (100–150 words, present tense,
+   player-known only, ends on the decision), then plain facts, kept apart. Ask, and wait.
+
+## Token discipline
+
+Whatever is read stays in context and is re-sent every turn.
+
+- Never re-read an unchanged file. One number: `state.py get <path>`.
+- Docs by section: `tools/doc.py <file> --toc`, then `tools/doc.py <file> "<heading>"` — always
+  for `system/12`. Never read `system/16`; `roll.py table` rolls on it.
+- One `roll.py` call per batch: a multi-target save, an enemy's whole turn.
+- Mechanics as deltas: say what changed. Full plain facts at the recap, at the top of the
+  player's combat turns, and on `status`.
+- One game session per conversation; after `end session`, the next one boots fresh.
 
 ## `state.json` is canonical
 
@@ -88,8 +98,8 @@ Tools: `tools/README.md`. Layout: `README.md`. Assumptions and unverified values
 - **Every encounter names and telegraphs its objective.** A timer the player cannot see is a trap,
   not a tactical problem. Aim for at least half of fights to have a win condition other than
   "everything hostile is dead".
-- **Re-read `npcs/ROSTER.md` before NPC scenes.** Two lines, and it prevents the most common
-  continuity failure.
+- **Check the roster before NPC scenes.** It is in the brief; re-read `npcs/ROSTER.md` only if it
+  changed this session or the brief has left context. It prevents the most common continuity failure.
 - **Append to `CANON.md` the moment a fact is said out loud.** Never contradict it — ask for a
   retcon instead, and record the retcon as a new line.
 - **An oracle result is binding.** Build forward from it even when it wrecks the prep. The only
@@ -119,6 +129,7 @@ python3 tools/roll.py check "1d20+13" --dc 21 --label "Strike (longsword)" --act
 python3 tools/roll.py check "1d20+9" --dc 24 --secret --label "Recall Knowledge (Religion)" --campaign X
 python3 tools/roll.py damage "1d8+4" --crit --type slashing --label "Longsword crit" --campaign X
 python3 tools/state.py --campaign X damage kaelen 12 --from-crit
+python3 tools/brief.py --campaign X                                   # the boot read
 python3 tools/state.py --campaign X encounter status
 python3 tools/state.py --campaign X checkpoint "escaped the flooded crypt"
 python3 tools/pf2e.py encounter --party-level 3 --party-size 1 --threat moderate
