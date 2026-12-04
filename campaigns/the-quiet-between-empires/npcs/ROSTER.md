@@ -77,3 +77,5 @@ can die like anyone. Instead, **every fact they hold has at least one other rout
 survivor, a dwarven record, something carved where it should not be. Their death is then a real
 loss and a real setback, not an ending. Recorded here so it is a standing obligation rather than
 an improvisation under pressure.
+
+| Vesta Copperlode | ore-train boss, five wagons on the valley road | independent hauler (works out of The Long Quiet) | indifferent; pricing Shavi openly and offering work before asking her name | alive | the valley road below the terraces, driving a loaded train **uphill** / 19 Arodus -1000 AR, 13:46 | — |

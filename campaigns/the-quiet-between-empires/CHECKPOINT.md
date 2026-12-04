@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **077** scene 2: the mountain lied — crit-failed read places the clicking below
-- Rendered at: 2026-12-04T03:55:25Z
+- Checkpoint: **078** scene 3: down to the road, the wind told her about the herder, and a loaded train coming uphill
+- Rendered at: 2026-12-04T04:24:21Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the high grazing on the north slope below The Long Quiet, with the hold's unattended herd; smoke a mile upslope
-- **When:** 19 Arodus -1000 AR, 12:36
+- **Where:** the valley road below The Long Quiet, walking beside Vesta Copperlode's ore-train, afternoon
+- **When:** 19 Arodus -1000 AR, 13:46
 
-19 Arodus -1000 AR, 12:36, the lip of the high grazing. Skin only — no nanny taken. Fed Little Karg a third of the milk; it sleeps. Shavi tried to place the clicking through the rock and CRITICALLY FAILED (Perception 11 vs DC 18, natural 1): she reads it as coming from directly below, inside the mountain, and knows the reading is unreliable. GM-side truth: it is actually across the valley on the far south slope — the band has spread across both slopes and the road runs down the seam. Her stated rule (go opposite the clicking) now points UP, at the shieling.
+19 Arodus -1000 AR, 13:46, the valley road. Shavi came down on foot (no Stepping Stones) and learned by nose that the herder died in the shieling fire. The clicking on the far south slope has stopped. She met Vesta Copperlode's ore-train coming UP the road, still loaded, oxen blown, five crew: Vesta offered work before asking her name. Little Karg is asleep in plain sight on Shavi's chest. GM-side: the band has spread across both slopes and is now also on the road below, which is why the train is retreating uphill.
 
 ## Party
 
