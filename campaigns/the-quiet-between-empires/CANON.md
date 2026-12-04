@@ -200,3 +200,9 @@ the version other campaigns inherit.
 | # | World canon says | This campaign says | Why |
 |---|---|---|---|
 | | | | |
+| 175 | 19 Arodus -1000 AR | The valley road below The Long Quiet descends in long switchbacks across scree. It is deeply rutted by ore wagons, with pale old draught dung and a discarded split brake-shoe: ore goes down this road in quantity. | session 4, scene 1 | known |
+| 176 | 19 Arodus -1000 AR | Little Karg eats grubs without stopping until it is made to stop, bites when stopped, and then sleeps against the carrier's chest. It does not cry; it grunts and digs. | session 4, scene 1 | known |
+| 177 | 19 Arodus -1000 AR | Wild goats in this valley keep a lateral traverse line high on the north slope and come down to the stream where it meets the road, a long way below the terraces, at dusk. | session 4, scene 1 (Survey Wildlife, Assurance 14 vs DC 14) | known |
+| 178 | 19 Arodus -1000 AR | The north slope below the terraces carries stone-beetle larvae, ant brood, crickets, a pika colony in the rockfall, and ground-nesting bird runs. Shavi foraged two hours there and took a belt pouch of grubs and brood, three pika, and several days' forage for herself. | session 4, scene 1 (Subsist 23 vs DC 15, success upgraded by Forager) | known |
+| 179 | 19 Arodus -1000 AR | There is no large-predator sign on the north slope. The grazing in the sheltered folds is cropped even, there is old penned dung in the lee of a drystone fold, and snare anchors are driven into the rock at the gully heads and reset. These slopes are managed grazing, and the herders have been killing wolves and lynx on them for generations. | session 4, scene 1 (1d4 → 3) | known |
+| 180 | 19 Arodus -1000 AR | The herds grazed on the slopes below the terraces belong to The Long Quiet. | session 4, scene 1 (1d4 → 3) | known |

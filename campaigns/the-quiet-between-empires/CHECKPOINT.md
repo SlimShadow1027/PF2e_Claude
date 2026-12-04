@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **073** session 4 open: valley road, breastplate stowed, stone armour up
-- Rendered at: 2026-12-04T02:21:04Z
+- Checkpoint: **074** scene 1: foraged the north slope, fed the infant, found the hold's grazing
+- Rendered at: 2026-12-04T02:49:35Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the valley road below the terraces of The Long Quiet (surface), heading away, morning
-- **When:** 19 Arodus -1000 AR, 07:51
+- **Where:** off the valley road at the north-slope switchbacks below The Long Quiet's terraces, late morning
+- **When:** 19 Arodus -1000 AR, 10:46
 
-Session 4 opens on the valley road below The Long Quiet's terraces, 19 Arodus -1000 AR ~07:51, walking down-valley toward the ore-trains. Breastplate carried, not worn; Armor in Earth up instead (AC 19, stone shield formed). Looking for goats for goat's milk. Kelda at Emberhand's awaiting her satchel. The Band Roused 3/4.
+19 Arodus -1000 AR, 10:46, off the road at the north-slope switchbacks ~1.5h below the terraces. Shavi foraged two hours (Subsist crit via Forager): belt pouch of grubs/brood (~2 days for the infant), 3 fresh pika, several days' forage for herself. Fed Little Karg; it bit her, then slept. Survey Wildlife (Assurance) read the valley: wild goats traverse high and water at dusk far below, AND the slopes are The Long Quiet's managed grazing — a herd with milk in it is within a few hours. Banishment covers the hold and the worked/lower levels, not the open mountain. Breastplate carried; Armor in Earth up while the aura is up (player's ruling).
 
 ## Party
 
@@ -27,8 +27,8 @@ Session 4 opens on the valley road below The Long Quiet's terraces, 19 Arodus -1
 
 - **Purse:** 17 gp, 2 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 7.4 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn)
+- **Shavi Beifong** Bulk 7.8 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days)
 
 ## Clocks
 
