@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-04T02:02:05Z",
+  "updated_at": "2026-12-04T02:21:04Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
-  "session_in_progress": false,
-  "session_number": 3,
-  "scene_count": 13,
-  "checkpoint_counter": 72,
+  "session_in_progress": true,
+  "session_number": 4,
+  "scene_count": 0,
+  "checkpoint_counter": 73,
   "last_checkpoint": {
-    "id": "072",
-    "name": "session 3 close: difficulty check-in answered (fine)",
-    "at": "2026-12-04T02:02:05Z",
-    "slug": "session-3-close-difficulty-check-in-answered-fine"
+    "id": "073",
+    "name": "session 4 open: valley road, breastplate stowed, stone armour up",
+    "at": "2026-12-04T02:21:04Z",
+    "slug": "session-4-open-valley-road-breastplate-stowed-stone-armour-u"
   },
   "time": {
     "calendar": "golarion",
@@ -91,7 +91,7 @@
       "perception": 8,
       "speed": 25,
       "str_mod": 4,
-      "hero_points": 0,
+      "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
         "current": 1,
@@ -106,14 +106,6 @@
       "dying_max": 4,
       "persistent": [],
       "items": [
-        {
-          "name": "Breastplate (worn)",
-          "qty": 1,
-          "bulk": "2",
-          "kind": "permanent",
-          "charges": null,
-          "level": null
-        },
         {
           "name": "Wooden shield",
           "qty": 1,
@@ -193,10 +185,26 @@
           "kind": "gear",
           "charges": null,
           "level": null
+        },
+        {
+          "name": "Little Karg in Sszarn's rag sling",
+          "qty": 1,
+          "bulk": "1",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Breastplate (carried, not worn)",
+          "qty": 1,
+          "bulk": "2",
+          "kind": "permanent",
+          "charges": null,
+          "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Kinetic aura ACTIVE. Armor in Earth not up. Breastplate carried, not worn. Banished from the worked and lower levels. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling: it eats soft meat, grubs, goat's milk; it bites."
+      "notes": "Level 2. Breastplate CARRIED, not worn (arms full of the infant). Armor in Earth UP: +4 AC stone, Dex cap +1, AC 19; stone shield formed (Hardness 4, HP 32/32, BT 16) — Shield Block only with it. Kinetic aura ACTIVE. Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling: it eats soft meat, grubs, goat's milk; it bites. Mythic held."
     }
   },
   "clocks": {
@@ -221,9 +229,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "On the valley road below The Long Quiet's terraces, ~07:51 on 19 Arodus, carrying the goblin boss's infant heir (Little Karg) bought from the outcasts Karg and Sszarn for 1 gp. Paid off by Kelda (16 gp + the healer's toolkit); Kelda stays at Emberhand's until she gets her satchel back from Dagmar. The band sealed the upper adit from inside; whether it hunts for the heir after nightfall is open. Shavi is looking for new work; the ore-trains down the valley road hire guards.",
+    "situation": "Session 4 opens on the valley road below The Long Quiet's terraces, 19 Arodus -1000 AR ~07:51, walking down-valley toward the ore-trains. Breastplate carried, not worn; Armor in Earth up instead (AC 19, stone shield formed). Looking for goats for goat's milk. Kelda at Emberhand's awaiting her satchel. The Band Roused 3/4.",
     "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.",
-    "present": "Shavi Beifong, Karg, Sszarn",
-    "pending": "Shavi's response: the infant, the goblins, the clicking behind the boards"
+    "present": "Shavi Beifong, Little Karg",
+    "pending": "Travelling down the valley road toward the ore-trains; watching for goats"
   }
 }
