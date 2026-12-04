@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **079** scene 3: hired at 6 sp and 9 gp; Rurik Grimvault taken off his wagon; the train is heading up
-- Rendered at: 2026-12-04T16:48:11Z
+- Checkpoint: **080** scene 4: encounter 004 The Long Cut set up, free beat before initiative
+- Rendered at: 2026-12-04T17:20:22Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the valley road below The Long Quiet, walking beside Vesta Copperlode's ore-train, afternoon
-- **When:** 19 Arodus -1000 AR, 14:01
+- **Where:** the long cut below the third switchback of the valley road, with Vesta Copperlode's five-wagon train, afternoon
+- **When:** 19 Arodus -1000 AR, 15:31
 
-19 Arodus -1000 AR, 14:01. Shavi is HIRED by Vesta Copperlode: 6 sp/day plus 9 gp on delivery, walking the back of a five-wagon loaded ore-train. Vesta accepted the 20% squeeze instantly and volunteered the 9 gp, so Shavi underpriced herself. The train is heading UP the valley road to the upper lift-head — back toward the hold that banished her this morning. Reason: at ~11:45 Vesta found Rurik Grimvault's lead wagon standing in the road, oxen's traces cut clean, Rurik gone with his coat folded on the seat, ore untouched. Same pattern as Orik: a person taken alive, cargo ignored. Little Karg still hidden in plain sight on Shavi's chest; Vesta does not know.
+19 Arodus -1000 AR, 15:31. Encounter 004 'The Long Cut' is about to start. Shavi said nothing to Vesta and has worked the back of the train for 3.5 hours. In the long cut below the third switchback, three goblins (Elite Goblin Commando + 2 Goblin Warriors, 70 XP, between severe and extreme on the party-size-2 floor) are moving into position on the rock shelf 60 ft back and 30 ft up. Shavi spotted them uncommitted (the oracle's 'and'), so she has one free beat before initiative. Objective: the train arrives with crew and oxen — the goblins go for traces and crew, not for her. Little Karg has woken to goblin voices and may answer; if heard, The Hunt for the Heir jumps.
 
 ## Party
 
