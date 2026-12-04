@@ -3,45 +3,46 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **029** advancement switched to milestone; level 2 at end of session 2
-- Rendered at: 2026-11-30T02:35:37Z
-- Session: 1 (not in session)
-- Party level 1, 190 XP
+- Checkpoint: **078** scene 3: down to the road, the wind told her about the herder, and a loaded train coming uphill
+- Rendered at: 2026-12-04T04:24:21Z
+- Session: 4 (in progress)
+- Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** bottom of Kelda's survey shaft: the survey gallery beside the seal of the deep cut (about 500 ft below the shaft head)
-- **When:** 18 Arodus -1000 AR, 12:52
+- **Where:** the valley road below The Long Quiet, walking beside Vesta Copperlode's ore-train, afternoon
+- **When:** 19 Arodus -1000 AR, 13:46
 
-Session 1 ended. Bottom of the survey shaft, 12:52 on 18 Arodus. Kelda was about to open the seal of the deep cut when Orik Hammerfast walked out of the dark from the east: bound with chewed goblin cord, counting paces (his count matches Thrain's), asking if it's still the same shift.
+19 Arodus -1000 AR, 13:46, the valley road. Shavi came down on foot (no Stepping Stones) and learned by nose that the herder died in the shieling fire. The clicking on the far south slope has stopped. She met Vesta Copperlode's ore-train coming UP the road, still loaded, oxen blown, five crew: Vesta offered work before asking her name. Little Karg is asleep in plain sight on Shavi's chest. GM-side: the band has spread across both slopes and is now also on the road below, which is why the train is retreating uphill.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 31/31 | 18 | +9 | +6 | +4 | +6 | 0 | 1/1 (refocused) | — |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 | — |
 
 ## Money and carried items
 
-- **Purse:** 2 gp, 2 sp, 7 cp
+- **Purse:** 17 gp, 2 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 6.4 (encumbered after 9, max 14)
-  - Shavi Beifong: Breastplate (worn), Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Healer's toolkit (bought by Kelda, lent to Shavi), Caltrops, Necklace of dwarven teeth (from the goblin commando)
+- **Shavi Beifong** Bulk 7.9 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Waterskin of goat's milk (~2 pints; sours within a day in this heat)
 
 ## Clocks
 
 - **The Band Roused** `▰▰▰▱` 3/4 · goblin band alerted; fills = war party hunts the intruders
+- **The Hunt for the Heir** `▰▰▱▱▱▱` 2/6 · the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it
 
 ## Quests
 
-- **Kelda's descent** — active · next lead: Open the seal of the deep cut (Kelda knows the sign). The goblin path east leads toward the impossible gallery.
-- **Orik Hammerfast** — active · next lead: Found alive by the seal, 18 Arodus 12:52, counting. Get him to safety and back to Sigrun or Thrain, and find out why the goblins were taking him up the shaft.
+- **Kelda's descent** — completed · next lead: Completed 19 Arodus: Kelda paid 16 gp and gave the healer's toolkit; she waits at Emberhand's for her satchel.
+- **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
 
 ## Next likely beats
 
-Open session 2 on Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2.
+Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.
 
 ---
 

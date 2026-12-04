@@ -3,34 +3,34 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-11-30T02:35:37Z",
+  "updated_at": "2026-12-04T04:24:21Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
-  "session_in_progress": false,
-  "session_number": 1,
-  "scene_count": 5,
-  "checkpoint_counter": 29,
+  "session_in_progress": true,
+  "session_number": 4,
+  "scene_count": 2,
+  "checkpoint_counter": 78,
   "last_checkpoint": {
-    "id": "029",
-    "name": "advancement switched to milestone; level 2 at end of session 2",
-    "at": "2026-11-30T02:35:37Z",
-    "slug": "advancement-switched-to-milestone-level-2-at-end-of-session-"
+    "id": "078",
+    "name": "scene 3: down to the road, the wind told her about the herder, and a loaded train coming uphill",
+    "at": "2026-12-04T04:24:21Z",
+    "slug": "scene-3-down-to-the-road-the-wind-told-her-about-the-herder-"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
-    "day": 18,
-    "minute_of_day": 772,
-    "elapsed_minutes": 292
+    "day": 19,
+    "minute_of_day": 826,
+    "elapsed_minutes": 1786
   },
-  "location": "bottom of Kelda's survey shaft: the survey gallery beside the seal of the deep cut (about 500 ft below the shaft head)",
+  "location": "the valley road below The Long Quiet, walking beside Vesta Copperlode's ore-train, afternoon",
   "party": {
-    "level": 1,
+    "level": 2,
     "xp": 190,
     "gold": {
       "pp": 0,
-      "gp": 2,
+      "gp": 17,
       "sp": 2,
       "cp": 7
     },
@@ -40,7 +40,7 @@
     "kelda-vornshield": {
       "name": "Kelda Vornshield",
       "kind": "sidekick",
-      "level": -1,
+      "level": 2,
       "hp": {
         "current": 13,
         "max": 13,
@@ -76,27 +76,27 @@
     "shavi-beifong": {
       "name": "Shavi Beifong",
       "kind": "pc",
-      "level": 1,
+      "level": 2,
       "hp": {
-        "current": 31,
-        "max": 31,
+        "current": 56,
+        "max": 56,
         "temp": 0
       },
-      "ac": 18,
+      "ac": 19,
       "saves": {
-        "fortitude": 9,
-        "reflex": 6,
-        "will": 4
+        "fortitude": 10,
+        "reflex": 7,
+        "will": 6
       },
-      "perception": 6,
+      "perception": 8,
       "speed": 25,
       "str_mod": 4,
-      "hero_points": 0,
+      "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
         "current": 1,
         "max": 1,
-        "refocus_available": false
+        "refocus_available": true
       },
       "spell_slots": {},
       "conditions": [],
@@ -106,14 +106,6 @@
       "dying_max": 4,
       "persistent": [],
       "items": [
-        {
-          "name": "Breastplate (worn)",
-          "qty": 1,
-          "bulk": "2",
-          "kind": "permanent",
-          "charges": null,
-          "level": null
-        },
         {
           "name": "Wooden shield",
           "qty": 1,
@@ -179,14 +171,6 @@
           "level": null
         },
         {
-          "name": "Healer's toolkit (bought by Kelda, lent to Shavi)",
-          "qty": 1,
-          "bulk": "1",
-          "kind": "gear",
-          "charges": null,
-          "level": 0
-        },
-        {
           "name": "Caltrops",
           "qty": 1,
           "bulk": "L",
@@ -195,16 +179,64 @@
           "level": null
         },
         {
-          "name": "Necklace of dwarven teeth (from the goblin commando)",
+          "name": "Healer's toolkit (gift from Kelda)",
+          "qty": 1,
+          "bulk": "1",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Little Karg in Sszarn's rag sling",
+          "qty": 1,
+          "bulk": "1",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Breastplate (carried, not worn)",
+          "qty": 1,
+          "bulk": "2",
+          "kind": "permanent",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Grubs and ant brood (belt pouch, ~2 days for the infant)",
           "qty": 1,
           "bulk": "-",
-          "kind": "gear",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Pika, fresh-killed",
+          "qty": 3,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Forage rations (self, several days)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Waterskin of goat's milk (~2 pints; sours within a day in this heat)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
           "charges": null,
           "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Kinetic aura active. Gravity Weapon expired. Focus 0/1, Hero Points 0."
+      "notes": "Level 2. Breastplate CARRIED, not worn (arms full of the infant). Armor in Earth UP: +4 AC stone, Dex cap +1, AC 19; stone shield formed (Hardness 4, HP 32/32, BT 16) — Shield Block only with it. Kinetic aura ACTIVE. Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling: it eats soft meat, grubs, goat's milk; it bites. Mythic held."
     }
   },
   "clocks": {
@@ -215,23 +247,31 @@
       "rate": null,
       "note": "goblin band alerted; fills = war party hunts the intruders",
       "complete": false
+    },
+    "The Hunt for the Heir": {
+      "filled": 2,
+      "segments": 6,
+      "ticking": false,
+      "rate": null,
+      "note": "the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it",
+      "complete": false
     }
   },
   "quests": {
     "Kelda's descent": {
-      "status": "active",
-      "lead": "Open the seal of the deep cut (Kelda knows the sign). The goblin path east leads toward the impossible gallery."
+      "status": "completed",
+      "lead": "Completed 19 Arodus: Kelda paid 16 gp and gave the healer's toolkit; she waits at Emberhand's for her satchel."
     },
     "Orik Hammerfast": {
-      "status": "active",
-      "lead": "Found alive by the seal, 18 Arodus 12:52, counting. Get him to safety and back to Sigrun or Thrain, and find out why the goblins were taking him up the shaft."
+      "status": "dormant",
+      "lead": "Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda."
     }
   },
   "encounter": null,
   "notes": {
-    "situation": "Session 1 ended. Bottom of the survey shaft, 12:52 on 18 Arodus. Kelda was about to open the seal of the deep cut when Orik Hammerfast walked out of the dark from the east: bound with chewed goblin cord, counting paces (his count matches Thrain's), asking if it's still the same shift.",
-    "next_beats": "Open session 2 on Orik, mid-moment. The player's stated intent is to open the seal. Dagmar learns at about 18:00. The Band Roused is at 3/4. Milestone advancement: level 2 at the end of session 2.",
-    "present": "Shavi Beifong, Kelda Vornshield, Orik Hammerfast",
-    "pending": "none"
+    "situation": "19 Arodus -1000 AR, 13:46, the valley road. Shavi came down on foot (no Stepping Stones) and learned by nose that the herder died in the shieling fire. The clicking on the far south slope has stopped. She met Vesta Copperlode's ore-train coming UP the road, still loaded, oxen blown, five crew: Vesta offered work before asking her name. Little Karg is asleep in plain sight on Shavi's chest. GM-side: the band has spread across both slopes and is now also on the road below, which is why the train is retreating uphill.",
+    "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.",
+    "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, 6 oxen",
+    "pending": "Shavi's answer to Vesta: take the job silently, declare the infant first, question her about the road below, or name a price"
   }
 }

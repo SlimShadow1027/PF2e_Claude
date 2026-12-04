@@ -506,6 +506,7 @@ def focus_spend(data: dict[str, Any], who: str, n: int = 1) -> list[str]:
     if int(f.get("current", 0)) < n:
         raise StateError(f"{pc['name']} has {f.get('current', 0)} Focus Point(s) and cannot spend {n}")
     f["current"] = int(f["current"]) - n
+    f["refocus_available"] = True
     return [f"{pc['name']} spends {n} Focus Point → {f['current']}/{f.get('max', 0)}"]
 
 
@@ -513,8 +514,9 @@ def focus_refocus(data: dict[str, Any], who: str, n: int = 1) -> list[str]:
     """Refocus recovers 1 Focus Point (more only with a specific ability that says so)."""
     _, pc = find_character(data, who)
     f = pc.setdefault("focus", {"current": 0, "max": 0, "refocus_available": True})
-    if not f.get("refocus_available", True):
-        raise StateError(f"{pc['name']} has already Refocused since their last focus spell")
+    # Player Core p.298 (Remaster): Refocus requires only a focus pool. The legacy
+    # "spent a Focus Point since you last Refocused" requirement no longer applies;
+    # a full pool is the only bar, checked below.
     cap = int(f.get("max", 0))
     if int(f.get("current", 0)) >= cap:
         raise StateError(f"{pc['name']}'s focus pool is already full ({cap})")
