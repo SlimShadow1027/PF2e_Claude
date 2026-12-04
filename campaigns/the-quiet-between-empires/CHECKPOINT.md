@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **074** scene 1: foraged the north slope, fed the infant, found the hold's grazing
-- Rendered at: 2026-12-04T02:49:35Z
+- Checkpoint: **075** scene 2: the high grazing, 56 goats that won't come near the goblin, and smoke at the shieling
+- Rendered at: 2026-12-04T03:18:10Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** off the valley road at the north-slope switchbacks below The Long Quiet's terraces, late morning
-- **When:** 19 Arodus -1000 AR, 10:46
+- **Where:** the high grazing on the north slope below The Long Quiet, with the hold's unattended herd; smoke a mile upslope
+- **When:** 19 Arodus -1000 AR, 12:01
 
-19 Arodus -1000 AR, 10:46, off the road at the north-slope switchbacks ~1.5h below the terraces. Shavi foraged two hours (Subsist crit via Forager): belt pouch of grubs/brood (~2 days for the infant), 3 fresh pika, several days' forage for herself. Fed Little Karg; it bit her, then slept. Survey Wildlife (Assurance) read the valley: wild goats traverse high and water at dusk far below, AND the slopes are The Long Quiet's managed grazing — a herd with milk in it is within a few hours. Banishment covers the hold and the worked/lower levels, not the open mountain. Breastplate carried; Armor in Earth up while the aura is up (player's ruling).
+19 Arodus -1000 AR, 12:01, the high grazing on the north slope, ~1h15 above the valley road. 56 unattended goats of The Long Quiet, hand-reared, a dozen nannies in milk — but they will not come within 15 ft of Shavi while she carries Little Karg, which has woken and recognises the smell of goat. No herder; no word of the banishment has reached them. A dog chain with no dog, prints running uphill. Smoke a mile upslope and 500 ft higher, from the shieling: turf does not burn like that. GM-side: the band is out by a second way, hunting the heir, and fired the shieling. The Band Roused stays 3/4 (its own terms unmet); new clock The Hunt for the Heir 2/6.
 
 ## Party
 
@@ -33,6 +33,7 @@
 ## Clocks
 
 - **The Band Roused** `▰▰▰▱` 3/4 · goblin band alerted; fills = war party hunts the intruders
+- **The Hunt for the Heir** `▰▰▱▱▱▱` 2/6 · the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it
 
 ## Quests
 

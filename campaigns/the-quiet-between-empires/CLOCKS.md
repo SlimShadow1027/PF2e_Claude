@@ -40,3 +40,17 @@ A clock marked **ticking** with a stated rate advances during an off-screen turn
 > **GM-ONLY**
 >
 > Started at 1 because the survivor reached the band (oracle "no, and"). The band is organised far past goblin capacity (CANON row 25). Something is keeping its schedule.
+
+## The Hunt for the Heir
+
+- **Segments:** 2 / 6 (canonical value in `state.json`)
+- **Ticking:** no. It advances in play, and on off-screen turns while the band is out.
+- **Rate:** +1 when the band gains a real lead on who took the heir (a witness, a trail, a name, the goblin's own noise); +1 for each place they burn or break looking for it.
+- **What it is:** the goblin band is out of the dead upper workings by a way other than the adit it boarded shut on the morning of 19 Arodus, working down the valley for its boss's infant heir.
+- **What the player can see:** smoke; emptied folds; herders and road people who have met something coming down off the mountain. Paired clicking in daylight, which is new.
+- **What happens when it fills:** they know who has it and where, and they come for it in force rather than searching. That is the war party, on open ground, at a time of their choosing.
+- **What would slow or stop it:** giving the infant back or leaving it somewhere they find it; putting real distance between it and the mountain; killing the searchers before they report; or making someone else look responsible.
+
+> **GM-ONLY**
+>
+> Started at 2 on 19 Arodus: they had been out since before Shavi reached the high grazing, and had already fired the herder's shieling (CANON 187, rolled 1d4 → 1). The band is organised far past goblin capacity (CANON 25) and something keeps its schedule, so it searches in a pattern rather than at random.
