@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-04T03:18:10Z",
+  "updated_at": "2026-12-04T03:38:10Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 4,
   "scene_count": 1,
-  "checkpoint_counter": 75,
+  "checkpoint_counter": 76,
   "last_checkpoint": {
-    "id": "075",
-    "name": "scene 2: the high grazing, 56 goats that won't come near the goblin, and smoke at the shieling",
-    "at": "2026-12-04T03:18:10Z",
-    "slug": "scene-2-the-high-grazing-56-goats-that-won-t-come-near-the-g"
+    "id": "076",
+    "name": "scene 2 close: two pints of milk, the smoke stopped, clicking with no direction",
+    "at": "2026-12-04T03:38:10Z",
+    "slug": "scene-2-close-two-pints-of-milk-the-smoke-stopped-clicking-w"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 721,
-    "elapsed_minutes": 1681
+    "minute_of_day": 746,
+    "elapsed_minutes": 1706
   },
   "location": "the high grazing on the north slope below The Long Quiet, with the hold's unattended herd; smoke a mile upslope",
   "party": {
@@ -225,6 +225,14 @@
           "kind": "consumable",
           "charges": null,
           "level": null
+        },
+        {
+          "name": "Waterskin of goat's milk (~2 pints; sours within a day in this heat)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
@@ -261,9 +269,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "19 Arodus -1000 AR, 12:01, the high grazing on the north slope, ~1h15 above the valley road. 56 unattended goats of The Long Quiet, hand-reared, a dozen nannies in milk — but they will not come within 15 ft of Shavi while she carries Little Karg, which has woken and recognises the smell of goat. No herder; no word of the banishment has reached them. A dog chain with no dog, prints running uphill. Smoke a mile upslope and 500 ft higher, from the shieling: turf does not burn like that. GM-side: the band is out by a second way, hunting the heir, and fired the shieling. The Band Roused stays 3/4 (its own terms unmet); new clock The Hunt for the Heir 2/6.",
+    "situation": "19 Arodus -1000 AR, 12:26, the high grazing. Shavi has 2 pints of goat's milk in her waterskin (sours within a day) after milking a nanny (Nature 16 vs DC 16). Little Karg back on her chest. The shieling smoke has STOPPED, not thinned — whatever happened up there is finished and nothing came down the path. Paired clicking heard far off, direction unplaceable (the bowl echoes). The herd has turned as one to face the path Shavi came up by. Open offer: lead a nanny away (theft from The Long Quiet) or keep to the skin. Heading for the ore-trains.",
     "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.",
     "present": "Shavi Beifong, Little Karg",
-    "pending": "Shavi's choice: milk a nanny and go, climb to the smoke (flagged as the lethal line), scout the fold from off the path, or leave the mountain for the trains"
+    "pending": "Shavi's choice: nanny or skin only; and the route down — back down the path, off-path down the scree, or wait and listen for a direction first"
   }
 }

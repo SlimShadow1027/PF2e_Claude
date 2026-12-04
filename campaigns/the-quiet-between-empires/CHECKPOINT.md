@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **075** scene 2: the high grazing, 56 goats that won't come near the goblin, and smoke at the shieling
-- Rendered at: 2026-12-04T03:18:10Z
+- Checkpoint: **076** scene 2 close: two pints of milk, the smoke stopped, clicking with no direction
+- Rendered at: 2026-12-04T03:38:10Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,9 +12,9 @@
 ## Scene
 
 - **Where:** the high grazing on the north slope below The Long Quiet, with the hold's unattended herd; smoke a mile upslope
-- **When:** 19 Arodus -1000 AR, 12:01
+- **When:** 19 Arodus -1000 AR, 12:26
 
-19 Arodus -1000 AR, 12:01, the high grazing on the north slope, ~1h15 above the valley road. 56 unattended goats of The Long Quiet, hand-reared, a dozen nannies in milk — but they will not come within 15 ft of Shavi while she carries Little Karg, which has woken and recognises the smell of goat. No herder; no word of the banishment has reached them. A dog chain with no dog, prints running uphill. Smoke a mile upslope and 500 ft higher, from the shieling: turf does not burn like that. GM-side: the band is out by a second way, hunting the heir, and fired the shieling. The Band Roused stays 3/4 (its own terms unmet); new clock The Hunt for the Heir 2/6.
+19 Arodus -1000 AR, 12:26, the high grazing. Shavi has 2 pints of goat's milk in her waterskin (sours within a day) after milking a nanny (Nature 16 vs DC 16). Little Karg back on her chest. The shieling smoke has STOPPED, not thinned — whatever happened up there is finished and nothing came down the path. Paired clicking heard far off, direction unplaceable (the bowl echoes). The herd has turned as one to face the path Shavi came up by. Open offer: lead a nanny away (theft from The Long Quiet) or keep to the skin. Heading for the ore-trains.
 
 ## Party
 
@@ -27,8 +27,8 @@
 
 - **Purse:** 17 gp, 2 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 7.8 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days)
+- **Shavi Beifong** Bulk 7.9 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Waterskin of goat's milk (~2 pints; sours within a day in this heat)
 
 ## Clocks
 
