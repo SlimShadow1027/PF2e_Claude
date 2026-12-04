@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **078** scene 3: down to the road, the wind told her about the herder, and a loaded train coming uphill
-- Rendered at: 2026-12-04T04:24:21Z
+- Checkpoint: **079** scene 3: hired at 6 sp and 9 gp; Rurik Grimvault taken off his wagon; the train is heading up
+- Rendered at: 2026-12-04T16:48:11Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,9 +12,9 @@
 ## Scene
 
 - **Where:** the valley road below The Long Quiet, walking beside Vesta Copperlode's ore-train, afternoon
-- **When:** 19 Arodus -1000 AR, 13:46
+- **When:** 19 Arodus -1000 AR, 14:01
 
-19 Arodus -1000 AR, 13:46, the valley road. Shavi came down on foot (no Stepping Stones) and learned by nose that the herder died in the shieling fire. The clicking on the far south slope has stopped. She met Vesta Copperlode's ore-train coming UP the road, still loaded, oxen blown, five crew: Vesta offered work before asking her name. Little Karg is asleep in plain sight on Shavi's chest. GM-side: the band has spread across both slopes and is now also on the road below, which is why the train is retreating uphill.
+19 Arodus -1000 AR, 14:01. Shavi is HIRED by Vesta Copperlode: 6 sp/day plus 9 gp on delivery, walking the back of a five-wagon loaded ore-train. Vesta accepted the 20% squeeze instantly and volunteered the 9 gp, so Shavi underpriced herself. The train is heading UP the valley road to the upper lift-head — back toward the hold that banished her this morning. Reason: at ~11:45 Vesta found Rurik Grimvault's lead wagon standing in the road, oxen's traces cut clean, Rurik gone with his coat folded on the seat, ore untouched. Same pattern as Orik: a person taken alive, cargo ignored. Little Karg still hidden in plain sight on Shavi's chest; Vesta does not know.
 
 ## Party
 

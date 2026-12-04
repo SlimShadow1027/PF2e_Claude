@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-04T04:24:21Z",
+  "updated_at": "2026-12-04T16:48:11Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 4,
   "scene_count": 2,
-  "checkpoint_counter": 78,
+  "checkpoint_counter": 79,
   "last_checkpoint": {
-    "id": "078",
-    "name": "scene 3: down to the road, the wind told her about the herder, and a loaded train coming uphill",
-    "at": "2026-12-04T04:24:21Z",
-    "slug": "scene-3-down-to-the-road-the-wind-told-her-about-the-herder-"
+    "id": "079",
+    "name": "scene 3: hired at 6 sp and 9 gp; Rurik Grimvault taken off his wagon; the train is heading up",
+    "at": "2026-12-04T16:48:11Z",
+    "slug": "scene-3-hired-at-6-sp-and-9-gp-rurik-grimvault-taken-off-his"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 826,
-    "elapsed_minutes": 1786
+    "minute_of_day": 841,
+    "elapsed_minutes": 1801
   },
   "location": "the valley road below The Long Quiet, walking beside Vesta Copperlode's ore-train, afternoon",
   "party": {
@@ -269,9 +269,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "19 Arodus -1000 AR, 13:46, the valley road. Shavi came down on foot (no Stepping Stones) and learned by nose that the herder died in the shieling fire. The clicking on the far south slope has stopped. She met Vesta Copperlode's ore-train coming UP the road, still loaded, oxen blown, five crew: Vesta offered work before asking her name. Little Karg is asleep in plain sight on Shavi's chest. GM-side: the band has spread across both slopes and is now also on the road below, which is why the train is retreating uphill.",
+    "situation": "19 Arodus -1000 AR, 14:01. Shavi is HIRED by Vesta Copperlode: 6 sp/day plus 9 gp on delivery, walking the back of a five-wagon loaded ore-train. Vesta accepted the 20% squeeze instantly and volunteered the 9 gp, so Shavi underpriced herself. The train is heading UP the valley road to the upper lift-head — back toward the hold that banished her this morning. Reason: at ~11:45 Vesta found Rurik Grimvault's lead wagon standing in the road, oxen's traces cut clean, Rurik gone with his coat folded on the seat, ore untouched. Same pattern as Orik: a person taken alive, cargo ignored. Little Karg still hidden in plain sight on Shavi's chest; Vesta does not know.",
     "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, 6 oxen",
-    "pending": "Shavi's answer to Vesta: take the job silently, declare the infant first, question her about the road below, or name a price"
+    "pending": "Shavi's choice: tell Vesta everything, tell her only the useful half, say nothing and work, or refuse the uphill heading (and perhaps argue her back downhill)"
   }
 }

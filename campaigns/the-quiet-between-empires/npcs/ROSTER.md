@@ -79,3 +79,4 @@ loss and a real setback, not an ending. Recorded here so it is a standing obliga
 an improvisation under pressure.
 
 | Vesta Copperlode | ore-train boss, five wagons on the valley road | independent hauler (works out of The Long Quiet) | indifferent; pricing Shavi openly and offering work before asking her name | alive | the valley road below the terraces, driving a loaded train **uphill** / 19 Arodus -1000 AR, 13:46 | — |
+| Rurik Grimvault | independent ore-hauler on the valley road; two trains ahead of Vesta on the schedule | independent hauler | — (never met) | **missing** — taken off his own lead wagon, oxen's traces cut, coat folded on the seat, ore untouched | the bend where the valley road meets the stream / 19 Arodus -1000 AR, before 11:45 | — |
