@@ -38,5 +38,13 @@ python3 tools/state.py --campaign <slug> session end
 python3 tools/state.py --campaign <slug> checkpoint "session <N>: <short name>"
 ```
 
+   Then merge the session branch back into `main`, so every campaign lives in one place:
+
+```
+git switch main && git merge --no-ff <session-branch> && git push origin main
+```
+
+   If the merge conflicts, stop and ask; never force-push.
+
 7. **A "next time on…" teaser** — one or two sentences. A teaser, not a plan, and nothing the
    player's characters do not know.
