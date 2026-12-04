@@ -3,12 +3,12 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-04T02:21:04Z",
+  "updated_at": "2026-12-04T02:22:27Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 4,
-  "scene_count": 0,
+  "scene_count": 1,
   "checkpoint_counter": 73,
   "last_checkpoint": {
     "id": "073",
@@ -21,8 +21,8 @@
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 471,
-    "elapsed_minutes": 1431
+    "minute_of_day": 526,
+    "elapsed_minutes": 1486
   },
   "location": "the valley road below the terraces of The Long Quiet (surface), heading away, morning",
   "party": {
