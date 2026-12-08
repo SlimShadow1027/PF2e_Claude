@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-08T18:07:57Z",
+  "updated_at": "2026-12-08T23:25:13Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
-  "session_in_progress": true,
+  "session_in_progress": false,
   "session_number": 4,
   "scene_count": 3,
-  "checkpoint_counter": 84,
+  "checkpoint_counter": 85,
   "last_checkpoint": {
-    "id": "084",
-    "name": "scene 5: encounter 004 won clean, paid 9 gp 6 sp at the lift-head, missed rather than cleared",
-    "at": "2026-12-08T18:07:57Z",
-    "slug": "scene-5-encounter-004-won-clean-paid-9-gp-6-sp-at-the-lift-h"
+    "id": "085",
+    "name": "session 4: the wrong way up — the long cut held, paid at the lift-head",
+    "at": "2026-12-08T23:25:13Z",
+    "slug": "session-4-the-wrong-way-up-the-long-cut-held-paid-at-the-lif"
   },
   "time": {
     "calendar": "golarion",
@@ -277,13 +277,17 @@
     "Vesta Copperlode's road": {
       "status": "active",
       "lead": "Job done 19 Arodus: the long cut held, nothing cut, nobody taken. Paid 9 gp 6 sp at the upper lift-head. Vesta's unfinished offer — 'If you're on this road again —' — stands. Her ore is in the hold's keeping and she still has to get it DOWN a road where Rurik Grimvault was taken off his own wagon."
+    },
+    "The herder of the high grazing": {
+      "status": "active",
+      "lead": "A herder is dead in a burnt shieling a mile above the high grazing (it stopped smoking ~12:26 on 19 Arodus) and 56 of The Long Quiet's goats are loose. Nobody in the hold knows. Leads: the shieling itself, or telling Vesta, the lift-head, Kelda, or the hold."
     }
   },
   "encounter": null,
   "notes": {
     "situation": "19 Arodus -1000 AR, 18:31, dusk at the upper lift-head of The Long Quiet. Encounter 004 won with zero damage taken; 60 XP (party 250); both warriors dead, the commando fled with a description of her but NOT with knowledge of the heir. Paid 9 gp 6 sp — purse 26 gp 8 sp 7 cp. Carries the band's hook-knife. Nobody at the lift-head recognised her, but the hoistman repeated a standing warden's order barring outlanders from the lift and ore-floor; she was missed, not cleared. Vesta's half-offer of future work stands. The Hunt for the Heir is 3/6. Refocus is available.",
-    "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.",
+    "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
-    "pending": "Where Shavi goes from the lift-head at dusk: down the dark road where Rurik was taken (needs the lantern, no darkvision), up to the terraces and Kelda at Emberhand's, or off the road entirely"
+    "pending": "Shavi's route from the lift-head at dusk: down the dark road, up to the terraces and Kelda, or off the road entirely"
   }
 }

@@ -10,7 +10,9 @@ the human-readable record of where that clock has been.
 
 | In-world date | Session | What happened |
 |---|---|---|
-| 18 Arodus -1000 AR | 0 | Campaign created. Nothing has happened yet. |
+| 18 Arodus -1000 AR | 1–2 | Kelda's descent to the deep cut. Orik found alive and lost to the goblin escort. Shavi held in the powder store. |
+| 19 Arodus -1000 AR | 3 | The elders' sitting: Shavi put out of the hold and barred from the worked and lower levels. Little Karg bought for 1 gp. Kelda paid in full. |
+| 19 Arodus -1000 AR | 4 | Foraged the north slope. The band fired the herder's shieling and came out onto the road; Rurik Grimvault taken off his wagon. Hired by Vesta Copperlode and held the long cut. Reached the upper lift-head at dusk, paid. |
 
 ## Dates fixed in advance
 

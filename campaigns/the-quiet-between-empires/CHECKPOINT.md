@@ -3,9 +3,9 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **084** scene 5: encounter 004 won clean, paid 9 gp 6 sp at the lift-head, missed rather than cleared
-- Rendered at: 2026-12-08T18:07:57Z
-- Session: 4 (in progress)
+- Checkpoint: **085** session 4: the wrong way up — the long cut held, paid at the lift-head
+- Rendered at: 2026-12-08T23:25:13Z
+- Session: 4 (not in session)
 - Party level 2, 250 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
@@ -40,10 +40,11 @@
 - **Kelda's descent** — completed · next lead: Completed 19 Arodus: Kelda paid 16 gp and gave the healer's toolkit; she waits at Emberhand's for her satchel.
 - **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
 - **Vesta Copperlode's road** — active · next lead: Job done 19 Arodus: the long cut held, nothing cut, nobody taken. Paid 9 gp 6 sp at the upper lift-head. Vesta's unfinished offer — 'If you're on this road again —' — stands. Her ore is in the hold's keeping and she still has to get it DOWN a road where Rurik Grimvault was taken off his own wagon.
+- **The herder of the high grazing** — active · next lead: A herder is dead in a burnt shieling a mile above the high grazing (it stopped smoking ~12:26 on 19 Arodus) and 56 of The Long Quiet's goats are loose. Nobody in the hold knows. Leads: the shieling itself, or telling Vesta, the lift-head, Kelda, or the hold.
 
 ## Next likely beats
 
-Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.
+Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.
 
 ---
 
