@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-08T17:07:35Z",
+  "updated_at": "2026-12-08T17:20:46Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 4,
   "scene_count": 2,
-  "checkpoint_counter": 82,
+  "checkpoint_counter": 83,
   "last_checkpoint": {
-    "id": "082",
-    "name": "encounter 004 round 2: one warrior down, the commando goes around her at the crew",
-    "at": "2026-12-08T17:07:35Z",
-    "slug": "encounter-004-round-2-one-warrior-down-the-commando-goes-aro"
+    "id": "083",
+    "name": "encounter 004 round 3: both warriors dead, the commando running to report",
+    "at": "2026-12-08T17:20:46Z",
+    "slug": "encounter-004-round-3-both-warriors-dead-the-commando-runnin"
   },
   "time": {
     "calendar": "golarion",
@@ -271,8 +271,8 @@
     "name": "The Long Cut",
     "objective": "The train arrives with its crew and its oxen — the goblins want a mouth that talks and meat that pulls, and go for traces and crew, not for Shavi. Driving them off, scaring them off or getting the wagons clear all count. Failure short of death: a crew member taken alive, or oxen cut loose. Secondary failure: a goblin breaks contact alive knowing the heir is here.",
     "map": null,
-    "round": 2,
-    "turn_index": 2,
+    "round": 3,
+    "turn_index": 1,
     "started_at": "2026-12-08T16:45:17Z",
     "combatants": [
       {
@@ -294,7 +294,7 @@
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "shelf lip 30 ft up above WAGON TWO — 45 ft from Vesta and the four crew, ~100 ft from Shavi; readied shot spent",
+        "position": "breaking contact — ~160 ft west and up the shelf, open rock, one moment before the skyline takes it; unhurt",
         "squad": null,
         "persistent": [],
         "sustained": [],
@@ -321,7 +321,7 @@
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "ONE LEFT — perched on wagon five's tail-board rail, adjacent to Shavi, no cover either way; charged 40 ft open road, whole turn spent",
+        "position": "BOTH DOWN — one in the road with its throat opened, one knocked off the kerb into the drop (crit)",
         "squad": null,
         "persistent": [],
         "sustained": [],
@@ -339,12 +339,12 @@
         "hp": null,
         "conditions": null,
         "dying": null,
-        "actions_remaining": 3,
-        "actions_spent": 0,
+        "actions_remaining": 0,
+        "actions_spent": 3,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "on the road behind wagon five, tail-board cover BROKEN by the goblin on the rail; shield raised, reaction available",
+        "position": "on the road behind wagon five, shield expired (AC 19), no cover, Gravity Weapon running",
         "squad": null,
         "persistent": [],
         "sustained": [],
@@ -358,9 +358,9 @@
     "telegraph_text": "In Goblin, which Shavi understands: 'Hindmost first. Cut the beasts, take the one at the back. Boss wants a mouth that talks.' They went for traces and a driver on Rurik Grimvault's wagon four hours ago and left the ore."
   },
   "notes": {
-    "situation": "19 Arodus -1000 AR, 15:31, encounter 004 'The Long Cut', ROUND 2, Shavi's turn. Round 1: her shout alerted Vesta and the crew; the commando's readied arrow missed by 1 (lesser cover, corrected from standard — plunging fire over a tail-board); she blasted two warriors (nat-1 crit fail, then a hit) and dropped one under minion mode; she Took Cover. Round 2: the surviving Weak warrior charged 40 ft screaming and vaulted onto the tail-board rail adjacent to her, spending its whole turn and BREAKING her cover; the commando went AROUND her, 75 ft west along the shelf to 30 ft above wagon two, 45 ft from Vesta and four unguarded crew, ~100 ft from Shavi. Focus 0/1, Hero Point 1, 56/56 HP, shield raised, reaction available.",
+    "situation": "19 Arodus -1000 AR, encounter 004 'The Long Cut', ROUND 3, Shavi's turn. Both Goblin Warriors are dead (one blast to the throat at 40 ft, one critical melee blast under the jaw and over the kerb). The Elite Goblin Commando is UNHURT and BREAKING CONTACT west and up the shelf, ~160 ft away (second range increment, -2), visible for one more moment. It does NOT know about Little Karg — the infant stayed muffled, so the secondary failure condition has not occurred. What it carries back is a description of a stone-throwing outlander guarding ore-trains, which the band can match against Karg and Sszarn calling her 'stone-one'. Objective already met: nothing cut, nobody taken, Vesta driving the oxen up the grade with all four crew armed and on their feet. Shavi 56/56, shield expired (AC 19), Focus 0/1, Hero Point 1, Gravity Weapon running.",
     "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, 6 oxen, Elite Goblin Commando, 2 Goblin Warriors",
-    "pending": "Shavi's round 2 turn: 3 actions plus the Versatile Action, with a goblin on the rail beside her and the commando 100 ft west above the crew"
+    "pending": "Shavi's round 3 turn: one window to stop the commando reporting — a hit at +7 averages ~13 against its 28 HP, so one hit will not drop it"
   }
 }

@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **082** encounter 004 round 2: one warrior down, the commando goes around her at the crew
-- Rendered at: 2026-12-08T17:07:35Z
+- Checkpoint: **083** encounter 004 round 3: both warriors dead, the commando running to report
+- Rendered at: 2026-12-08T17:20:46Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -14,7 +14,7 @@
 - **Where:** the long cut below the third switchback of the valley road, with Vesta Copperlode's five-wagon train, afternoon
 - **When:** 19 Arodus -1000 AR, 15:31
 
-19 Arodus -1000 AR, 15:31, encounter 004 'The Long Cut', ROUND 2, Shavi's turn. Round 1: her shout alerted Vesta and the crew; the commando's readied arrow missed by 1 (lesser cover, corrected from standard — plunging fire over a tail-board); she blasted two warriors (nat-1 crit fail, then a hit) and dropped one under minion mode; she Took Cover. Round 2: the surviving Weak warrior charged 40 ft screaming and vaulted onto the tail-board rail adjacent to her, spending its whole turn and BREAKING her cover; the commando went AROUND her, 75 ft west along the shelf to 30 ft above wagon two, 45 ft from Vesta and four unguarded crew, ~100 ft from Shavi. Focus 0/1, Hero Point 1, 56/56 HP, shield raised, reaction available.
+19 Arodus -1000 AR, encounter 004 'The Long Cut', ROUND 3, Shavi's turn. Both Goblin Warriors are dead (one blast to the throat at 40 ft, one critical melee blast under the jaw and over the kerb). The Elite Goblin Commando is UNHURT and BREAKING CONTACT west and up the shelf, ~160 ft away (second range increment, -2), visible for one more moment. It does NOT know about Little Karg — the infant stayed muffled, so the secondary failure condition has not occurred. What it carries back is a description of a stone-throwing outlander guarding ore-trains, which the band can match against Karg and Sszarn calling her 'stone-one'. Objective already met: nothing cut, nobody taken, Vesta driving the oxen up the grade with all four crew armed and on their feet. Shavi 56/56, shield expired (AC 19), Focus 0/1, Hero Point 1, Gravity Weapon running.
 
 ## Party
 
@@ -43,12 +43,12 @@
 ## Live encounter
 
 ```
-The Long Cut — round 2, objective: The train arrives with its crew and its oxen — the goblins want a mouth that talks and meat that pulls, and go for traces and crew, not for Shavi. Driving them off, scaring them off or getting the wagons clear all count. Failure short of death: a crew member taken alive, or oxen cut loose. Secondary failure: a goblin breaks contact alive knowing the heir is here.
+The Long Cut — round 3, objective: The train arrives with its crew and its oxen — the goblins want a mouth that talks and meat that pulls, and go for traces and crew, not for Shavi. Driving them off, scaring them off or getting the wagons clear all count. Failure short of death: a crew member taken alive, or oxen cut loose. Secondary failure: a goblin breaks contact alive knowing the heir is here.
 
    combatant              init           HP act   MAP rxn  pos   conditions
-   Elite Goblin Commando    22        28/28 ◆◆◆     0 yes  shelf lip 30 ft up above WAGON TWO — 45 ft from Vesta and the four crew, ~100 ft from Shavi; readied shot spent 
-   Goblin Warriors (×2, Weak, batched)   22          0/0 ◆◆◆     0 yes  ONE LEFT — perched on wagon five's tail-board rail, adjacent to Shavi, no cover either way; charged 40 ft open road, whole turn spent 
-→  Shavi                    14        56/56 ◆◆◆     0 yes  on the road behind wagon five, tail-board cover BROKEN by the goblin on the rail; shield raised, reaction available 
+   Elite Goblin Commando    22        28/28 ◆◆◆     0 yes  breaking contact — ~160 ft west and up the shelf, open rock, one moment before the skyline takes it; unhurt 
+→  Goblin Warriors (×2, Weak, batched)   22          0/0 ◆◆◆     0 yes  BOTH DOWN — one in the road with its throat opened, one knocked off the kerb into the drop (crit) 
+   Shavi                    14        56/56 ◇◇◇     0 yes  on the road behind wagon five, shield expired (AC 19), no cover, Gravity Weapon running 
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
