@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **081** encounter 004 round 1: warriors on the road, commando readied on Shavi, her turn
-- Rendered at: 2026-12-08T16:46:41Z
+- Checkpoint: **082** encounter 004 round 2: one warrior down, the commando goes around her at the crew
+- Rendered at: 2026-12-08T17:07:35Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -14,7 +14,7 @@
 - **Where:** the long cut below the third switchback of the valley road, with Vesta Copperlode's five-wagon train, afternoon
 - **When:** 19 Arodus -1000 AR, 15:31
 
-19 Arodus -1000 AR, 15:31, encounter 004 'The Long Cut', ROUND 1, Shavi's turn, 3 actions + Versatile unspent, reaction available. Initiative: warriors 22, commando 22, Shavi 14. Shavi behind wagon five's tail-board with standard cover (AC 21 raised, 23 vs the shelf), Gravity Weapon live, Hunt Prey on the commando, infant muffled with the milk-skin, Focus 0/1, Hero Point 1. Two Weak batched Goblin Warriors are on the road 40 ft east with hook-knives; the Elite Goblin Commando is on the shelf 30 ft up and 25 ft east with a READIED shortbow shot tracking Shavi. Nobody on the train has noticed. Nothing is within her 30 ft blast range yet.
+19 Arodus -1000 AR, 15:31, encounter 004 'The Long Cut', ROUND 2, Shavi's turn. Round 1: her shout alerted Vesta and the crew; the commando's readied arrow missed by 1 (lesser cover, corrected from standard — plunging fire over a tail-board); she blasted two warriors (nat-1 crit fail, then a hit) and dropped one under minion mode; she Took Cover. Round 2: the surviving Weak warrior charged 40 ft screaming and vaulted onto the tail-board rail adjacent to her, spending its whole turn and BREAKING her cover; the commando went AROUND her, 75 ft west along the shelf to 30 ft above wagon two, 45 ft from Vesta and four unguarded crew, ~100 ft from Shavi. Focus 0/1, Hero Point 1, 56/56 HP, shield raised, reaction available.
 
 ## Party
 
@@ -43,12 +43,12 @@
 ## Live encounter
 
 ```
-The Long Cut — round 1, objective: The train arrives with its crew and its oxen — the goblins want a mouth that talks and meat that pulls, and go for traces and crew, not for Shavi. Driving them off, scaring them off or getting the wagons clear all count. Failure short of death: a crew member taken alive, or oxen cut loose. Secondary failure: a goblin breaks contact alive knowing the heir is here.
+The Long Cut — round 2, objective: The train arrives with its crew and its oxen — the goblins want a mouth that talks and meat that pulls, and go for traces and crew, not for Shavi. Driving them off, scaring them off or getting the wagons clear all count. Failure short of death: a crew member taken alive, or oxen cut loose. Secondary failure: a goblin breaks contact alive knowing the heir is here.
 
    combatant              init           HP act   MAP rxn  pos   conditions
-   Elite Goblin Commando    22        28/28 ◆◆◆     0 yes  shelf lip above the rear of the train, 30 ft up, 25 ft east — bow nocked, Readied Strike tracking Shavi 
-   Goblin Warriors (×2, Weak, batched)   22          0/0 ◆◆◆     0 yes  on the road at the foot of the chute, 40 ft east of the tail-board, in the open 
-→  Shavi                    14        56/56 ◆◆◆     0 yes  behind wagon five's tail-board, rear of the train (standard cover) 
+   Elite Goblin Commando    22        28/28 ◆◆◆     0 yes  shelf lip 30 ft up above WAGON TWO — 45 ft from Vesta and the four crew, ~100 ft from Shavi; readied shot spent 
+   Goblin Warriors (×2, Weak, batched)   22          0/0 ◆◆◆     0 yes  ONE LEFT — perched on wagon five's tail-board rail, adjacent to Shavi, no cover either way; charged 40 ft open road, whole turn spent 
+→  Shavi                    14        56/56 ◆◆◆     0 yes  on the road behind wagon five, tail-board cover BROKEN by the goblin on the rail; shield raised, reaction available 
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
