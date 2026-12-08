@@ -3,35 +3,35 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-04T04:24:21Z",
+  "updated_at": "2026-12-08T23:25:13Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
-  "session_in_progress": true,
+  "session_in_progress": false,
   "session_number": 4,
-  "scene_count": 2,
-  "checkpoint_counter": 78,
+  "scene_count": 3,
+  "checkpoint_counter": 85,
   "last_checkpoint": {
-    "id": "078",
-    "name": "scene 3: down to the road, the wind told her about the herder, and a loaded train coming uphill",
-    "at": "2026-12-04T04:24:21Z",
-    "slug": "scene-3-down-to-the-road-the-wind-told-her-about-the-herder-"
+    "id": "085",
+    "name": "session 4: the wrong way up — the long cut held, paid at the lift-head",
+    "at": "2026-12-08T23:25:13Z",
+    "slug": "session-4-the-wrong-way-up-the-long-cut-held-paid-at-the-lif"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 826,
-    "elapsed_minutes": 1786
+    "minute_of_day": 1111,
+    "elapsed_minutes": 2071
   },
-  "location": "the valley road below The Long Quiet, walking beside Vesta Copperlode's ore-train, afternoon",
+  "location": "the upper lift-head of The Long Quiet, with Vesta Copperlode's train, dusk",
   "party": {
     "level": 2,
-    "xp": 190,
+    "xp": 250,
     "gold": {
       "pp": 0,
-      "gp": 17,
-      "sp": 2,
+      "gp": 26,
+      "sp": 8,
       "cp": 7
     },
     "stash": []
@@ -94,7 +94,7 @@
       "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
-        "current": 1,
+        "current": 0,
         "max": 1,
         "refocus_available": true
       },
@@ -233,6 +233,14 @@
           "kind": "consumable",
           "charges": null,
           "level": null
+        },
+        {
+          "name": "Goblin hook-knife (cut four ox-traces at one height)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "permanent",
+          "charges": null,
+          "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
@@ -249,7 +257,7 @@
       "complete": false
     },
     "The Hunt for the Heir": {
-      "filled": 2,
+      "filled": 3,
       "segments": 6,
       "ticking": false,
       "rate": null,
@@ -265,13 +273,21 @@
     "Orik Hammerfast": {
       "status": "dormant",
       "lead": "Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda."
+    },
+    "Vesta Copperlode's road": {
+      "status": "active",
+      "lead": "Job done 19 Arodus: the long cut held, nothing cut, nobody taken. Paid 9 gp 6 sp at the upper lift-head. Vesta's unfinished offer — 'If you're on this road again —' — stands. Her ore is in the hold's keeping and she still has to get it DOWN a road where Rurik Grimvault was taken off his own wagon."
+    },
+    "The herder of the high grazing": {
+      "status": "active",
+      "lead": "A herder is dead in a burnt shieling a mile above the high grazing (it stopped smoking ~12:26 on 19 Arodus) and 56 of The Long Quiet's goats are loose. Nobody in the hold knows. Leads: the shieling itself, or telling Vesta, the lift-head, Kelda, or the hold."
     }
   },
   "encounter": null,
   "notes": {
-    "situation": "19 Arodus -1000 AR, 13:46, the valley road. Shavi came down on foot (no Stepping Stones) and learned by nose that the herder died in the shieling fire. The clicking on the far south slope has stopped. She met Vesta Copperlode's ore-train coming UP the road, still loaded, oxen blown, five crew: Vesta offered work before asking her name. Little Karg is asleep in plain sight on Shavi's chest. GM-side: the band has spread across both slopes and is now also on the road below, which is why the train is retreating uphill.",
-    "next_beats": "Session 4 opens on the valley road below The Long Quiet, 19 Arodus ~07:51, Shavi carrying Little Karg. Player intent: new work elsewhere (ore-trains hire guards). Feeding the infant. Open: the band and its missing heir (The Band Roused 3/4), Orik dormant, Kelda's satchel, Hilde. Difficulty check-in done after session 3: fine, no change.",
-    "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, 6 oxen",
-    "pending": "Shavi's answer to Vesta: take the job silently, declare the infant first, question her about the road below, or name a price"
+    "situation": "19 Arodus -1000 AR, 18:31, dusk at the upper lift-head of The Long Quiet. Encounter 004 won with zero damage taken; 60 XP (party 250); both warriors dead, the commando fled with a description of her but NOT with knowledge of the heir. Paid 9 gp 6 sp — purse 26 gp 8 sp 7 cp. Carries the band's hook-knife. Nobody at the lift-head recognised her, but the hoistman repeated a standing warden's order barring outlanders from the lift and ore-floor; she was missed, not cleared. Vesta's half-offer of future work stands. The Hunt for the Heir is 3/6. Refocus is available.",
+    "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
+    "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
+    "pending": "Shavi's route from the lift-head at dusk: down the dark road, up to the terraces and Kelda, or off the road entirely"
   }
 }

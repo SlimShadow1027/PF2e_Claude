@@ -8,7 +8,24 @@ no memory reads to know where to point.
 
 ## Active
 
-_None active. The road is open._
+### Vesta Copperlode's road
+
+- **Status:** active since 19 Arodus -1000 AR
+- **Given by:** Vesta Copperlode, independent ore-train boss on the valley road. Prices strangers to their face; never finishes a sentence about herself.
+- **What was wanted:** guard the back of five loaded wagons hauled **up** the valley road to the upper lift-head, after Rurik Grimvault was taken off his own wagon.
+- **Done:** 19 Arodus. The long cut held — nothing cut, nobody taken, both goblin warriors dead, the commando driven off. Paid **9 gp 6 sp** in full on the ore-floor.
+- **Next lead:** Vesta's unfinished offer — *"If you're on this road again —"*. Her ore is now in The Long Quiet's keeping and she still has to get it **down** a road where a hauler was taken alive. She can be found working the valley road and the lift-head.
+- **What is at stake:** the only paying work Shavi has found, and the only person on this mountain who is pleased with her.
+- **Reward discussed:** 6 sp a day, 9 gp on delivery, paid.
+
+### The herder of the high grazing
+
+- **Status:** active (unreported) since 19 Arodus -1000 AR
+- **Given by:** nobody. Shavi found it herself.
+- **What is wanted:** nothing yet — but a herder is dead in a burnt shieling a mile above the high grazing, fifty-six of The Long Quiet's goats are loose on the mountain, and **nobody in the hold knows.**
+- **Next lead:** the shieling itself, a mile upslope and five hundred feet above the grazing bowl, which stopped smoking at about 12:26. Or telling someone: Vesta, the lift-head, Kelda, or the hold that banished her.
+- **What is at stake:** a body nobody has claimed, a herd nobody is watching, and the fact that it happened because Shavi bought a goblin infant for a gold piece eleven hours earlier.
+- **Reward discussed:** none.
 
 ## Dormant
 
@@ -46,7 +63,9 @@ Threads that have gone quiet but are not finished.
 
 Loose ends: a name overheard, a door not opened, a debt unpaid.
 
-- **Little Karg**, the goblin boss's infant heir, bought for 1 gp from the outcasts Karg and Sszarn. Shavi carries it.
+- **Little Karg**, the goblin boss's infant heir, bought for 1 gp from the outcasts Karg and Sszarn. Shavi carries it. Two days of grubs and a souring skin of goat's milk. How fast a goblin matures here is **unestablished**.
+- **Rurik Grimvault**, ore-hauler, taken alive off his own lead wagon on 19 Arodus — oxen's traces cut at one height, coat folded on the seat, ore untouched. The same method as Orik. Two men now.
+- The **Elite Goblin Commando** that broke contact in the long cut, carrying a description of a stone-throwing outlander who guards ore-trains.
 - Why Karg needs money urgently; why the two were cast out.
 - Kelda's satchel, held by Dagmar; the rest of the map. Kelda waits at Emberhand's.
 - Hilde Vornshield's conduct, to be judged by the sitting.
