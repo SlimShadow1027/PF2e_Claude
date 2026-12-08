@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **080** scene 4: encounter 004 The Long Cut set up, free beat before initiative
-- Rendered at: 2026-12-04T17:20:22Z
+- Checkpoint: **081** encounter 004 round 1: warriors on the road, commando readied on Shavi, her turn
+- Rendered at: 2026-12-08T16:46:41Z
 - Session: 4 (in progress)
 - Party level 2, 190 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -14,14 +14,14 @@
 - **Where:** the long cut below the third switchback of the valley road, with Vesta Copperlode's five-wagon train, afternoon
 - **When:** 19 Arodus -1000 AR, 15:31
 
-19 Arodus -1000 AR, 15:31. Encounter 004 'The Long Cut' is about to start. Shavi said nothing to Vesta and has worked the back of the train for 3.5 hours. In the long cut below the third switchback, three goblins (Elite Goblin Commando + 2 Goblin Warriors, 70 XP, between severe and extreme on the party-size-2 floor) are moving into position on the rock shelf 60 ft back and 30 ft up. Shavi spotted them uncommitted (the oracle's 'and'), so she has one free beat before initiative. Objective: the train arrives with crew and oxen — the goblins go for traces and crew, not for her. Little Karg has woken to goblin voices and may answer; if heard, The Hunt for the Heir jumps.
+19 Arodus -1000 AR, 15:31, encounter 004 'The Long Cut', ROUND 1, Shavi's turn, 3 actions + Versatile unspent, reaction available. Initiative: warriors 22, commando 22, Shavi 14. Shavi behind wagon five's tail-board with standard cover (AC 21 raised, 23 vs the shelf), Gravity Weapon live, Hunt Prey on the commando, infant muffled with the milk-skin, Focus 0/1, Hero Point 1. Two Weak batched Goblin Warriors are on the road 40 ft east with hook-knives; the Elite Goblin Commando is on the shelf 30 ft up and 25 ft east with a READIED shortbow shot tracking Shavi. Nobody on the train has noticed. Nothing is within her 30 ft blast range yet.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 | — |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 0/1 | — |
 
 ## Money and carried items
 
@@ -39,6 +39,20 @@
 
 - **Kelda's descent** — completed · next lead: Completed 19 Arodus: Kelda paid 16 gp and gave the healer's toolkit; she waits at Emberhand's for her satchel.
 - **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
+
+## Live encounter
+
+```
+The Long Cut — round 1, objective: The train arrives with its crew and its oxen — the goblins want a mouth that talks and meat that pulls, and go for traces and crew, not for Shavi. Driving them off, scaring them off or getting the wagons clear all count. Failure short of death: a crew member taken alive, or oxen cut loose. Secondary failure: a goblin breaks contact alive knowing the heir is here.
+
+   combatant              init           HP act   MAP rxn  pos   conditions
+   Elite Goblin Commando    22        28/28 ◆◆◆     0 yes  shelf lip above the rear of the train, 30 ft up, 25 ft east — bow nocked, Readied Strike tracking Shavi 
+   Goblin Warriors (×2, Weak, batched)   22          0/0 ◆◆◆     0 yes  on the road at the foot of the chute, 40 ft east of the tail-board, in the open 
+→  Shavi                    14        56/56 ◆◆◆     0 yes  behind wagon five's tail-board, rear of the train (standard cover) 
+```
+
+This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
+initiative order, current turn, actions spent, MAP step, reactions, HP, conditions and positions.
 
 ## Next likely beats
 
