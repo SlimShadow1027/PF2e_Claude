@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **083** encounter 004 round 3: both warriors dead, the commando running to report
-- Rendered at: 2026-12-08T17:20:46Z
+- Checkpoint: **084** scene 5: encounter 004 won clean, paid 9 gp 6 sp at the lift-head, missed rather than cleared
+- Rendered at: 2026-12-08T18:07:57Z
 - Session: 4 (in progress)
-- Party level 2, 190 XP
+- Party level 2, 250 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the long cut below the third switchback of the valley road, with Vesta Copperlode's five-wagon train, afternoon
-- **When:** 19 Arodus -1000 AR, 15:31
+- **Where:** the upper lift-head of The Long Quiet, with Vesta Copperlode's train, dusk
+- **When:** 19 Arodus -1000 AR, 18:31
 
-19 Arodus -1000 AR, encounter 004 'The Long Cut', ROUND 3, Shavi's turn. Both Goblin Warriors are dead (one blast to the throat at 40 ft, one critical melee blast under the jaw and over the kerb). The Elite Goblin Commando is UNHURT and BREAKING CONTACT west and up the shelf, ~160 ft away (second range increment, -2), visible for one more moment. It does NOT know about Little Karg — the infant stayed muffled, so the secondary failure condition has not occurred. What it carries back is a description of a stone-throwing outlander guarding ore-trains, which the band can match against Karg and Sszarn calling her 'stone-one'. Objective already met: nothing cut, nobody taken, Vesta driving the oxen up the grade with all four crew armed and on their feet. Shavi 56/56, shield expired (AC 19), Focus 0/1, Hero Point 1, Gravity Weapon running.
+19 Arodus -1000 AR, 18:31, dusk at the upper lift-head of The Long Quiet. Encounter 004 won with zero damage taken; 60 XP (party 250); both warriors dead, the commando fled with a description of her but NOT with knowledge of the heir. Paid 9 gp 6 sp — purse 26 gp 8 sp 7 cp. Carries the band's hook-knife. Nobody at the lift-head recognised her, but the hoistman repeated a standing warden's order barring outlanders from the lift and ore-floor; she was missed, not cleared. Vesta's half-offer of future work stands. The Hunt for the Heir is 3/6. Refocus is available.
 
 ## Party
 
@@ -25,34 +25,21 @@
 
 ## Money and carried items
 
-- **Purse:** 17 gp, 2 sp, 7 cp
+- **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 7.9 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Waterskin of goat's milk (~2 pints; sours within a day in this heat)
+- **Shavi Beifong** Bulk 8.0 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Waterskin of goat's milk (~2 pints; sours within a day in this heat), Goblin hook-knife (cut four ox-traces at one height)
 
 ## Clocks
 
 - **The Band Roused** `▰▰▰▱` 3/4 · goblin band alerted; fills = war party hunts the intruders
-- **The Hunt for the Heir** `▰▰▱▱▱▱` 2/6 · the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it
+- **The Hunt for the Heir** `▰▰▰▱▱▱` 3/6 · the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it
 
 ## Quests
 
 - **Kelda's descent** — completed · next lead: Completed 19 Arodus: Kelda paid 16 gp and gave the healer's toolkit; she waits at Emberhand's for her satchel.
 - **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
-
-## Live encounter
-
-```
-The Long Cut — round 3, objective: The train arrives with its crew and its oxen — the goblins want a mouth that talks and meat that pulls, and go for traces and crew, not for Shavi. Driving them off, scaring them off or getting the wagons clear all count. Failure short of death: a crew member taken alive, or oxen cut loose. Secondary failure: a goblin breaks contact alive knowing the heir is here.
-
-   combatant              init           HP act   MAP rxn  pos   conditions
-   Elite Goblin Commando    22        28/28 ◆◆◆     0 yes  breaking contact — ~160 ft west and up the shelf, open rock, one moment before the skyline takes it; unhurt 
-→  Goblin Warriors (×2, Weak, batched)   22          0/0 ◆◆◆     0 yes  BOTH DOWN — one in the road with its throat opened, one knocked off the kerb into the drop (crit) 
-   Shavi                    14        56/56 ◇◇◇     0 yes  on the road behind wagon five, shield expired (AC 19), no cover, Gravity Weapon running 
-```
-
-This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
-initiative order, current turn, actions spent, MAP step, reactions, HP, conditions and positions.
+- **Vesta Copperlode's road** — active · next lead: Job done 19 Arodus: the long cut held, nothing cut, nobody taken. Paid 9 gp 6 sp at the upper lift-head. Vesta's unfinished offer — 'If you're on this road again —' — stands. Her ore is in the hold's keeping and she still has to get it DOWN a road where Rurik Grimvault was taken off his own wagon.
 
 ## Next likely beats
 
