@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-09T18:17:15Z",
+  "updated_at": "2026-12-09T22:41:46Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 86,
+  "checkpoint_counter": 87,
   "last_checkpoint": {
-    "id": "086",
-    "name": "session 5 opens: dusk on the ore-floor, no moon, snow above and clear below",
-    "at": "2026-12-09T18:17:15Z",
-    "slug": "session-5-opens-dusk-on-the-ore-floor-no-moon-snow-above-and"
+    "id": "087",
+    "name": "scene 1: down in the twilight unlit, refocused above the long cut as the light failed",
+    "at": "2026-12-09T22:41:46Z",
+    "slug": "scene-1-down-in-the-twilight-unlit-refocused-above-the-long-"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 1111,
-    "elapsed_minutes": 2071
+    "minute_of_day": 1181,
+    "elapsed_minutes": 2141
   },
-  "location": "the upper lift-head of The Long Quiet, with Vesta Copperlode's train, dusk",
+  "location": "the valley road above the long cut, on open switchback, starlight",
   "party": {
     "level": 2,
     "xp": 250,
@@ -94,9 +94,9 @@
       "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
-        "current": 0,
+        "current": 1,
         "max": 1,
-        "refocus_available": true
+        "refocus_available": false
       },
       "spell_slots": {},
       "conditions": [],
@@ -227,18 +227,18 @@
           "level": null
         },
         {
-          "name": "Waterskin of goat's milk (~2 pints; sours within a day in this heat)",
-          "qty": 1,
-          "bulk": "L",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Goblin hook-knife (cut four ox-traces at one height)",
           "qty": 1,
           "bulk": "L",
           "kind": "permanent",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Waterskin of goat's milk (~1/2 pint; souring)",
+          "qty": 1,
+          "bulk": "0.1",
+          "kind": "consumable",
           "charges": null,
           "level": null
         }
