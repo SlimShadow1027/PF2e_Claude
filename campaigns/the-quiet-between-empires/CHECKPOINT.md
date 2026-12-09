@@ -3,9 +3,9 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **085** session 4: the wrong way up — the long cut held, paid at the lift-head
-- Rendered at: 2026-12-08T23:25:13Z
-- Session: 4 (not in session)
+- Checkpoint: **086** session 5 opens: dusk on the ore-floor, no moon, snow above and clear below
+- Rendered at: 2026-12-09T18:17:15Z
+- Session: 5 (in progress)
 - Party level 2, 250 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 

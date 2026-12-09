@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-08T23:25:13Z",
+  "updated_at": "2026-12-09T18:17:15Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
-  "session_in_progress": false,
-  "session_number": 4,
-  "scene_count": 3,
-  "checkpoint_counter": 85,
+  "session_in_progress": true,
+  "session_number": 5,
+  "scene_count": 0,
+  "checkpoint_counter": 86,
   "last_checkpoint": {
-    "id": "085",
-    "name": "session 4: the wrong way up — the long cut held, paid at the lift-head",
-    "at": "2026-12-08T23:25:13Z",
-    "slug": "session-4-the-wrong-way-up-the-long-cut-held-paid-at-the-lif"
+    "id": "086",
+    "name": "session 5 opens: dusk on the ore-floor, no moon, snow above and clear below",
+    "at": "2026-12-09T18:17:15Z",
+    "slug": "session-5-opens-dusk-on-the-ore-floor-no-moon-snow-above-and"
   },
   "time": {
     "calendar": "golarion",
