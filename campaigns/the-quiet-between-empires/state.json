@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T15:51:44Z",
+  "updated_at": "2026-12-16T16:34:14Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 97,
+  "checkpoint_counter": 98,
   "last_checkpoint": {
-    "id": "097",
-    "name": "scene 7: battle medicine failed on the babe; up out of the flood and down the road to Rurik's wagon",
-    "at": "2026-12-16T15:51:44Z",
-    "slug": "scene-7-battle-medicine-failed-on-the-babe-up-out-of-the-flo"
+    "id": "098",
+    "name": "scene 7: the babe fed and licking its bites; treat wounds missed by one, hero point offered",
+    "at": "2026-12-16T16:34:14Z",
+    "slug": "scene-7-the-babe-fed-and-licking-its-bites-treat-wounds-miss"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 20,
-    "minute_of_day": 186,
-    "elapsed_minutes": 2586
+    "minute_of_day": 201,
+    "elapsed_minutes": 2601
   },
   "location": "Rurik Grimvault's abandoned wagon at the bend where the valley road meets the stream; the road raised clear of the flood",
   "party": {
@@ -251,14 +251,6 @@
           "level": null
         },
         {
-          "name": "Grubs and ant brood (belt pouch, ~1½ days for the infant; a handful left in the cache)",
-          "qty": 1,
-          "bulk": "0",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Torag manifest-box (Rurik Grimvault's, locked, chinking; to return)",
           "qty": 1,
           "bulk": "1",
@@ -270,6 +262,14 @@
           "name": "Crock of coarse salt (from Rurik's wagon)",
           "qty": 1,
           "bulk": "0.1",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Grubs and ant brood (belt pouch, ~1⅓ days for the infant)",
+          "qty": 1,
+          "bulk": "0",
           "kind": "consumable",
           "charges": null,
           "level": null
@@ -320,6 +320,6 @@
     "situation": "20 Arodus -1000 AR, 03:06, at Rurik's abandoned wagon on the raised causeway at the bend; the stream in flood below it but clear of the road. Shavi unhurt, no armour, no aura, AC 15. Little Karg's rat bites undressed (Battle Medicine failed; immune to it for a day). Rest broken after 2h20m at 01:30. The two goblin bows left in the cleft below the long cut.",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
-    "pending": "Lantern out ~23:05 (first pint about half burned). Long rest from 23:10 interrupted at 01:30 by encounter 005. Little Karg bitten: putrid plague exposure, resolve by oracle (CANON 272). Rurik's mark: 3 goblins, south over the stream. Ox meat: raw until ~noon 20 Arodus, salt in daylight."
+    "pending": "Hero Point reroll offered on Treat Wounds (14 vs 15) for Little Karg — awaiting the player. Lantern lit under the tarp ~03:11 (new pint start; first pint half burned earlier). Rest broken at 01:30 after 2h20m. Bows in the cleft below the long cut."
   }
 }

@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **097** scene 7: battle medicine failed on the babe; up out of the flood and down the road to Rurik's wagon
-- Rendered at: 2026-12-16T15:51:44Z
+- Checkpoint: **098** scene 7: the babe fed and licking its bites; treat wounds missed by one, hero point offered
+- Rendered at: 2026-12-16T16:34:14Z
 - Session: 5 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,7 +12,7 @@
 ## Scene
 
 - **Where:** Rurik Grimvault's abandoned wagon at the bend where the valley road meets the stream; the road raised clear of the flood
-- **When:** 20 Arodus -1000 AR, 03:06
+- **When:** 20 Arodus -1000 AR, 03:21
 
 20 Arodus -1000 AR, 03:06, at Rurik's abandoned wagon on the raised causeway at the bend; the stream in flood below it but clear of the road. Shavi unhurt, no armour, no aura, AC 15. Little Karg's rat bites undressed (Battle Medicine failed; immune to it for a day). Rest broken after 2h20m at 01:30. The two goblin bows left in the cleft below the long cut.
 
@@ -28,7 +28,7 @@
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
 - **Shavi Beifong** Bulk 8.3 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Grubs and ant brood (belt pouch, ~1½ days for the infant; a handful left in the cache), Torag manifest-box (Rurik Grimvault's, locked, chinking; to return), Crock of coarse salt (from Rurik's wagon)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Torag manifest-box (Rurik Grimvault's, locked, chinking; to return), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1⅓ days for the infant)
 
 ## Clocks
 
