@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **092** scene 4: bows and grubs cached with the babe; a butchered ox at the ford; Rurik's wagon at the bend
-- Rendered at: 2026-12-16T12:04:18Z
+- Checkpoint: **093** scene 4: Rurik's mark under the coat, oil from his driver's box, salt and a locked manifest-box left
+- Rendered at: 2026-12-16T12:09:58Z
 - Session: 5 (in progress)
 - Party level 2, 250 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,9 +12,9 @@
 ## Scene
 
 - **Where:** the bend where the valley road meets the stream, at Rurik Grimvault's abandoned lead wagon, by hooded lantern
-- **When:** 19 Arodus -1000 AR, 21:36
+- **When:** 19 Arodus -1000 AR, 21:46
 
-19 Arodus -1000 AR, 21:36, the bend where the valley road meets the stream, at Rurik's abandoned lead wagon, by hooded lantern. Little Karg cached with both bows and some grubs below the long cut. On the way: a butchered ox of Rurik's at a gravel ford, tracks of goblins and three oxen crossing south. Not encumbered (7.2 Bulk).
+19 Arodus -1000 AR, 21:46, at Rurik's abandoned wagon at the bend, by hooded lantern. Found Rurik's mark under the coat (arrow across the stream to the south slope, three strokes). Took 4 pints of oil from the driver's box (Oil ×9). A salt crock and a locked Torag manifest-box remain in the box. The ox at the ford is salvageable (forequarter deep meat). Little Karg cached 2.2 miles upstream.
 
 ## Party
 
@@ -28,7 +28,7 @@
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
 - **Shavi Beifong** Bulk 7.2 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Grubs and ant brood (belt pouch, ~1½ days for the infant; a handful left in the cache)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Grubs and ant brood (belt pouch, ~1½ days for the infant; a handful left in the cache)
 
 ## Clocks
 

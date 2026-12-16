@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T12:04:18Z",
+  "updated_at": "2026-12-16T12:09:58Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 92,
+  "checkpoint_counter": 93,
   "last_checkpoint": {
-    "id": "092",
-    "name": "scene 4: bows and grubs cached with the babe; a butchered ox at the ford; Rurik's wagon at the bend",
-    "at": "2026-12-16T12:04:18Z",
-    "slug": "scene-4-bows-and-grubs-cached-with-the-babe-a-butchered-ox-a"
+    "id": "093",
+    "name": "scene 4: Rurik's mark under the coat, oil from his driver's box, salt and a locked manifest-box left",
+    "at": "2026-12-16T12:09:58Z",
+    "slug": "scene-4-rurik-s-mark-under-the-coat-oil-from-his-driver-s-bo"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 1296,
-    "elapsed_minutes": 2256
+    "minute_of_day": 1306,
+    "elapsed_minutes": 2266
   },
   "location": "the bend where the valley road meets the stream, at Rurik Grimvault's abandoned lead wagon, by hooded lantern",
   "party": {
@@ -132,7 +132,7 @@
         },
         {
           "name": "Oil (pint)",
-          "qty": 5,
+          "qty": 9,
           "bulk": "-",
           "kind": "consumable",
           "charges": null,
@@ -301,7 +301,7 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "19 Arodus -1000 AR, 21:36, the bend where the valley road meets the stream, at Rurik's abandoned lead wagon, by hooded lantern. Little Karg cached with both bows and some grubs below the long cut. On the way: a butchered ox of Rurik's at a gravel ford, tracks of goblins and three oxen crossing south. Not encumbered (7.2 Bulk).",
+    "situation": "19 Arodus -1000 AR, 21:46, at Rurik's abandoned wagon at the bend, by hooded lantern. Found Rurik's mark under the coat (arrow across the stream to the south slope, three strokes). Took 4 pints of oil from the driver's box (Oil ×9). A salt crock and a locked Torag manifest-box remain in the box. The ox at the ford is salvageable (forequarter deep meat). Little Karg cached 2.2 miles upstream.",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
     "pending": "Lantern lit ~19:46, first pint out ~01:46. Little Karg sick from ~21:46 (CANON 255), cached alone (CANON 253-254): resolve on return. Stream rising: drovers' path low stretches under ~01:30 (CANON 251); the gravel ford is a low stretch. Rurik's mark under the coat (CANON 259) not yet found. Curd-bladder on Shavi's belt."
