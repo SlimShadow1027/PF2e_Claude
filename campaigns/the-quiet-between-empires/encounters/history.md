@@ -93,3 +93,19 @@ with "How to", "Template" or "Format".
 - **Treasure:** a goblin hook-knife, handed to Shavi by one of the crew — the tool that cut four ox-traces at one height. Wage: 6 sp for the day plus a 9 gp delivery fee (2d6+4).
 - **Conditions that persisted afterward:** none. Armor in Earth, the stone shield (32/32) and the kinetic aura are all still up.
 - **Difficulty landed as:** comfortable, and not because the numbers were soft. A severe-budget encounter did zero damage, because the player spent a free beat on setup, kept silence to preserve the advantage, used cover twice, and fought at a range the opposition could not answer. Minion mode made the two warriors a formality once she could hit them. The real pressure was never hit points — it was the commando ignoring her and walking toward five non-combatants, and the fact that the only thing she could not buy with good tactics was the enemy's silence. For the difficulty check-in: at this build, threat has to come from objectives and information, not from HP.
+
+## 005 — Rats in the shelter (20 Arodus -1000 AR)
+
+- **Objective:** keep the rat swarm off Little Karg and save the ox meat; kill it or drive it off. An animal swarm, it would break when badly hurt or once it had the meat away. **Result: the infant got out, the meat was given up as bait, and the swarm took it and went. Half met, by choice.**
+- **Telegraphed:** yes, at the top of Shavi's first turn: the swarm in the sling and the meat sacking, the stream risen over the bank.
+- **Party level / size:** 2 / 1
+- **Budget:** not built. A random event: rest disturbed (oracle unlikely, nat 20 → yes + random event), Wilderness Encounters (levels 1–4) d20 → 8, "a swarm of something small and biting". Rats, because the flood (CANON 251) was due at that hour and drives bank rats up. Low threat for a party of one is 0 XP by the published rule (`pf2e.py encounter --party-level 2 --party-size 1 --threat low`), so a level-1 creature is above it on paper.
+- **Opposition:** Rat Swarm ×1 (Monster Core p.288, Creature 1, `bestiary/rat-swarm.md`), no adjustment.
+- **Rounds:** 2 (the swarm acted twice, Shavi once)
+- **Outcome:** the swarm came in while Shavi slept unarmoured. Its bites missed her completely (Reflex natural 20, critical success, at −4 unconscious), but Little Karg was bitten and exposed to putrid plague (oracle even, 18 → yes, and; the 'and' was its shriek waking her with no Perception check). Shavi stood on the Versatile Action, flung the meat twenty feet downstream, and ran fifty feet upstream along the cliff foot with the infant. The swarm went for the meat (oracle likely, 19 → yes, and), and the rising water took the bundle off the bank with the rats on it.
+- **Lowest HP reached:** Shavi 56/56, no damage taken · **Dying reached:** no
+- **Resources spent:** six pounds of ox meat; the night's rest broken after 2 h 20 min.
+- **XP awarded:** 30 (a level −1 creature in the four-character table). Party XP 250 → 280.
+- **Treasure:** none.
+- **Conditions that persisted afterward:** Little Karg bitten and exposed to putrid plague (DC 14 Fortitude; no published infant statistics, so the oracle decides at even odds, CANON 272). No armour and no aura on Shavi.
+- **Difficulty landed as:** trivial to Shavi's hit points and costly to everything else. The swarm could not seriously hurt her, but it could hurt the one creature she was protecting and take the food she had gone two miles for. She chose the infant over the meat in one turn. This is the third fight in a row where her HP was never touched; for the check-in, the danger at this build is objectives, the infant and information, not HP.

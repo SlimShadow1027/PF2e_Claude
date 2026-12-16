@@ -3,48 +3,48 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **085** session 4: the wrong way up — the long cut held, paid at the lift-head
-- Rendered at: 2026-12-08T23:25:13Z
-- Session: 4 (not in session)
-- Party level 2, 250 XP
+- Checkpoint: **105** session 5: High Water
+- Rendered at: 2026-12-16T18:42:02Z
+- Session: 5 (not in session)
+- Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the upper lift-head of The Long Quiet, with Vesta Copperlode's train, dusk
-- **When:** 19 Arodus -1000 AR, 18:31
+- **Where:** a hidden fold on the south slope above the bend, out of sight of the north side
+- **When:** 20 Arodus -1000 AR, 09:40
 
-19 Arodus -1000 AR, 18:31, dusk at the upper lift-head of The Long Quiet. Encounter 004 won with zero damage taken; 60 XP (party 250); both warriors dead, the commando fled with a description of her but NOT with knowledge of the heir. Paid 9 gp 6 sp — purse 26 gp 8 sp 7 cp. Carries the band's hook-knife. Nobody at the lift-head recognised her, but the hoistman repeated a standing warden's order barring outlanders from the lift and ore-floor; she was missed, not cleared. Vesta's half-offer of future work stands. The Hunt for the Heir is 3/6. Refocus is available.
+20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 0/1 | — |
+| Shavi Beifong | 56/56 | 15 | +10 | +7 | +6 | +8 | 0 | 1/1 | — |
 
 ## Money and carried items
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 8.0 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Waterskin of goat's milk (~2 pints; sours within a day in this heat), Goblin hook-knife (cut four ox-traces at one height)
+- **Shavi Beifong** Bulk 6.3 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1 day for the infant)
 
 ## Clocks
 
 - **The Band Roused** `▰▰▰▱` 3/4 · goblin band alerted; fills = war party hunts the intruders
-- **The Hunt for the Heir** `▰▰▰▱▱▱` 3/6 · the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it
+- **The Hunt for the Heir** `▰▰▰▰▱▱` 4/6 · the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it
 
 ## Quests
 
 - **Kelda's descent** — completed · next lead: Completed 19 Arodus: Kelda paid 16 gp and gave the healer's toolkit; she waits at Emberhand's for her satchel.
 - **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
-- **Vesta Copperlode's road** — active · next lead: Job done 19 Arodus: the long cut held, nothing cut, nobody taken. Paid 9 gp 6 sp at the upper lift-head. Vesta's unfinished offer — 'If you're on this road again —' — stands. Her ore is in the hold's keeping and she still has to get it DOWN a road where Rurik Grimvault was taken off his own wagon.
-- **The herder of the high grazing** — active · next lead: A herder is dead in a burnt shieling a mile above the high grazing (it stopped smoking ~12:26 on 19 Arodus) and 56 of The Long Quiet's goats are loose. Nobody in the hold knows. Leads: the shieling itself, or telling Vesta, the lift-head, Kelda, or the hold.
+- **Vesta Copperlode's road** — active · next lead: Vesta's unfinished offer stands. Her ore is in the hold's keeping and still has to go down the road. Shavi left the lift-head without a word on 19 Arodus.
+- **The herder of the high grazing** — active · next lead: Still unreported. The herder is dead in the burnt shieling a mile above the high grazing; 56 goats loose. Shavi is now on the south side of the flooded stream.
 
 ## Next likely beats
 
-Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.
+Session 6 opens at 09:40 on 20 Arodus -1000 AR in a hidden bracken fold on the south slope above the bend, Shavi rested and prepared (Focus 1/1, Hero Points refresh to 1), Little Karg fed and dressed. The open decision is what to do with the infant: keep, leave for the band, trade (Brunhild wants it to ransom Rurik), Kelda, Karg and Sszarn, or out of the valley. Rurik's mark points south: three goblins, no trail. A drag mark runs into the stream 200 yd upstream. Brunhild holds the Vornshield toolkit on the north side. Stream in flood. Hunt for the Heir 4/6. Difficulty check-in due after session 6 (player named untrained social skills).
 
 ---
 

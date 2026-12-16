@@ -3,31 +3,31 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-08T23:25:13Z",
+  "updated_at": "2026-12-16T18:42:02Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": false,
-  "session_number": 4,
-  "scene_count": 3,
-  "checkpoint_counter": 85,
+  "session_number": 5,
+  "scene_count": 0,
+  "checkpoint_counter": 105,
   "last_checkpoint": {
-    "id": "085",
-    "name": "session 4: the wrong way up — the long cut held, paid at the lift-head",
-    "at": "2026-12-08T23:25:13Z",
-    "slug": "session-4-the-wrong-way-up-the-long-cut-held-paid-at-the-lif"
+    "id": "105",
+    "name": "session 5: High Water",
+    "at": "2026-12-16T18:42:02Z",
+    "slug": "session-5-high-water"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
-    "day": 19,
-    "minute_of_day": 1111,
-    "elapsed_minutes": 2071
+    "day": 20,
+    "minute_of_day": 580,
+    "elapsed_minutes": 2980
   },
-  "location": "the upper lift-head of The Long Quiet, with Vesta Copperlode's train, dusk",
+  "location": "a hidden fold on the south slope above the bend, out of sight of the north side",
   "party": {
     "level": 2,
-    "xp": 250,
+    "xp": 280,
     "gold": {
       "pp": 0,
       "gp": 26,
@@ -82,7 +82,7 @@
         "max": 56,
         "temp": 0
       },
-      "ac": 19,
+      "ac": 15,
       "saves": {
         "fortitude": 10,
         "reflex": 7,
@@ -91,10 +91,10 @@
       "perception": 8,
       "speed": 25,
       "str_mod": 4,
-      "hero_points": 1,
+      "hero_points": 0,
       "hero_points_max": 3,
       "focus": {
-        "current": 0,
+        "current": 1,
         "max": 1,
         "refocus_available": true
       },
@@ -132,7 +132,7 @@
         },
         {
           "name": "Oil (pint)",
-          "qty": 5,
+          "qty": 9,
           "bulk": "-",
           "kind": "consumable",
           "charges": null,
@@ -179,34 +179,10 @@
           "level": null
         },
         {
-          "name": "Healer's toolkit (gift from Kelda)",
-          "qty": 1,
-          "bulk": "1",
-          "kind": "gear",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Little Karg in Sszarn's rag sling",
-          "qty": 1,
-          "bulk": "1",
-          "kind": "gear",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Breastplate (carried, not worn)",
           "qty": 1,
           "bulk": "2",
           "kind": "permanent",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Grubs and ant brood (belt pouch, ~2 days for the infant)",
-          "qty": 1,
-          "bulk": "-",
-          "kind": "consumable",
           "charges": null,
           "level": null
         },
@@ -227,24 +203,64 @@
           "level": null
         },
         {
-          "name": "Waterskin of goat's milk (~2 pints; sours within a day in this heat)",
-          "qty": 1,
-          "bulk": "L",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Goblin hook-knife (cut four ox-traces at one height)",
           "qty": 1,
           "bulk": "L",
           "kind": "permanent",
           "charges": null,
           "level": null
+        },
+        {
+          "name": "Waterskin (empty; smells of sour goat's milk)",
+          "qty": 1,
+          "bulk": "0.1",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot)",
+          "qty": 1,
+          "bulk": "0",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Arrows ×11 (goblin, crow-fletched; 10+ arrows = L)",
+          "qty": 1,
+          "bulk": "0.1",
+          "kind": "ammunition",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Hook-knife, second (goblin; for sale)",
+          "qty": 1,
+          "bulk": "0.1",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Crock of coarse salt (from Rurik's wagon)",
+          "qty": 1,
+          "bulk": "0.1",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Grubs and ant brood (belt pouch, ~1 day for the infant)",
+          "qty": 1,
+          "bulk": "0",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Breastplate CARRIED, not worn (arms full of the infant). Armor in Earth UP: +4 AC stone, Dex cap +1, AC 19; stone shield formed (Hardness 4, HP 32/32, BT 16) — Shield Block only with it. Kinetic aura ACTIVE. Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling: it eats soft meat, grubs, goat's milk; it bites. Mythic held."
+      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth DOWN (lasts 10 minutes when raised, Rage of Elements p.26: AC 19, Speed 20, stone shield H4 32/32 BT 16 while it lasts; Shield Block only with the shield). Out of armour AC 15. Kinetic aura down (deactivates when knocked out; dismissed to sleep). Daily preparations done 20 Arodus 09:40. No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling, bites dressed. Mythic held."
     }
   },
   "clocks": {
@@ -257,7 +273,7 @@
       "complete": false
     },
     "The Hunt for the Heir": {
-      "filled": 3,
+      "filled": 4,
       "segments": 6,
       "ticking": false,
       "rate": null,
@@ -276,18 +292,18 @@
     },
     "Vesta Copperlode's road": {
       "status": "active",
-      "lead": "Job done 19 Arodus: the long cut held, nothing cut, nobody taken. Paid 9 gp 6 sp at the upper lift-head. Vesta's unfinished offer — 'If you're on this road again —' — stands. Her ore is in the hold's keeping and she still has to get it DOWN a road where Rurik Grimvault was taken off his own wagon."
+      "lead": "Vesta's unfinished offer stands. Her ore is in the hold's keeping and still has to go down the road. Shavi left the lift-head without a word on 19 Arodus."
     },
     "The herder of the high grazing": {
       "status": "active",
-      "lead": "A herder is dead in a burnt shieling a mile above the high grazing (it stopped smoking ~12:26 on 19 Arodus) and 56 of The Long Quiet's goats are loose. Nobody in the hold knows. Leads: the shieling itself, or telling Vesta, the lift-head, Kelda, or the hold."
+      "lead": "Still unreported. The herder is dead in the burnt shieling a mile above the high grazing; 56 goats loose. Shavi is now on the south side of the flooded stream."
     }
   },
   "encounter": null,
   "notes": {
-    "situation": "19 Arodus -1000 AR, 18:31, dusk at the upper lift-head of The Long Quiet. Encounter 004 won with zero damage taken; 60 XP (party 250); both warriors dead, the commando fled with a description of her but NOT with knowledge of the heir. Paid 9 gp 6 sp — purse 26 gp 8 sp 7 cp. Carries the band's hook-knife. Nobody at the lift-head recognised her, but the hoistman repeated a standing warden's order barring outlanders from the lift and ore-floor; she was missed, not cleared. Vesta's half-offer of future work stands. The Hunt for the Heir is 3/6. Refocus is available.",
-    "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
+    "situation": "20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.",
+    "next_beats": "Session 6 opens at 09:40 on 20 Arodus -1000 AR in a hidden bracken fold on the south slope above the bend, Shavi rested and prepared (Focus 1/1, Hero Points refresh to 1), Little Karg fed and dressed. The open decision is what to do with the infant: keep, leave for the band, trade (Brunhild wants it to ransom Rurik), Kelda, Karg and Sszarn, or out of the valley. Rurik's mark points south: three goblins, no trail. A drag mark runs into the stream 200 yd upstream. Brunhild holds the Vornshield toolkit on the north side. Stream in flood. Hunt for the Heir 4/6. Difficulty check-in due after session 6 (player named untrained social skills).",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
-    "pending": "Shavi's route from the lift-head at dusk: down the dark road, up to the terraces and Kelda, or off the road entirely"
+    "pending": "Hero Points 0 until next session. Grubs ~1 day; three pika; soured curd. Bows in the cleft below the long cut. Lantern pint about half used."
   }
 }
