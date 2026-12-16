@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T20:28:57Z",
+  "updated_at": "2026-12-16T20:34:50Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
-  "scene_count": 3,
-  "checkpoint_counter": 109,
+  "scene_count": 4,
+  "checkpoint_counter": 110,
   "last_checkpoint": {
-    "id": "109",
-    "name": "scene 3: pack contents itemised, fuel retconned in; Shavi turns back to trade the heir for Rurik",
-    "at": "2026-12-16T20:28:57Z",
-    "slug": "scene-3-pack-contents-itemised-fuel-retconned-in-shavi-turns"
+    "id": "110",
+    "name": "scene 4: snowmelt; down the rib to the vantage; the three still at the lean-to, marking their captive",
+    "at": "2026-12-16T20:34:50Z",
+    "slug": "scene-4-snowmelt-down-the-rib-to-the-vantage-the-three-still"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 20,
-    "minute_of_day": 1060,
-    "elapsed_minutes": 3460
+    "minute_of_day": 1210,
+    "elapsed_minutes": 3610
   },
-  "location": "the top of the rock rib below the snow bowl, under the south saddle",
+  "location": "the vantage high on the rock rib, above the goblins' lean-to at the foot of the drag mark",
   "party": {
     "level": 2,
     "xp": 280,
@@ -211,38 +211,6 @@
           "level": null
         },
         {
-          "name": "Crock of coarse salt (from Rurik's wagon)",
-          "qty": 1,
-          "bulk": "0.1",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Grubs and ant brood (belt pouch, ~1 day for the infant)",
-          "qty": 1,
-          "bulk": "0",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Waterskin (seam split on the climb; empty, leaks)",
-          "qty": 1,
-          "bulk": "L",
-          "kind": "gear",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Gut-bladder of goat's-milk curd (kept for the infant; tied with a band tally-knot)",
-          "qty": 1,
-          "bulk": "0",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Rations (Adventurer's Pack; ~12 days left, GM estimate: 2 weeks less days eaten from stores)",
           "qty": 1,
           "bulk": "L",
@@ -299,7 +267,7 @@
           "level": null
         },
         {
-          "name": "Dry bracken and heather stems (armful, fuel)",
+          "name": "Forage rations (self, ~1 day; the rest fouled by the rotten pika)",
           "qty": 1,
           "bulk": "L",
           "kind": "consumable",
@@ -307,9 +275,41 @@
           "level": null
         },
         {
-          "name": "Forage rations (self, ~1 day; the rest fouled by the rotten pika)",
+          "name": "Rurik's crock, holding ~2 pints of snowmelt (stoppered with a twist of rag)",
           "qty": 1,
           "bulk": "L",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Waterskin (split seam tied off below; holds Rurik's coarse salt)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Dry bracken and heather stems (half an armful left, fuel)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Gut-bladder of goat's-milk curd (a mouthful or two left; band tally-knot)",
+          "qty": 1,
+          "bulk": "0",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Grubs and ant brood (belt pouch, ~half a day for the infant)",
+          "qty": 1,
+          "bulk": "0",
           "kind": "consumable",
           "charges": null,
           "level": null

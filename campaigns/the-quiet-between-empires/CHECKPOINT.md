@@ -3,16 +3,16 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **109** scene 3: pack contents itemised, fuel retconned in; Shavi turns back to trade the heir for Rurik
-- Rendered at: 2026-12-16T20:28:57Z
+- Checkpoint: **110** scene 4: snowmelt; down the rib to the vantage; the three still at the lean-to, marking their captive
+- Rendered at: 2026-12-16T20:34:50Z
 - Session: 6 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the top of the rock rib below the snow bowl, under the south saddle
-- **When:** 20 Arodus -1000 AR, 17:40
+- **Where:** the vantage high on the rock rib, above the goblins' lean-to at the foot of the drag mark
+- **When:** 20 Arodus -1000 AR, 20:10
 
 20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
 
@@ -28,7 +28,7 @@
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
 - **Shavi Beifong** Bulk 6.9 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Goblin hook-knife (cut four ox-traces at one height), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1 day for the infant), Waterskin (seam split on the climb; empty, leaks), Gut-bladder of goat's-milk curd (kept for the infant; tied with a band tally-knot), Rations (Adventurer's Pack; ~12 days left, GM estimate: 2 weeks less days eaten from stores), Torches (Adventurer's Pack) ×5, Flint and steel (Adventurer's Pack), Bedroll (Adventurer's Pack), Rope, 50 ft (Adventurer's Pack), Chalk (Adventurer's Pack) ×10, Soap (Adventurer's Pack), Dry bracken and heather stems (armful, fuel), Forage rations (self, ~1 day; the rest fouled by the rotten pika)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Goblin hook-knife (cut four ox-traces at one height), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Rations (Adventurer's Pack; ~12 days left, GM estimate: 2 weeks less days eaten from stores), Torches (Adventurer's Pack) ×5, Flint and steel (Adventurer's Pack), Bedroll (Adventurer's Pack), Rope, 50 ft (Adventurer's Pack), Chalk (Adventurer's Pack) ×10, Soap (Adventurer's Pack), Forage rations (self, ~1 day; the rest fouled by the rotten pika), Rurik's crock, holding ~2 pints of snowmelt (stoppered with a twist of rag), Waterskin (split seam tied off below; holds Rurik's coarse salt), Dry bracken and heather stems (half an armful left, fuel), Gut-bladder of goat's-milk curd (a mouthful or two left; band tally-knot), Grubs and ant brood (belt pouch, ~half a day for the infant)
 
 ## Clocks
 
