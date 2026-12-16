@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **102** scene 8: the axe sticks in the side-board, Shavi bolts south to the flood, the toolkit left behind with the Vornshield name on it
-- Rendered at: 2026-12-16T17:46:16Z
+- Checkpoint: **103** scene 9: across the flood on Stepping Stones to the south slope, the toolkit given up
+- Rendered at: 2026-12-16T17:54:35Z
 - Session: 5 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** Rurik Grimvault's wagon on the causeway at the bend, first light
-- **When:** 20 Arodus -1000 AR, 05:33
+- **Where:** the south bank of the stream at the bend, foot of the south slope, dawn; the flood between her and the causeway
+- **When:** 20 Arodus -1000 AR, 05:35
 
-20 Arodus -1000 AR, 05:33, first light, at the edge of the floodwater 75 ft south of Rurik's wagon on the causeway at the bend. Shavi fled Brunhild (hostile; her axe stuck in the side-board) with Little Karg, leaving her healer's toolkit (VORNSHIELD on the lid) on the ore. Armor in Earth up (AC 19, Speed 20, stone shield 32/32) until ~05:43; aura active. Rurik's arrow points south across the flood.
+20 Arodus -1000 AR, 05:35, dawn, on the south bank of the stream at the bend, at the foot of the south slope, with Little Karg. The flood lies between her and Brunhild on the causeway. Armor in Earth up until ~05:43 (AC 19, Speed 20, shield 32/32), aura active. Healer's toolkit given up to Brunhild. Rurik's mark points up this slope.
 
 ## Party
 

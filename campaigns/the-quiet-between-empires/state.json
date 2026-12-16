@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T17:46:16Z",
+  "updated_at": "2026-12-16T17:54:35Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 102,
+  "checkpoint_counter": 103,
   "last_checkpoint": {
-    "id": "102",
-    "name": "scene 8: the axe sticks in the side-board, Shavi bolts south to the flood, the toolkit left behind with the Vornshield name on it",
-    "at": "2026-12-16T17:46:16Z",
-    "slug": "scene-8-the-axe-sticks-in-the-side-board-shavi-bolts-south-t"
+    "id": "103",
+    "name": "scene 9: across the flood on Stepping Stones to the south slope, the toolkit given up",
+    "at": "2026-12-16T17:54:35Z",
+    "slug": "scene-9-across-the-flood-on-stepping-stones-to-the-south-slo"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 20,
-    "minute_of_day": 333,
-    "elapsed_minutes": 2733
+    "minute_of_day": 335,
+    "elapsed_minutes": 2735
   },
-  "location": "Rurik Grimvault's wagon on the causeway at the bend, first light",
+  "location": "the south bank of the stream at the bend, foot of the south slope, dawn; the flood between her and the causeway",
   "party": {
     "level": 2,
     "xp": 280,
@@ -301,7 +301,7 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "20 Arodus -1000 AR, 05:33, first light, at the edge of the floodwater 75 ft south of Rurik's wagon on the causeway at the bend. Shavi fled Brunhild (hostile; her axe stuck in the side-board) with Little Karg, leaving her healer's toolkit (VORNSHIELD on the lid) on the ore. Armor in Earth up (AC 19, Speed 20, stone shield 32/32) until ~05:43; aura active. Rurik's arrow points south across the flood.",
+    "situation": "20 Arodus -1000 AR, 05:35, dawn, on the south bank of the stream at the bend, at the foot of the south slope, with Little Karg. The flood lies between her and Brunhild on the causeway. Armor in Earth up until ~05:43 (AC 19, Speed 20, shield 32/32), aura active. Healer's toolkit given up to Brunhild. Rurik's mark points up this slope.",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
     "pending": "Shavi's rest: 4h20 of 8. Hunt for the Heir 4/6 (band broke the Grimvault holding). Bows in the cleft below the long cut. Hero Points 0. Brunhild knows which way the band went (CANON 285)."
