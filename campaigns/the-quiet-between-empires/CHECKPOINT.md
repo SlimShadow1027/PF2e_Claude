@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **089** scene 2: searched the warrior, found curd for an infant, sent it over the kerb under stones
-- Rendered at: 2026-12-16T11:24:35Z
+- Checkpoint: **090** scene 3: down the drop on Stepping Stones to the stream; a drovers' path runs downstream
+- Rendered at: 2026-12-16T11:43:25Z
 - Session: 5 (in progress)
 - Party level 2, 250 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the long cut on the valley road, by hooded lantern; the warrior gone over the kerb
-- **When:** 19 Arodus -1000 AR, 20:01
+- **Where:** the stream bank below the long cut, at the foot of the drop, by hooded lantern
+- **When:** 19 Arodus -1000 AR, 20:11
 
-19 Arodus -1000 AR, 19:51, the long cut on the valley road, full dark, starlight outside the cut. Shavi walked down unlit through twilight, refocused above the cut (Focus 1/1), lit the hooded lantern to a slit and fed Little Karg the last (soured) milk. She has found the dead goblin warrior untouched in the roadway. Nothing of the band is here (GM-side).
+19 Arodus -1000 AR, 20:11, on the stream bank below the long cut, by hooded lantern. Shavi kept the first warrior's shortbow and 8 arrows (Bulk now 9.0, at the encumbrance limit), tipped the body over and buried both warriors under a slide of road-stone, then went down the drop on Stepping Stones. A drovers' path runs downstream along the bank. Little Karg asleep, fed sour milk ~19:46.
 
 ## Party
 
@@ -27,8 +27,8 @@
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 8.0 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot)
+- **Shavi Beifong** Bulk 9.0 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Shortbow (goblin, crow-fletched; for sale), Arrows ×8 (goblin, crow-fletched; under 10 arrows, negligible Bulk)
 
 ## Clocks
 

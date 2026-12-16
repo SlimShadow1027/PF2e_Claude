@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T11:24:35Z",
+  "updated_at": "2026-12-16T11:43:25Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 89,
+  "checkpoint_counter": 90,
   "last_checkpoint": {
-    "id": "089",
-    "name": "scene 2: searched the warrior, found curd for an infant, sent it over the kerb under stones",
-    "at": "2026-12-16T11:24:35Z",
-    "slug": "scene-2-searched-the-warrior-found-curd-for-an-infant-sent-i"
+    "id": "090",
+    "name": "scene 3: down the drop on Stepping Stones to the stream; a drovers' path runs downstream",
+    "at": "2026-12-16T11:43:25Z",
+    "slug": "scene-3-down-the-drop-on-stepping-stones-to-the-stream-a-dro"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 1201,
-    "elapsed_minutes": 2161
+    "minute_of_day": 1211,
+    "elapsed_minutes": 2171
   },
-  "location": "the long cut on the valley road, by hooded lantern; the warrior gone over the kerb",
+  "location": "the stream bank below the long cut, at the foot of the drop, by hooded lantern",
   "party": {
     "level": 2,
     "xp": 250,
@@ -249,6 +249,22 @@
           "kind": "consumable",
           "charges": null,
           "level": null
+        },
+        {
+          "name": "Shortbow (goblin, crow-fletched; for sale)",
+          "qty": 1,
+          "bulk": "1",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Arrows ×8 (goblin, crow-fletched; under 10 arrows, negligible Bulk)",
+          "qty": 1,
+          "bulk": "0",
+          "kind": "ammunition",
+          "charges": null,
+          "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
@@ -293,7 +309,7 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "19 Arodus -1000 AR, 19:51, the long cut on the valley road, full dark, starlight outside the cut. Shavi walked down unlit through twilight, refocused above the cut (Focus 1/1), lit the hooded lantern to a slit and fed Little Karg the last (soured) milk. She has found the dead goblin warrior untouched in the roadway. Nothing of the band is here (GM-side).",
+    "situation": "19 Arodus -1000 AR, 20:11, on the stream bank below the long cut, by hooded lantern. Shavi kept the first warrior's shortbow and 8 arrows (Bulk now 9.0, at the encumbrance limit), tipped the body over and buried both warriors under a slide of road-stone, then went down the drop on Stepping Stones. A drovers' path runs downstream along the bank. Little Karg asleep, fed sour milk ~19:46.",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
     "pending": "Hooded lantern lit ~19:46 on 19 Arodus, hood down to a slit; the first pint of oil burns out ~01:46 (6 hours, Player Core). Deduct 1 Oil when it does. Little Karg drank soured milk ~19:46: sick within a few hours (CANON 239). Milk gone; grubs/brood/pika remain."
