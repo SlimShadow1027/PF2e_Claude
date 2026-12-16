@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **101** scene 8: box returned, impression failed, Brunhild wants the whelp to trade for Rurik
-- Rendered at: 2026-12-16T17:39:56Z
+- Checkpoint: **102** scene 8: the axe sticks in the side-board, Shavi bolts south to the flood, the toolkit left behind with the Vornshield name on it
+- Rendered at: 2026-12-16T17:46:16Z
 - Session: 5 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,23 +12,23 @@
 ## Scene
 
 - **Where:** Rurik Grimvault's wagon on the causeway at the bend, first light
-- **When:** 20 Arodus -1000 AR, 05:32
+- **When:** 20 Arodus -1000 AR, 05:33
 
-20 Arodus -1000 AR, 05:32, first light, Rurik's wagon on the causeway at the bend. Brunhild Ironbraid (hostile) stands on the wheel-hub with a wood-axe raised, holding Rurik's manifest-box. She recognised Rurik's mark and wants Little Karg to trade the band for him. Shavi lies on the ore, hands up, no armour, no aura, AC 15, Hero Points 0.
+20 Arodus -1000 AR, 05:33, first light, at the edge of the floodwater 75 ft south of Rurik's wagon on the causeway at the bend. Shavi fled Brunhild (hostile; her axe stuck in the side-board) with Little Karg, leaving her healer's toolkit (VORNSHIELD on the lid) on the ore. Armor in Earth up (AC 19, Speed 20, stone shield 32/32) until ~05:43; aura active. Rurik's arrow points south across the flood.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 15 | +10 | +7 | +6 | +8 | 0 | 1/1 (refocused) | — |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 0 | 1/1 (refocused) | — |
 
 ## Money and carried items
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 7.3 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1⅓ days for the infant)
+- **Shavi Beifong** Bulk 6.3 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1⅓ days for the infant)
 
 ## Clocks
 

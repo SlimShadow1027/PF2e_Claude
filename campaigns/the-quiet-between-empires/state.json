@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T17:39:56Z",
+  "updated_at": "2026-12-16T17:46:16Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 101,
+  "checkpoint_counter": 102,
   "last_checkpoint": {
-    "id": "101",
-    "name": "scene 8: box returned, impression failed, Brunhild wants the whelp to trade for Rurik",
-    "at": "2026-12-16T17:39:56Z",
-    "slug": "scene-8-box-returned-impression-failed-brunhild-wants-the-wh"
+    "id": "102",
+    "name": "scene 8: the axe sticks in the side-board, Shavi bolts south to the flood, the toolkit left behind with the Vornshield name on it",
+    "at": "2026-12-16T17:46:16Z",
+    "slug": "scene-8-the-axe-sticks-in-the-side-board-shavi-bolts-south-t"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 20,
-    "minute_of_day": 332,
-    "elapsed_minutes": 2732
+    "minute_of_day": 333,
+    "elapsed_minutes": 2733
   },
   "location": "Rurik Grimvault's wagon on the causeway at the bend, first light",
   "party": {
@@ -82,7 +82,7 @@
         "max": 56,
         "temp": 0
       },
-      "ac": 15,
+      "ac": 19,
       "saves": {
         "fortitude": 10,
         "reflex": 7,
@@ -179,14 +179,6 @@
           "level": null
         },
         {
-          "name": "Healer's toolkit (gift from Kelda)",
-          "qty": 1,
-          "bulk": "1",
-          "kind": "gear",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Breastplate (carried, not worn)",
           "qty": 1,
           "bulk": "2",
@@ -268,7 +260,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Breastplate CARRIED, not worn (arms full of the infant). Armor in Earth UP: +4 AC stone, Dex cap +1, AC 19; stone shield formed (Hardness 4, HP 32/32, BT 16) — Shield Block only with it. Kinetic aura ACTIVE. Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling: it eats soft meat, grubs, goat's milk; it bites. Mythic held."
+      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth raised 05:33 on 20 Arodus: lasts 10 minutes (Rage of Elements p.26), until ~05:43 unless renewed; +4 AC stone, Dex cap +1, AC 19; Speed 20 in it (−10, reduced 5 for meeting Str +3); stone shield formed (Hardness 4, HP 32/32, BT 16) for as long as the armour lasts — Shield Block only with it. Kinetic aura ACTIVE (Channel Elements 05:33). Out of armour AC 15. Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling, bites dressed. Healer's toolkit LEFT on Rurik's wagon (spilled from the rat-torn pack). Mythic held."
     }
   },
   "clocks": {
@@ -309,7 +301,7 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "20 Arodus -1000 AR, 05:32, first light, Rurik's wagon on the causeway at the bend. Brunhild Ironbraid (hostile) stands on the wheel-hub with a wood-axe raised, holding Rurik's manifest-box. She recognised Rurik's mark and wants Little Karg to trade the band for him. Shavi lies on the ore, hands up, no armour, no aura, AC 15, Hero Points 0.",
+    "situation": "20 Arodus -1000 AR, 05:33, first light, at the edge of the floodwater 75 ft south of Rurik's wagon on the causeway at the bend. Shavi fled Brunhild (hostile; her axe stuck in the side-board) with Little Karg, leaving her healer's toolkit (VORNSHIELD on the lid) on the ore. Armor in Earth up (AC 19, Speed 20, stone shield 32/32) until ~05:43; aura active. Rurik's arrow points south across the flood.",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
     "pending": "Shavi's rest: 4h20 of 8. Hunt for the Heir 4/6 (band broke the Grimvault holding). Bows in the cleft below the long cut. Hero Points 0. Brunhild knows which way the band went (CANON 285)."
