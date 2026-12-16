@@ -3,32 +3,32 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **103** scene 9: across the flood on Stepping Stones to the south slope, the toolkit given up
-- Rendered at: 2026-12-16T17:54:35Z
+- Checkpoint: **104** scene 9: no trail on the south slope, a drag mark to the water; rested in a hidden fold and prepared
+- Rendered at: 2026-12-16T17:58:25Z
 - Session: 5 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the south bank of the stream at the bend, foot of the south slope, dawn; the flood between her and the causeway
-- **When:** 20 Arodus -1000 AR, 05:35
+- **Where:** a hidden fold on the south slope above the bend, out of sight of the north side
+- **When:** 20 Arodus -1000 AR, 09:40
 
-20 Arodus -1000 AR, 05:35, dawn, on the south bank of the stream at the bend, at the foot of the south slope, with Little Karg. The flood lies between her and Brunhild on the causeway. Armor in Earth up until ~05:43 (AC 19, Speed 20, shield 32/32), aura active. Healer's toolkit given up to Brunhild. Rurik's mark points up this slope.
+20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 0 | 1/1 (refocused) | — |
+| Shavi Beifong | 56/56 | 15 | +10 | +7 | +6 | +8 | 0 | 1/1 | — |
 
 ## Money and carried items
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
 - **Shavi Beifong** Bulk 6.3 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1⅓ days for the infant)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1 day for the infant)
 
 ## Clocks
 
