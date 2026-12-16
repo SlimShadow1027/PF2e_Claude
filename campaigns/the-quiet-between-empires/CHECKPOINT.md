@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **087** scene 1: down in the twilight unlit, refocused above the long cut as the light failed
-- Rendered at: 2026-12-09T22:41:46Z
+- Checkpoint: **088** scene 2: into the long cut by a slit of lantern, the babe fed sour milk, the dead warrior where it fell
+- Rendered at: 2026-12-16T11:17:42Z
 - Session: 5 (in progress)
 - Party level 2, 250 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the valley road above the long cut, on open switchback, starlight
-- **When:** 19 Arodus -1000 AR, 19:41
+- **Where:** the long cut on the valley road, by hooded lantern
+- **When:** 19 Arodus -1000 AR, 19:51
 
-19 Arodus -1000 AR, 18:31, dusk at the upper lift-head of The Long Quiet. Encounter 004 won with zero damage taken; 60 XP (party 250); both warriors dead, the commando fled with a description of her but NOT with knowledge of the heir. Paid 9 gp 6 sp — purse 26 gp 8 sp 7 cp. Carries the band's hook-knife. Nobody at the lift-head recognised her, but the hoistman repeated a standing warden's order barring outlanders from the lift and ore-floor; she was missed, not cleared. Vesta's half-offer of future work stands. The Hunt for the Heir is 3/6. Refocus is available.
+19 Arodus -1000 AR, 19:51, the long cut on the valley road, full dark, starlight outside the cut. Shavi walked down unlit through twilight, refocused above the cut (Focus 1/1), lit the hooded lantern to a slit and fed Little Karg the last (soured) milk. She has found the dead goblin warrior untouched in the roadway. Nothing of the band is here (GM-side).
 
 ## Party
 
@@ -28,7 +28,7 @@
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
 - **Shavi Beifong** Bulk 8.0 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin of goat's milk (~1/2 pint; souring)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk)
 
 ## Clocks
 
