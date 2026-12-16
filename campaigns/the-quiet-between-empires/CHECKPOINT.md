@@ -3,16 +3,16 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **106** scene 1: keeping Little Karg; a rock rib to the south saddle, a live snow bowl below it
-- Rendered at: 2026-12-16T19:15:12Z
+- Checkpoint: **107** scene 2: the pika rotted; foraged the south slope, fed for the day; silty water
+- Rendered at: 2026-12-16T20:07:46Z
 - Session: 6 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** a hidden fold on the south slope above the bend, out of sight of the north side
-- **When:** 20 Arodus -1000 AR, 09:40
+- **Where:** the hidden bracken fold on the south slope above the bend
+- **When:** 20 Arodus -1000 AR, 12:40
 
 20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
 
@@ -27,8 +27,8 @@
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 6.3 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1 day for the infant)
+- **Shavi Beifong** Bulk 6.0 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Goblin hook-knife (cut four ox-traces at one height), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1 day for the infant), Forage rations (self, ~1 day left; the rest fouled by the rotten pika), Waterskin (scoured with gravel; full of settling flood-water, silty)
 
 ## Clocks
 

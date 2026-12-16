@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T19:15:12Z",
+  "updated_at": "2026-12-16T20:07:46Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
-  "scene_count": 1,
-  "checkpoint_counter": 106,
+  "scene_count": 2,
+  "checkpoint_counter": 107,
   "last_checkpoint": {
-    "id": "106",
-    "name": "scene 1: keeping Little Karg; a rock rib to the south saddle, a live snow bowl below it",
-    "at": "2026-12-16T19:15:12Z",
-    "slug": "scene-1-keeping-little-karg-a-rock-rib-to-the-south-saddle-a"
+    "id": "107",
+    "name": "scene 2: the pika rotted; foraged the south slope, fed for the day; silty water",
+    "at": "2026-12-16T20:07:46Z",
+    "slug": "scene-2-the-pika-rotted-foraged-the-south-slope-fed-for-the-"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 20,
-    "minute_of_day": 580,
-    "elapsed_minutes": 2980
+    "minute_of_day": 760,
+    "elapsed_minutes": 3160
   },
-  "location": "a hidden fold on the south slope above the bend, out of sight of the north side",
+  "location": "the hidden bracken fold on the south slope above the bend",
   "party": {
     "level": 2,
     "xp": 280,
@@ -187,34 +187,10 @@
           "level": null
         },
         {
-          "name": "Pika, fresh-killed",
-          "qty": 3,
-          "bulk": "L",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Forage rations (self, several days)",
-          "qty": 1,
-          "bulk": "L",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Goblin hook-knife (cut four ox-traces at one height)",
           "qty": 1,
           "bulk": "L",
           "kind": "permanent",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Waterskin (empty; smells of sour goat's milk)",
-          "qty": 1,
-          "bulk": "0.1",
-          "kind": "gear",
           "charges": null,
           "level": null
         },
@@ -255,6 +231,22 @@
           "qty": 1,
           "bulk": "0",
           "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Forage rations (self, ~1 day left; the rest fouled by the rotten pika)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Waterskin (scoured with gravel; full of settling flood-water, silty)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "gear",
           "charges": null,
           "level": null
         }
