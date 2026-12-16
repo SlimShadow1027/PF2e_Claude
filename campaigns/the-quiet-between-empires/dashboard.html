@@ -115,7 +115,7 @@ footer { margin-top: 30px; color: var(--ink-dim); font-size: 0.78rem;
 </head><body><div class="wrap">
 <header>
 <h1>The Quiet Between Empires</h1>
-<div class="gen">generated at <strong>2026-12-16T11:43:25Z</strong> from checkpoint <strong>090</strong> (scene 3: down the drop on Stepping Stones to the stream; a drovers&#x27; path runs downstream) &middot; transparency <span class="mode">standard</span> &middot; session 5 (in progress)</div>
+<div class="gen">generated at <strong>2026-12-16T11:52:46Z</strong> from checkpoint <strong>091</strong> (scene 3: gear gathered, warriors reburied, no tunnels, Little Karg cached in the cliff foot) &middot; transparency <span class="mode">standard</span> &middot; session 5 (in progress)</div>
 <div class="gen">Read-only. Every edit goes through <code>tools/state.py</code>; <code>state.json</code> is the single source of truth.</div>
 </header>
 <h2>Party</h2>
@@ -146,13 +146,13 @@ footer { margin-top: 30px; color: var(--ink-dim); font-size: 0.78rem;
 <div class="stat"><b>+8</b><span>Perc</span></div>
 <div class="stat"><b>25 ft</b><span>Speed</span></div>
 </div>
-<div class="tags"><span class="tag">no conditions</span></div>
+<div class="tags"><span class="tag bad">encumbered</span></div>
 </div>
 </div>
 <h2>Resources</h2>
 <div class="card"><table><thead><tr><th>Character</th><th class="n">Hero</th><th class="n">Focus</th><th>Refocus</th><th>Spell slots</th><th>Consumables, ammunition, charges</th></tr></thead><tbody>
 <tr><td>Kelda Vornshield</td><td class="n">0 / 3</td><td class="n">0 / 0</td><td>available</td><td><span class="muted">—</span></td><td><span class="muted">—</span></td></tr>
-<tr><td>Shavi Beifong</td><td class="n">1 / 3</td><td class="n">1 / 1</td><td>used</td><td><span class="muted">—</span></td><td>Oil (pint) &times;5, Caltrops, Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed &times;3, Forage rations (self, several days), Gut-bladder of goat&#x27;s-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×8 (goblin, crow-fletched; under 10 arrows, negligible Bulk)</td></tr>
+<tr><td>Shavi Beifong</td><td class="n">1 / 3</td><td class="n">1 / 1</td><td>used</td><td><span class="muted">—</span></td><td>Oil (pint) &times;5, Caltrops, Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed &times;3, Forage rations (self, several days), Gut-bladder of goat&#x27;s-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L)</td></tr>
 </tbody></table></div>
 <h2>Inventory and money</h2>
 <div class="grid two">
@@ -166,7 +166,7 @@ footer { margin-top: 30px; color: var(--ink-dim); font-size: 0.78rem;
 <div class="card"><h3>Bulk</h3>
 <table><thead><tr><th>Carrier</th><th class="n">Bulk</th><th class="n">Encumbered after</th><th class="n">Max</th><th></th></tr></thead><tbody>
 <tr><td>Kelda Vornshield</td><td class="n">0.0</td><td class="n">5</td><td class="n">10</td><td></td></tr>
-<tr><td>Shavi Beifong</td><td class="n">9.0</td><td class="n">9</td><td class="n">14</td><td></td></tr>
+<tr><td>Shavi Beifong</td><td class="n">9.2</td><td class="n">9</td><td class="n">14</td><td><span class="tag bad">encumbered</span></td></tr>
 </tbody></table>
 </div></div>
 <div class="card"><h3>Carried items</h3><table><thead><tr><th>Who</th><th>Item</th><th class="n">Qty</th><th class="n">Bulk</th><th>Kind</th><th class="n">Charges</th></tr></thead><tbody>
@@ -180,7 +180,6 @@ footer { margin-top: 30px; color: var(--ink-dim); font-size: 0.78rem;
 <tr><td>Shavi Beifong</td><td>Signal whistle</td><td class="n">1</td><td class="n">-</td><td>gear</td><td class="n">—</td></tr>
 <tr><td>Shavi Beifong</td><td>Caltrops</td><td class="n">1</td><td class="n">L</td><td>consumable</td><td class="n">—</td></tr>
 <tr><td>Shavi Beifong</td><td>Healer&#x27;s toolkit (gift from Kelda)</td><td class="n">1</td><td class="n">1</td><td>gear</td><td class="n">—</td></tr>
-<tr><td>Shavi Beifong</td><td>Little Karg in Sszarn&#x27;s rag sling</td><td class="n">1</td><td class="n">1</td><td>gear</td><td class="n">—</td></tr>
 <tr><td>Shavi Beifong</td><td>Breastplate (carried, not worn)</td><td class="n">1</td><td class="n">2</td><td>permanent</td><td class="n">—</td></tr>
 <tr><td>Shavi Beifong</td><td>Grubs and ant brood (belt pouch, ~2 days for the infant)</td><td class="n">1</td><td class="n">-</td><td>consumable</td><td class="n">—</td></tr>
 <tr><td>Shavi Beifong</td><td>Pika, fresh-killed</td><td class="n">3</td><td class="n">L</td><td>consumable</td><td class="n">—</td></tr>
@@ -189,7 +188,9 @@ footer { margin-top: 30px; color: var(--ink-dim); font-size: 0.78rem;
 <tr><td>Shavi Beifong</td><td>Waterskin (empty; smells of sour goat&#x27;s milk)</td><td class="n">1</td><td class="n">0.1</td><td>gear</td><td class="n">—</td></tr>
 <tr><td>Shavi Beifong</td><td>Gut-bladder of goat&#x27;s-milk curd (from the dead warrior; tied with a band tally-knot)</td><td class="n">1</td><td class="n">0</td><td>consumable</td><td class="n">—</td></tr>
 <tr><td>Shavi Beifong</td><td>Shortbow (goblin, crow-fletched; for sale)</td><td class="n">1</td><td class="n">1</td><td>gear</td><td class="n">—</td></tr>
-<tr><td>Shavi Beifong</td><td>Arrows ×8 (goblin, crow-fletched; under 10 arrows, negligible Bulk)</td><td class="n">1</td><td class="n">0</td><td>ammunition</td><td class="n">—</td></tr>
+<tr><td>Shavi Beifong</td><td>Arrows ×11 (goblin, crow-fletched; 10+ arrows = L)</td><td class="n">1</td><td class="n">0.1</td><td>ammunition</td><td class="n">—</td></tr>
+<tr><td>Shavi Beifong</td><td>Shortbow, second (goblin; for sale)</td><td class="n">1</td><td class="n">1</td><td>gear</td><td class="n">—</td></tr>
+<tr><td>Shavi Beifong</td><td>Hook-knife, second (goblin; for sale)</td><td class="n">1</td><td class="n">0.1</td><td>gear</td><td class="n">—</td></tr>
 </tbody></table></div>
 <h2>Quests and clocks</h2>
 <div class="grid two">
@@ -209,10 +210,10 @@ footer { margin-top: 30px; color: var(--ink-dim); font-size: 0.78rem;
 </div></div>
 <h2>Scene</h2>
 <div class="card scene">
-<p><strong>Where:</strong> the stream bank below the long cut, at the foot of the drop, by hooded lantern</p>
-<p><strong>When:</strong> 19 Arodus -1000 AR, 20:11</p>
+<p><strong>Where:</strong> the stream bank below the long cut, at the infant&#x27;s cache, by hooded lantern</p>
+<p><strong>When:</strong> 19 Arodus -1000 AR, 20:31</p>
 <p><strong>Who is present:</strong> Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman</p>
-<p>19 Arodus -1000 AR, 20:11, on the stream bank below the long cut, by hooded lantern. Shavi kept the first warrior&#x27;s shortbow and 8 arrows (Bulk now 9.0, at the encumbrance limit), tipped the body over and buried both warriors under a slide of road-stone, then went down the drop on Stepping Stones. A drovers&#x27; path runs downstream along the bank. Little Karg asleep, fed sour milk ~19:46.</p>
+<p>19 Arodus -1000 AR, 20:31, on the stream bank below the long cut, by hooded lantern. Both warriors reburied; their bows, 11 arrows and the second hook-knife taken (Bulk 9.2: ENCUMBERED). No goblin openings found. Little Karg cached asleep in a cleft at the cliff foot above the drift line, slab-closed with an air gap. About to walk the drovers&#x27; path 2.2 miles downstream to the bend where Rurik was taken.</p>
 <p class="muted"><strong>Next likely beats:</strong> Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand&#x27;s and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando&#x27;s report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda&#x27;s satchel; Hilde&#x27;s sitting; Vesta&#x27;s ore still has to go down. Difficulty check-in due after session 6.</p>
 </div>
 <h2>Tactical map</h2>

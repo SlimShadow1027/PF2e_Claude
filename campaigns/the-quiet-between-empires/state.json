@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T11:43:25Z",
+  "updated_at": "2026-12-16T11:52:46Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 90,
+  "checkpoint_counter": 91,
   "last_checkpoint": {
-    "id": "090",
-    "name": "scene 3: down the drop on Stepping Stones to the stream; a drovers' path runs downstream",
-    "at": "2026-12-16T11:43:25Z",
-    "slug": "scene-3-down-the-drop-on-stepping-stones-to-the-stream-a-dro"
+    "id": "091",
+    "name": "scene 3: gear gathered, warriors reburied, no tunnels, Little Karg cached in the cliff foot",
+    "at": "2026-12-16T11:52:46Z",
+    "slug": "scene-3-gear-gathered-warriors-reburied-no-tunnels-little-ka"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 1211,
-    "elapsed_minutes": 2171
+    "minute_of_day": 1231,
+    "elapsed_minutes": 2191
   },
-  "location": "the stream bank below the long cut, at the foot of the drop, by hooded lantern",
+  "location": "the stream bank below the long cut, at the infant's cache, by hooded lantern",
   "party": {
     "level": 2,
     "xp": 250,
@@ -99,7 +99,17 @@
         "refocus_available": false
       },
       "spell_slots": {},
-      "conditions": [],
+      "conditions": [
+        {
+          "name": "encumbered",
+          "value": null,
+          "duration": {
+            "kind": "until-removed",
+            "remaining": null
+          },
+          "source": "Bulk 9.2 > 9"
+        }
+      ],
       "dying": 0,
       "wounded": 0,
       "doomed": 0,
@@ -187,14 +197,6 @@
           "level": null
         },
         {
-          "name": "Little Karg in Sszarn's rag sling",
-          "qty": 1,
-          "bulk": "1",
-          "kind": "gear",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Breastplate (carried, not worn)",
           "qty": 1,
           "bulk": "2",
@@ -259,10 +261,26 @@
           "level": null
         },
         {
-          "name": "Arrows ×8 (goblin, crow-fletched; under 10 arrows, negligible Bulk)",
+          "name": "Arrows ×11 (goblin, crow-fletched; 10+ arrows = L)",
           "qty": 1,
-          "bulk": "0",
+          "bulk": "0.1",
           "kind": "ammunition",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Shortbow, second (goblin; for sale)",
+          "qty": 1,
+          "bulk": "1",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Hook-knife, second (goblin; for sale)",
+          "qty": 1,
+          "bulk": "0.1",
+          "kind": "gear",
           "charges": null,
           "level": null
         }
@@ -309,9 +327,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "19 Arodus -1000 AR, 20:11, on the stream bank below the long cut, by hooded lantern. Shavi kept the first warrior's shortbow and 8 arrows (Bulk now 9.0, at the encumbrance limit), tipped the body over and buried both warriors under a slide of road-stone, then went down the drop on Stepping Stones. A drovers' path runs downstream along the bank. Little Karg asleep, fed sour milk ~19:46.",
+    "situation": "19 Arodus -1000 AR, 20:31, on the stream bank below the long cut, by hooded lantern. Both warriors reburied; their bows, 11 arrows and the second hook-knife taken (Bulk 9.2: ENCUMBERED). No goblin openings found. Little Karg cached asleep in a cleft at the cliff foot above the drift line, slab-closed with an air gap. About to walk the drovers' path 2.2 miles downstream to the bend where Rurik was taken.",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
-    "pending": "Hooded lantern lit ~19:46 on 19 Arodus, hood down to a slit; the first pint of oil burns out ~01:46 (6 hours, Player Core). Deduct 1 Oil when it does. Little Karg drank soured milk ~19:46: sick within a few hours (CANON 239). Milk gone; grubs/brood/pika remain."
+    "pending": "Lantern lit ~19:46, first pint out ~01:46. Little Karg drank soured milk ~19:46: sick within a few hours (CANON 239). Infant cached 20:31 (CANON 253): resolve what happens to it in her absence when she returns. Stream rising: drovers' path low stretches under ~01:30 (CANON 251). Curd-bladder on Shavi's belt."
   }
 }

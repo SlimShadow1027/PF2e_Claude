@@ -3,32 +3,32 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **090** scene 3: down the drop on Stepping Stones to the stream; a drovers' path runs downstream
-- Rendered at: 2026-12-16T11:43:25Z
+- Checkpoint: **091** scene 3: gear gathered, warriors reburied, no tunnels, Little Karg cached in the cliff foot
+- Rendered at: 2026-12-16T11:52:46Z
 - Session: 5 (in progress)
 - Party level 2, 250 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the stream bank below the long cut, at the foot of the drop, by hooded lantern
-- **When:** 19 Arodus -1000 AR, 20:11
+- **Where:** the stream bank below the long cut, at the infant's cache, by hooded lantern
+- **When:** 19 Arodus -1000 AR, 20:31
 
-19 Arodus -1000 AR, 20:11, on the stream bank below the long cut, by hooded lantern. Shavi kept the first warrior's shortbow and 8 arrows (Bulk now 9.0, at the encumbrance limit), tipped the body over and buried both warriors under a slide of road-stone, then went down the drop on Stepping Stones. A drovers' path runs downstream along the bank. Little Karg asleep, fed sour milk ~19:46.
+19 Arodus -1000 AR, 20:31, on the stream bank below the long cut, by hooded lantern. Both warriors reburied; their bows, 11 arrows and the second hook-knife taken (Bulk 9.2: ENCUMBERED). No goblin openings found. Little Karg cached asleep in a cleft at the cliff foot above the drift line, slab-closed with an air gap. About to walk the drovers' path 2.2 miles downstream to the bend where Rurik was taken.
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 (refocused) | — |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 (refocused) | encumbered |
 
 ## Money and carried items
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 9.0 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Little Karg in Sszarn's rag sling, Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Shortbow (goblin, crow-fletched; for sale), Arrows ×8 (goblin, crow-fletched; under 10 arrows, negligible Bulk)
+- **Shavi Beifong** Bulk 9.2 (encumbered after 9, max 14) — **encumbered**
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Shortbow (goblin, crow-fletched; for sale), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Shortbow, second (goblin; for sale), Hook-knife, second (goblin; for sale)
 
 ## Clocks
 
