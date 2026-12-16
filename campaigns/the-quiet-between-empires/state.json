@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T12:30:07Z",
+  "updated_at": "2026-12-16T13:05:01Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 94,
+  "checkpoint_counter": 95,
   "last_checkpoint": {
-    "id": "094",
-    "name": "scene 5: back up the path with box, salt and meat; ravens on the cache, the babe sick inside",
-    "at": "2026-12-16T12:30:07Z",
-    "slug": "scene-5-back-up-the-path-with-box-salt-and-meat-ravens-on-th"
+    "id": "095",
+    "name": "encounter 005 round 1: rats in the shelter, the babe bitten, Shavi woken prone and unarmoured, her turn",
+    "at": "2026-12-16T13:05:01Z",
+    "slug": "encounter-005-round-1-rats-in-the-shelter-the-babe-bitten-sh"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
-    "day": 19,
-    "minute_of_day": 1371,
-    "elapsed_minutes": 2331
+    "day": 20,
+    "minute_of_day": 90,
+    "elapsed_minutes": 2490
   },
   "location": "the stream bank below the long cut, at Little Karg's cache, by hooded lantern",
   "party": {
@@ -82,7 +82,7 @@
         "max": 56,
         "temp": 0
       },
-      "ac": 19,
+      "ac": 15,
       "saves": {
         "fortitude": 10,
         "reflex": 7,
@@ -99,7 +99,17 @@
         "refocus_available": false
       },
       "spell_slots": {},
-      "conditions": [],
+      "conditions": [
+        {
+          "name": "prone",
+          "value": null,
+          "duration": {
+            "kind": "until-removed",
+            "remaining": null
+          },
+          "source": "flood-driven rat swarm in the shelter"
+        }
+      ],
       "dying": 0,
       "wounded": 0,
       "doomed": 0,
@@ -323,11 +333,73 @@
       "lead": "A herder is dead in a burnt shieling a mile above the high grazing (it stopped smoking ~12:26 on 19 Arodus) and 56 of The Long Quiet's goats are loose. Nobody in the hold knows. Leads: the shieling itself, or telling Vesta, the lift-head, Kelda, or the hold."
     }
   },
-  "encounter": null,
+  "encounter": {
+    "name": "Rats in the shelter",
+    "objective": "Keep the rat swarm off Little Karg and save the ox meat: kill it or drive it off. Animal swarm: it breaks and flees when badly hurt, or if it gets the meat away from you.",
+    "map": null,
+    "round": 1,
+    "turn_index": 1,
+    "started_at": "2026-12-16T13:04:45Z",
+    "combatants": [
+      {
+        "id": "rat-swarm",
+        "name": "Rat Swarm",
+        "side": "adversary",
+        "ref": null,
+        "initiative": 23,
+        "initiative_natural": null,
+        "hp": {
+          "current": 14,
+          "max": 14,
+          "temp": 0
+        },
+        "conditions": [],
+        "dying": 0,
+        "actions_remaining": 0,
+        "actions_spent": 3,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "shelter (Large; over Shavi, the infant and the pack)",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": 1,
+        "notes": "Monster Core p.288; resist physical 6 except bludgeoning; weak area/splash 3",
+        "defeated": false
+      },
+      {
+        "id": "shavi",
+        "name": "Shavi",
+        "side": "party",
+        "ref": "shavi-beifong",
+        "initiative": 17,
+        "initiative_natural": null,
+        "hp": null,
+        "conditions": null,
+        "dying": null,
+        "actions_remaining": 3,
+        "actions_spent": 0,
+        "map_step": 0,
+        "reaction_available": true,
+        "reaction_used_for": null,
+        "position": "shelter, prone, under the swarm",
+        "squad": null,
+        "persistent": [],
+        "sustained": [],
+        "level": null,
+        "notes": "",
+        "defeated": false
+      }
+    ],
+    "log": [],
+    "telegraphed": true,
+    "telegraph_text": "the stream has come up over the low bank and the rats came up ahead of it; the swarm is in the meat sacking and on the infant"
+  },
   "notes": {
     "situation": "19 Arodus -1000 AR, 22:51, the stream bank below the long cut, at Little Karg's cache, by hooded lantern. Back from the bend with Rurik's manifest-box (locked), a salt crock and ~6 lb of ox forequarter meat. Two ravens on the cache slab; Little Karg inside, sick on the sour milk since ~21:46. Plan: long rest nearby. Stream rises over the low path ~01:30.",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
-    "pending": "Lantern lit ~19:46, first pint out ~01:46. Little Karg sick from ~21:46 (CANON 255), cached alone (CANON 253-254): resolve on return. Stream rising: drovers' path low stretches under ~01:30 (CANON 251); the gravel ford is a low stretch. Rurik's mark under the coat (CANON 259) not yet found. Curd-bladder on Shavi's belt."
+    "pending": "Lantern out ~23:05 (first pint about half burned). Long rest from 23:10 interrupted at 01:30 by encounter 005. Little Karg bitten: putrid plague exposure, resolve by oracle (CANON 272). Rurik's mark: 3 goblins, south over the stream. Ox meat: raw until ~noon 20 Arodus, salt in daylight."
   }
 }
