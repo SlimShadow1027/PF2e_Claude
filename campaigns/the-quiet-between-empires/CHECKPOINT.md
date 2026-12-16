@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **100** scene 8: first light, Brunhild Ironbraid finds a stranger asleep on her husband's wagon
-- Rendered at: 2026-12-16T17:33:29Z
+- Checkpoint: **101** scene 8: box returned, impression failed, Brunhild wants the whelp to trade for Rurik
+- Rendered at: 2026-12-16T17:39:56Z
 - Session: 5 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -12,9 +12,9 @@
 ## Scene
 
 - **Where:** Rurik Grimvault's wagon on the causeway at the bend, first light
-- **When:** 20 Arodus -1000 AR, 05:31
+- **When:** 20 Arodus -1000 AR, 05:32
 
-20 Arodus -1000 AR, 05:31, first light, on Rurik's wagon on the causeway at the bend. Shavi has slept 4h20 tonight (broken at 01:30). Brunhild Ironbraid, Rurik's wife, has come up the road fleeing the band's night raid on the valley-foot holding and found Shavi asleep under the tarp, the coat moved and the manifest-box gone. She is hostile. Little Karg asleep, bites dressed.
+20 Arodus -1000 AR, 05:32, first light, Rurik's wagon on the causeway at the bend. Brunhild Ironbraid (hostile) stands on the wheel-hub with a wood-axe raised, holding Rurik's manifest-box. She recognised Rurik's mark and wants Little Karg to trade the band for him. Shavi lies on the ore, hands up, no armour, no aura, AC 15, Hero Points 0.
 
 ## Party
 
@@ -27,8 +27,8 @@
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 8.3 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Torag manifest-box (Rurik Grimvault's, locked, chinking; to return), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1⅓ days for the infant)
+- **Shavi Beifong** Bulk 7.3 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1⅓ days for the infant)
 
 ## Clocks
 
