@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **108** scene 3: up the rib; three goblins and a bound captive at the stream larder; the bowl holds the sun; waterskin split
-- Rendered at: 2026-12-16T20:20:07Z
+- Checkpoint: **109** scene 3: pack contents itemised, fuel retconned in; Shavi turns back to trade the heir for Rurik
+- Rendered at: 2026-12-16T20:28:57Z
 - Session: 6 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -27,8 +27,8 @@
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 6.0 (encumbered after 9, max 14)
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Goblin hook-knife (cut four ox-traces at one height), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1 day for the infant), Forage rations (self, ~1 day left; the rest fouled by the rotten pika), Waterskin (seam split on the climb; empty, leaks), Gut-bladder of goat's-milk curd (kept for the infant; tied with a band tally-knot)
+- **Shavi Beifong** Bulk 6.9 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×9, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Breastplate (carried, not worn), Goblin hook-knife (cut four ox-traces at one height), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Crock of coarse salt (from Rurik's wagon), Grubs and ant brood (belt pouch, ~1 day for the infant), Waterskin (seam split on the climb; empty, leaks), Gut-bladder of goat's-milk curd (kept for the infant; tied with a band tally-knot), Rations (Adventurer's Pack; ~12 days left, GM estimate: 2 weeks less days eaten from stores), Torches (Adventurer's Pack) ×5, Flint and steel (Adventurer's Pack), Bedroll (Adventurer's Pack), Rope, 50 ft (Adventurer's Pack), Chalk (Adventurer's Pack) ×10, Soap (Adventurer's Pack), Dry bracken and heather stems (armful, fuel), Forage rations (self, ~1 day; the rest fouled by the rotten pika)
 
 ## Clocks
 

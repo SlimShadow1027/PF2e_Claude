@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T20:20:07Z",
+  "updated_at": "2026-12-16T20:28:57Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
   "scene_count": 3,
-  "checkpoint_counter": 108,
+  "checkpoint_counter": 109,
   "last_checkpoint": {
-    "id": "108",
-    "name": "scene 3: up the rib; three goblins and a bound captive at the stream larder; the bowl holds the sun; waterskin split",
-    "at": "2026-12-16T20:20:07Z",
-    "slug": "scene-3-up-the-rib-three-goblins-and-a-bound-captive-at-the-"
+    "id": "109",
+    "name": "scene 3: pack contents itemised, fuel retconned in; Shavi turns back to trade the heir for Rurik",
+    "at": "2026-12-16T20:28:57Z",
+    "slug": "scene-3-pack-contents-itemised-fuel-retconned-in-shavi-turns"
   },
   "time": {
     "calendar": "golarion",
@@ -227,14 +227,6 @@
           "level": null
         },
         {
-          "name": "Forage rations (self, ~1 day left; the rest fouled by the rotten pika)",
-          "qty": 1,
-          "bulk": "L",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Waterskin (seam split on the climb; empty, leaks)",
           "qty": 1,
           "bulk": "L",
@@ -246,6 +238,78 @@
           "name": "Gut-bladder of goat's-milk curd (kept for the infant; tied with a band tally-knot)",
           "qty": 1,
           "bulk": "0",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Rations (Adventurer's Pack; ~12 days left, GM estimate: 2 weeks less days eaten from stores)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Torches (Adventurer's Pack)",
+          "qty": 5,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Flint and steel (Adventurer's Pack)",
+          "qty": 1,
+          "bulk": "-",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Bedroll (Adventurer's Pack)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Rope, 50 ft (Adventurer's Pack)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Chalk (Adventurer's Pack)",
+          "qty": 10,
+          "bulk": "-",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Soap (Adventurer's Pack)",
+          "qty": 1,
+          "bulk": "-",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Dry bracken and heather stems (armful, fuel)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Forage rations (self, ~1 day; the rest fouled by the rotten pika)",
+          "qty": 1,
+          "bulk": "L",
           "kind": "consumable",
           "charges": null,
           "level": null
