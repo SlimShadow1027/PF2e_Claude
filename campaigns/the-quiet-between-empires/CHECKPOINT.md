@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **096** encounter 005 over: meat thrown to the rats and the flood, the babe carried out bitten
-- Rendered at: 2026-12-16T13:10:07Z
+- Checkpoint: **097** scene 7: battle medicine failed on the babe; up out of the flood and down the road to Rurik's wagon
+- Rendered at: 2026-12-16T15:51:44Z
 - Session: 5 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the cliff foot below the long cut, 50 ft upstream of the rat-fouled shelter, starlight, the stream in flood
-- **When:** 20 Arodus -1000 AR, 01:31
+- **Where:** Rurik Grimvault's abandoned wagon at the bend where the valley road meets the stream; the road raised clear of the flood
+- **When:** 20 Arodus -1000 AR, 03:06
 
-20 Arodus -1000 AR, 01:31, the cliff foot below the long cut, 50 ft upstream of the rat-fouled shelter, in starlight, the stream in flood over the bank. Encounter 005 over: the swarm took the meat into the water. Shavi unhurt, no armour, no aura, AC 15. Little Karg bitten and bleeding, exposed to putrid plague. Long rest broken after 2h20m. The cached bows are in the cleft.
+20 Arodus -1000 AR, 03:06, at Rurik's abandoned wagon on the raised causeway at the bend; the stream in flood below it but clear of the road. Shavi unhurt, no armour, no aura, AC 15. Little Karg's rat bites undressed (Battle Medicine failed; immune to it for a day). Rest broken after 2h20m at 01:30. The two goblin bows left in the cleft below the long cut.
 
 ## Party
 
