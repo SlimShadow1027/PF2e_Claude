@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T17:29:17Z",
+  "updated_at": "2026-12-16T17:33:29Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 99,
+  "checkpoint_counter": 100,
   "last_checkpoint": {
-    "id": "099",
-    "name": "scene 7: hero point spent, the babe's bites dressed",
-    "at": "2026-12-16T17:29:17Z",
-    "slug": "scene-7-hero-point-spent-the-babe-s-bites-dressed"
+    "id": "100",
+    "name": "scene 8: first light, Brunhild Ironbraid finds a stranger asleep on her husband's wagon",
+    "at": "2026-12-16T17:33:29Z",
+    "slug": "scene-8-first-light-brunhild-ironbraid-finds-a-stranger-asle"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 20,
-    "minute_of_day": 201,
-    "elapsed_minutes": 2601
+    "minute_of_day": 331,
+    "elapsed_minutes": 2731
   },
-  "location": "Rurik Grimvault's abandoned wagon at the bend where the valley road meets the stream; the road raised clear of the flood",
+  "location": "Rurik Grimvault's wagon on the causeway at the bend, first light",
   "party": {
     "level": 2,
     "xp": 280,
@@ -289,7 +289,7 @@
       "complete": false
     },
     "The Hunt for the Heir": {
-      "filled": 3,
+      "filled": 4,
       "segments": 6,
       "ticking": false,
       "rate": null,
@@ -317,9 +317,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "20 Arodus -1000 AR, 03:06, at Rurik's abandoned wagon on the raised causeway at the bend; the stream in flood below it but clear of the road. Shavi unhurt, no armour, no aura, AC 15. Little Karg's rat bites undressed (Battle Medicine failed; immune to it for a day). Rest broken after 2h20m at 01:30. The two goblin bows left in the cleft below the long cut.",
+    "situation": "20 Arodus -1000 AR, 05:31, first light, on Rurik's wagon on the causeway at the bend. Shavi has slept 4h20 tonight (broken at 01:30). Brunhild Ironbraid, Rurik's wife, has come up the road fleeing the band's night raid on the valley-foot holding and found Shavi asleep under the tarp, the coat moved and the manifest-box gone. She is hostile. Little Karg asleep, bites dressed.",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
-    "pending": "Lantern lit under the tarp ~03:11. Rest broken at 01:30 after 2h20m. Bows in the cleft below the long cut. Hero Points 0 (spent on Treat Wounds reroll; refresh next session)."
+    "pending": "Shavi's rest: 4h20 of 8. Hunt for the Heir 4/6 (band broke the Grimvault holding). Bows in the cleft below the long cut. Hero Points 0. Brunhild knows which way the band went (CANON 285)."
   }
 }

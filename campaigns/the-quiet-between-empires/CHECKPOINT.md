@@ -3,18 +3,18 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **099** scene 7: hero point spent, the babe's bites dressed
-- Rendered at: 2026-12-16T17:29:17Z
+- Checkpoint: **100** scene 8: first light, Brunhild Ironbraid finds a stranger asleep on her husband's wagon
+- Rendered at: 2026-12-16T17:33:29Z
 - Session: 5 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** Rurik Grimvault's abandoned wagon at the bend where the valley road meets the stream; the road raised clear of the flood
-- **When:** 20 Arodus -1000 AR, 03:21
+- **Where:** Rurik Grimvault's wagon on the causeway at the bend, first light
+- **When:** 20 Arodus -1000 AR, 05:31
 
-20 Arodus -1000 AR, 03:06, at Rurik's abandoned wagon on the raised causeway at the bend; the stream in flood below it but clear of the road. Shavi unhurt, no armour, no aura, AC 15. Little Karg's rat bites undressed (Battle Medicine failed; immune to it for a day). Rest broken after 2h20m at 01:30. The two goblin bows left in the cleft below the long cut.
+20 Arodus -1000 AR, 05:31, first light, on Rurik's wagon on the causeway at the bend. Shavi has slept 4h20 tonight (broken at 01:30). Brunhild Ironbraid, Rurik's wife, has come up the road fleeing the band's night raid on the valley-foot holding and found Shavi asleep under the tarp, the coat moved and the manifest-box gone. She is hostile. Little Karg asleep, bites dressed.
 
 ## Party
 
@@ -33,7 +33,7 @@
 ## Clocks
 
 - **The Band Roused** `▰▰▰▱` 3/4 · goblin band alerted; fills = war party hunts the intruders
-- **The Hunt for the Heir** `▰▰▰▱▱▱` 3/6 · the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it
+- **The Hunt for the Heir** `▰▰▰▰▱▱` 4/6 · the band is out of the dead workings by a second way, searching down the valley for the boss's infant heir; fills = they find who has it
 
 ## Quests
 
