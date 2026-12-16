@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T18:42:02Z",
+  "updated_at": "2026-12-16T19:15:12Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
-  "session_in_progress": false,
-  "session_number": 5,
-  "scene_count": 0,
-  "checkpoint_counter": 105,
+  "session_in_progress": true,
+  "session_number": 6,
+  "scene_count": 1,
+  "checkpoint_counter": 106,
   "last_checkpoint": {
-    "id": "105",
-    "name": "session 5: High Water",
-    "at": "2026-12-16T18:42:02Z",
-    "slug": "session-5-high-water"
+    "id": "106",
+    "name": "scene 1: keeping Little Karg; a rock rib to the south saddle, a live snow bowl below it",
+    "at": "2026-12-16T19:15:12Z",
+    "slug": "scene-1-keeping-little-karg-a-rock-rib-to-the-south-saddle-a"
   },
   "time": {
     "calendar": "golarion",
@@ -91,7 +91,7 @@
       "perception": 8,
       "speed": 25,
       "str_mod": 4,
-      "hero_points": 0,
+      "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
         "current": 1,

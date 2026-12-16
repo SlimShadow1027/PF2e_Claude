@@ -3,9 +3,9 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **105** session 5: High Water
-- Rendered at: 2026-12-16T18:42:02Z
-- Session: 5 (not in session)
+- Checkpoint: **106** scene 1: keeping Little Karg; a rock rib to the south saddle, a live snow bowl below it
+- Rendered at: 2026-12-16T19:15:12Z
+- Session: 6 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
@@ -21,7 +21,7 @@
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 15 | +10 | +7 | +6 | +8 | 0 | 1/1 | — |
+| Shavi Beifong | 56/56 | 15 | +10 | +7 | +6 | +8 | 1 | 1/1 | — |
 
 ## Money and carried items
 
