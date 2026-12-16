@@ -3,32 +3,32 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **091** scene 3: gear gathered, warriors reburied, no tunnels, Little Karg cached in the cliff foot
-- Rendered at: 2026-12-16T11:52:46Z
+- Checkpoint: **092** scene 4: bows and grubs cached with the babe; a butchered ox at the ford; Rurik's wagon at the bend
+- Rendered at: 2026-12-16T12:04:18Z
 - Session: 5 (in progress)
 - Party level 2, 250 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the stream bank below the long cut, at the infant's cache, by hooded lantern
-- **When:** 19 Arodus -1000 AR, 20:31
+- **Where:** the bend where the valley road meets the stream, at Rurik Grimvault's abandoned lead wagon, by hooded lantern
+- **When:** 19 Arodus -1000 AR, 21:36
 
-19 Arodus -1000 AR, 20:31, on the stream bank below the long cut, by hooded lantern. Both warriors reburied; their bows, 11 arrows and the second hook-knife taken (Bulk 9.2: ENCUMBERED). No goblin openings found. Little Karg cached asleep in a cleft at the cliff foot above the drift line, slab-closed with an air gap. About to walk the drovers' path 2.2 miles downstream to the bend where Rurik was taken.
+19 Arodus -1000 AR, 21:36, the bend where the valley road meets the stream, at Rurik's abandoned lead wagon, by hooded lantern. Little Karg cached with both bows and some grubs below the long cut. On the way: a butchered ox of Rurik's at a gravel ford, tracks of goblins and three oxen crossing south. Not encumbered (7.2 Bulk).
 
 ## Party
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 (refocused) | encumbered |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 1/1 (refocused) | — |
 
 ## Money and carried items
 
 - **Purse:** 26 gp, 8 sp, 7 cp
 - **Kelda Vornshield** Bulk 0.0 (encumbered after 5, max 10)
-- **Shavi Beifong** Bulk 9.2 (encumbered after 9, max 14) — **encumbered**
-  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Grubs and ant brood (belt pouch, ~2 days for the infant), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Shortbow (goblin, crow-fletched; for sale), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Shortbow, second (goblin; for sale), Hook-knife, second (goblin; for sale)
+- **Shavi Beifong** Bulk 7.2 (encumbered after 9, max 14)
+  - Shavi Beifong: Wooden shield, Adventurer's Pack, Hooded lantern, Oil (pint) ×5, Climbing kit, Grappling hook, Crowbar, Signal whistle, Caltrops, Healer's toolkit (gift from Kelda), Breastplate (carried, not worn), Pika, fresh-killed ×3, Forage rations (self, several days), Goblin hook-knife (cut four ox-traces at one height), Waterskin (empty; smells of sour goat's milk), Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot), Arrows ×11 (goblin, crow-fletched; 10+ arrows = L), Hook-knife, second (goblin; for sale), Grubs and ant brood (belt pouch, ~1½ days for the infant; a handful left in the cache)
 
 ## Clocks
 

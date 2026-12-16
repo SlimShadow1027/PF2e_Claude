@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T11:52:46Z",
+  "updated_at": "2026-12-16T12:04:18Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 5,
   "scene_count": 0,
-  "checkpoint_counter": 91,
+  "checkpoint_counter": 92,
   "last_checkpoint": {
-    "id": "091",
-    "name": "scene 3: gear gathered, warriors reburied, no tunnels, Little Karg cached in the cliff foot",
-    "at": "2026-12-16T11:52:46Z",
-    "slug": "scene-3-gear-gathered-warriors-reburied-no-tunnels-little-ka"
+    "id": "092",
+    "name": "scene 4: bows and grubs cached with the babe; a butchered ox at the ford; Rurik's wagon at the bend",
+    "at": "2026-12-16T12:04:18Z",
+    "slug": "scene-4-bows-and-grubs-cached-with-the-babe-a-butchered-ox-a"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 19,
-    "minute_of_day": 1231,
-    "elapsed_minutes": 2191
+    "minute_of_day": 1296,
+    "elapsed_minutes": 2256
   },
-  "location": "the stream bank below the long cut, at the infant's cache, by hooded lantern",
+  "location": "the bend where the valley road meets the stream, at Rurik Grimvault's abandoned lead wagon, by hooded lantern",
   "party": {
     "level": 2,
     "xp": 250,
@@ -99,17 +99,7 @@
         "refocus_available": false
       },
       "spell_slots": {},
-      "conditions": [
-        {
-          "name": "encumbered",
-          "value": null,
-          "duration": {
-            "kind": "until-removed",
-            "remaining": null
-          },
-          "source": "Bulk 9.2 > 9"
-        }
-      ],
+      "conditions": [],
       "dying": 0,
       "wounded": 0,
       "doomed": 0,
@@ -205,14 +195,6 @@
           "level": null
         },
         {
-          "name": "Grubs and ant brood (belt pouch, ~2 days for the infant)",
-          "qty": 1,
-          "bulk": "-",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Pika, fresh-killed",
           "qty": 3,
           "bulk": "L",
@@ -253,14 +235,6 @@
           "level": null
         },
         {
-          "name": "Shortbow (goblin, crow-fletched; for sale)",
-          "qty": 1,
-          "bulk": "1",
-          "kind": "gear",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Arrows ×11 (goblin, crow-fletched; 10+ arrows = L)",
           "qty": 1,
           "bulk": "0.1",
@@ -269,18 +243,18 @@
           "level": null
         },
         {
-          "name": "Shortbow, second (goblin; for sale)",
+          "name": "Hook-knife, second (goblin; for sale)",
           "qty": 1,
-          "bulk": "1",
+          "bulk": "0.1",
           "kind": "gear",
           "charges": null,
           "level": null
         },
         {
-          "name": "Hook-knife, second (goblin; for sale)",
+          "name": "Grubs and ant brood (belt pouch, ~1½ days for the infant; a handful left in the cache)",
           "qty": 1,
-          "bulk": "0.1",
-          "kind": "gear",
+          "bulk": "0",
+          "kind": "consumable",
           "charges": null,
           "level": null
         }
@@ -327,9 +301,9 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "19 Arodus -1000 AR, 20:31, on the stream bank below the long cut, by hooded lantern. Both warriors reburied; their bows, 11 arrows and the second hook-knife taken (Bulk 9.2: ENCUMBERED). No goblin openings found. Little Karg cached asleep in a cleft at the cliff foot above the drift line, slab-closed with an air gap. About to walk the drovers' path 2.2 miles downstream to the bend where Rurik was taken.",
+    "situation": "19 Arodus -1000 AR, 21:36, the bend where the valley road meets the stream, at Rurik's abandoned lead wagon, by hooded lantern. Little Karg cached with both bows and some grubs below the long cut. On the way: a butchered ox of Rurik's at a gravel ford, tracks of goblins and three oxen crossing south. Not encumbered (7.2 Bulk).",
     "next_beats": "Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
-    "pending": "Lantern lit ~19:46, first pint out ~01:46. Little Karg drank soured milk ~19:46: sick within a few hours (CANON 239). Infant cached 20:31 (CANON 253): resolve what happens to it in her absence when she returns. Stream rising: drovers' path low stretches under ~01:30 (CANON 251). Curd-bladder on Shavi's belt."
+    "pending": "Lantern lit ~19:46, first pint out ~01:46. Little Karg sick from ~21:46 (CANON 255), cached alone (CANON 253-254): resolve on return. Stream rising: drovers' path low stretches under ~01:30 (CANON 251); the gravel ford is a low stretch. Rurik's mark under the coat (CANON 259) not yet found. Curd-bladder on Shavi's belt."
   }
 }
