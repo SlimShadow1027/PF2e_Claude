@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T20:07:46Z",
+  "updated_at": "2026-12-16T20:20:07Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
-  "scene_count": 2,
-  "checkpoint_counter": 107,
+  "scene_count": 3,
+  "checkpoint_counter": 108,
   "last_checkpoint": {
-    "id": "107",
-    "name": "scene 2: the pika rotted; foraged the south slope, fed for the day; silty water",
-    "at": "2026-12-16T20:07:46Z",
-    "slug": "scene-2-the-pika-rotted-foraged-the-south-slope-fed-for-the-"
+    "id": "108",
+    "name": "scene 3: up the rib; three goblins and a bound captive at the stream larder; the bowl holds the sun; waterskin split",
+    "at": "2026-12-16T20:20:07Z",
+    "slug": "scene-3-up-the-rib-three-goblins-and-a-bound-captive-at-the-"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 20,
-    "minute_of_day": 760,
-    "elapsed_minutes": 3160
+    "minute_of_day": 1060,
+    "elapsed_minutes": 3460
   },
-  "location": "the hidden bracken fold on the south slope above the bend",
+  "location": "the top of the rock rib below the snow bowl, under the south saddle",
   "party": {
     "level": 2,
     "xp": 280,
@@ -195,14 +195,6 @@
           "level": null
         },
         {
-          "name": "Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot)",
-          "qty": 1,
-          "bulk": "0",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Arrows ×11 (goblin, crow-fletched; 10+ arrows = L)",
           "qty": 1,
           "bulk": "0.1",
@@ -243,10 +235,18 @@
           "level": null
         },
         {
-          "name": "Waterskin (scoured with gravel; full of settling flood-water, silty)",
+          "name": "Waterskin (seam split on the climb; empty, leaks)",
           "qty": 1,
           "bulk": "L",
           "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Gut-bladder of goat's-milk curd (kept for the infant; tied with a band tally-knot)",
+          "qty": 1,
+          "bulk": "0",
+          "kind": "consumable",
           "charges": null,
           "level": null
         }
