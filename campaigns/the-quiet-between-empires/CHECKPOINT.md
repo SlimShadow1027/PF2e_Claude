@@ -3,9 +3,9 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **104** scene 9: no trail on the south slope, a drag mark to the water; rested in a hidden fold and prepared
-- Rendered at: 2026-12-16T17:58:25Z
-- Session: 5 (in progress)
+- Checkpoint: **105** session 5: High Water
+- Rendered at: 2026-12-16T18:42:02Z
+- Session: 5 (not in session)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
@@ -39,12 +39,12 @@
 
 - **Kelda's descent** — completed · next lead: Completed 19 Arodus: Kelda paid 16 gp and gave the healer's toolkit; she waits at Emberhand's for her satchel.
 - **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
-- **Vesta Copperlode's road** — active · next lead: Job done 19 Arodus: the long cut held, nothing cut, nobody taken. Paid 9 gp 6 sp at the upper lift-head. Vesta's unfinished offer — 'If you're on this road again —' — stands. Her ore is in the hold's keeping and she still has to get it DOWN a road where Rurik Grimvault was taken off his own wagon.
-- **The herder of the high grazing** — active · next lead: A herder is dead in a burnt shieling a mile above the high grazing (it stopped smoking ~12:26 on 19 Arodus) and 56 of The Long Quiet's goats are loose. Nobody in the hold knows. Leads: the shieling itself, or telling Vesta, the lift-head, Kelda, or the hold.
+- **Vesta Copperlode's road** — active · next lead: Vesta's unfinished offer stands. Her ore is in the hold's keeping and still has to go down the road. Shavi left the lift-head without a word on 19 Arodus.
+- **The herder of the high grazing** — active · next lead: Still unreported. The herder is dead in the burnt shieling a mile above the high grazing; 56 goats loose. Shavi is now on the south side of the flooded stream.
 
 ## Next likely beats
 
-Session 5 opens on the ore-floor of the upper lift-head at dusk on 19 Arodus -1000 AR, 18:31, Shavi paid (26 gp 8 sp 7 cp) and unhurt with Little Karg asleep on her chest. Three ways out, all open and none chosen: DOWN the dark road where Rurik Grimvault was taken (she has no darkvision, so that means the lantern); UP forty minutes to the terraces, Emberhand's and Kelda, who still waits on her satchel; or OFF the road entirely with two days of grubs. Refocus not taken (Focus 0/1). Open: the dead herder nobody has reported and 56 loose goats; the escaped commando's report; The Hunt for the Heir 3/6; The Band Roused 3/4; Orik dormant; Rurik taken; Kelda's satchel; Hilde's sitting; Vesta's ore still has to go down. Difficulty check-in due after session 6.
+Session 6 opens at 09:40 on 20 Arodus -1000 AR in a hidden bracken fold on the south slope above the bend, Shavi rested and prepared (Focus 1/1, Hero Points refresh to 1), Little Karg fed and dressed. The open decision is what to do with the infant: keep, leave for the band, trade (Brunhild wants it to ransom Rurik), Kelda, Karg and Sszarn, or out of the valley. Rurik's mark points south: three goblins, no trail. A drag mark runs into the stream 200 yd upstream. Brunhild holds the Vornshield toolkit on the north side. Stream in flood. Hunt for the Heir 4/6. Difficulty check-in due after session 6 (player named untrained social skills).
 
 ---
 

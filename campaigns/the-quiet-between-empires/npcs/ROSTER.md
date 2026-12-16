@@ -16,7 +16,7 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 | Balin Coalmarrow | presiding clan elder of The Long Quiet | The Long Quiet (clan elders) | **hostile** (the sitting as a body; Make an Impression critical failure) | alive | the shift hall, presiding / 19 Arodus -1000 AR, 06:10 | — |
 | Karg the Regrettable | goblin, cast out of the band (ear-pins torn out) | none now (formerly the goblin band) | indifferent; sold the heir for 1 gp | alive | roofless charcoal-burner's hut, waiting for nightfall / 19 Arodus -1000 AR, ~07:10 | `bestiary/goblin-warrior.md` |
 | Sszarn Dustwing | goblin, cast out with Karg | none now (formerly the goblin band) | indifferent to warm (gave the infant up willingly, with care instructions) | alive | with Karg at the burner's hut / 19 Arodus -1000 AR, ~07:10 | `bestiary/goblin-warrior.md` |
-| Little Karg | goblin infant; heir of the band's boss | the goblin band (by blood) | — (an infant; bites) | alive | carried by Shavi in Sszarn's rag sling / 19 Arodus -1000 AR, 07:51 | — |
+| Little Karg | goblin infant; heir of the band's boss | the goblin band (by blood) | — (an infant; bites; settles for Shavi) | alive; rat bites on arm and ear, dressed | carried by Shavi, hidden fold on the south slope above the bend / 20 Arodus -1000 AR, 09:40 | — |
 
 Disposition scale: `hostile` · `unfriendly` · `wary` · `indifferent` · `friendly` ·
 `helpful` · `devoted`
@@ -78,7 +78,7 @@ survivor, a dwarven record, something carved where it should not be. Their death
 loss and a real setback, not an ending. Recorded here so it is a standing obligation rather than
 an improvisation under pressure.
 
-| Vesta Copperlode | ore-train boss, five wagons on the valley road | independent hauler (works out of The Long Quiet) | indifferent; pricing Shavi openly and offering work before asking her name | alive | the valley road below the terraces, driving a loaded train **uphill** / 19 Arodus -1000 AR, 13:46 | — |
+| Vesta Copperlode | ore-train boss, five wagons on the valley road | independent hauler (works out of The Long Quiet) | indifferent to warm; hired and paid Shavi in full; half-offered more work | alive | the upper lift-head ore-floor, weighing in / 19 Arodus -1000 AR, 18:31 | — |
 | Rurik Grimvault | independent ore-hauler on the valley road; two trains ahead of Vesta on the schedule | independent hauler | — (never met) | **missing** — taken off his own lead wagon, oxen's traces cut, coat folded on the seat, ore untouched | the bend where the valley road meets the stream / 19 Arodus -1000 AR, before 11:45 | — |
 | Brunhild Ironbraid | Rurik Grimvault's wife; householder at the valley foot | independent haulers (the Grimvault holding) | **hostile** (oracle reaction 1): found a stranger asleep on her husband's wagon | alive; fled the band's night raid on the holding | Rurik's wagon on the causeway at the bend / 20 Arodus -1000 AR, 05:31 | — |
 | Elite Goblin Commando (unnamed) | snatch-team leader, the band's searchers | the goblin band | hostile; declined to fight Shavi and broke contact to report | alive, **fled** west and up out of the long cut with a description of her | the rock shelf above the long cut, valley road / 19 Arodus -1000 AR, ~15:33 | `bestiary/elite-goblin-commando.md` |

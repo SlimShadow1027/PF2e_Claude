@@ -63,8 +63,11 @@ Threads that have gone quiet but are not finished.
 
 Loose ends: a name overheard, a door not opened, a debt unpaid.
 
-- **Little Karg**, the goblin boss's infant heir, bought for 1 gp from the outcasts Karg and Sszarn. Shavi carries it. Two days of grubs and a souring skin of goat's milk. How fast a goblin matures here is **unestablished**.
-- **Rurik Grimvault**, ore-hauler, taken alive off his own lead wagon on 19 Arodus — oxen's traces cut at one height, coat folded on the seat, ore untouched. The same method as Orik. Two men now.
+- **Little Karg**, the goblin boss's infant heir, bought for 1 gp from the outcasts Karg and Sszarn. Shavi carries it. Sick on soured milk and rat-bitten on the night of 19–20 Arodus; both bites dressed (Treat Wounds, Hero Point). Licks its own wounds. About a day of grubs, three pika and a bladder of soured curd left; the goat's milk is gone. **What Shavi does with it is the open decision**: keep it, leave it for the band, trade it (Brunhild wants it to ransom Rurik), take it to Kelda, return it to Karg and Sszarn, or carry it out of the valley. How fast a goblin matures here is **unestablished**.
+- **Rurik Grimvault**, ore-hauler, taken alive off his own lead wagon on 19 Arodus — oxen's traces cut at one height, coat folded on the seat, ore untouched. The same method as Orik. Two men now. Under the coat he scored a hauler's mark: **three** goblins, gone **south across the stream**. His wife **Brunhild Ironbraid** (hostile to Shavi) has his manifest-box and wants him back, dead or alive; she means to trade the chief's whelp for him. The band raided their valley-foot holding on the night of 19–20 Arodus and searched it bed by bed.
+- **Shavi's healer's toolkit**, with VORNSHIELD burned into the lid, is in Brunhild's hands on Rurik's wagon at the bend.
+- **The two goblin shortbows** Shavi took to sell are in a cleft at the cliff foot below the long cut.
+- **A fresh drag mark** runs down the south slope into the stream 200 yards upstream of the bend.
 - The **Elite Goblin Commando** that broke contact in the long cut, carrying a description of a stone-throwing outlander who guards ore-trains.
 - Why Karg needs money urgently; why the two were cast out.
 - Kelda's satchel, held by Dagmar; the rest of the map. Kelda waits at Emberhand's.
