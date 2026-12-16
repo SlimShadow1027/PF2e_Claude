@@ -3,16 +3,16 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **110** scene 4: snowmelt; down the rib to the vantage; the three still at the lean-to, marking their captive
-- Rendered at: 2026-12-16T20:34:50Z
+- Checkpoint: **111** encounter 006 round 1: on the perch above the lean-to, armoured and marked; the three heard the stone
+- Rendered at: 2026-12-16T21:39:58Z
 - Session: 6 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the vantage high on the rock rib, above the goblins' lean-to at the foot of the drag mark
-- **When:** 20 Arodus -1000 AR, 20:10
+- **Where:** a rock perch 20 ft above and 20 ft back from the goblins' lean-to, foot of the drag mark, south bank 200 yd upstream of the bend
+- **When:** 20 Arodus -1000 AR, 21:50
 
 20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
 
@@ -21,7 +21,7 @@
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 15 | +10 | +7 | +6 | +8 | 1 | 1/1 | — |
+| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 0/1 | — |
 
 ## Money and carried items
 
@@ -41,6 +41,22 @@
 - **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
 - **Vesta Copperlode's road** — active · next lead: Vesta's unfinished offer stands. Her ore is in the hold's keeping and still has to go down the road. Shavi left the lift-head without a word on 19 Arodus.
 - **The herder of the high grazing** — active · next lead: Still unreported. The herder is dead in the burnt shieling a mile above the high grazing; 56 goats loose. Shavi is now on the south side of the flooded stream.
+
+## Live encounter
+
+```
+The painted man — round 1, objective: Get Rurik out alive. The snatch team wants him as a mouth that talks: if a goblin gets him 60 ft off into the dark along the water, he's gone. Kill or rout the three, or make them let him go.
+
+   combatant              init           HP act   MAP rxn  pos   conditions
+→  Shavi Beifong            20        56/56 ◆◆◆     0 yes  perch, 20 ft up, 29 ft from the lean-to 
+   Goblin Commando          18        18/18 ◆◆◆     0 yes  at the hung ox, water's edge, 10 ft from the lean-to 
+   Goblin Warrior A (painter; Shavi's prey once marked)    7          0/0 ◆◆◆     0 yes  adjacent to Rurik under the lean-to 
+   Goblin Warrior B (Weak, surplus over the crowd cap)    7          0/0 ◆◆◆     0 yes  at the hung ox, beside the commando 
+   Rurik Grimvault (bound captive)    -          0/0 ◆◆◆     0 yes  under the lean-to at the water's edge, painted, bound 
+```
+
+This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
+initiative order, current turn, actions spent, MAP step, reactions, HP, conditions and positions.
 
 ## Next likely beats
 
