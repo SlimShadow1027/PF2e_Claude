@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **111** encounter 006 round 1: on the perch above the lean-to, armoured and marked; the three heard the stone
-- Rendered at: 2026-12-16T21:39:58Z
+- Checkpoint: **112** encounter 006 round 2, Shavi's turn: painter dead, small goblin in the flood, Rurik loose; Shavi 41/56
+- Rendered at: 2026-12-17T01:35:44Z
 - Session: 6 (in progress)
 - Party level 2, 280 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -21,7 +21,7 @@
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 56/56 | 19 | +10 | +7 | +6 | +8 | 1 | 0/1 | — |
+| Shavi Beifong | 41/56 | 19 | +10 | +7 | +6 | +8 | 1 | 0/1 | — |
 
 ## Money and carried items
 
@@ -45,14 +45,14 @@
 ## Live encounter
 
 ```
-The painted man — round 1, objective: Get Rurik out alive. The snatch team wants him as a mouth that talks: if a goblin gets him 60 ft off into the dark along the water, he's gone. Kill or rout the three, or make them let him go.
+The painted man — round 2, objective: Get Rurik out alive. The snatch team wants him as a mouth that talks: if a goblin gets him 60 ft off into the dark along the water, he's gone. Kill or rout the three, or make them let him go.
 
    combatant              init           HP act   MAP rxn  pos   conditions
-→  Shavi Beifong            20        56/56 ◆◆◆     0 yes  perch, 20 ft up, 29 ft from the lean-to 
-   Goblin Commando          18        18/18 ◆◆◆     0 yes  at the hung ox, water's edge, 10 ft from the lean-to 
-   Goblin Warrior A (painter; Shavi's prey once marked)    7          0/0 ◆◆◆     0 yes  adjacent to Rurik under the lean-to 
-   Goblin Warrior B (Weak, surplus over the crowd cap)    7          0/0 ◆◆◆     0 yes  at the hung ox, beside the commando 
-   Rurik Grimvault (bound captive)    -          0/0 ◆◆◆     0 yes  under the lean-to at the water's edge, painted, bound 
+→  Shavi Beifong            20        41/56 ◆◆◆     0 yes  east end of the perch, 20 ft up; Stepping Stones steps on the face (15 ft to 5 ft up) and two disks across the scree toward the lean-to (until end of her next turn) 
+   Goblin Commando          18        18/18 ◆◆◆     0 yes  edge of the firelight, 20 ft downstream of the lean-to at the water; ~40 ft from Shavi 
+   Goblin Warrior A (painter; Shavi's prey once marked)    7          0/0 ◆◆◆     0 yes  DEAD under the lean-to (blast through the chest, round 1) 
+   Goblin Warrior B (Weak, surplus over the crowd cap)    7          0/0 ◆◆◆     0 yes  GONE: shouldered into the flood by Rurik, swept away into the dark (round 1) 
+   Rurik Grimvault (bound captive)    -          0/0 ◆◆◆     0 yes  on his feet at the water's edge by the lean-to, hands still bound behind; legs free 
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
