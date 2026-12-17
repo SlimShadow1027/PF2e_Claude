@@ -3,16 +3,16 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **113** encounter 006 over: the painter speared, the small one in the flood, the commando dropped by a thrown disc; Rurik free
-- Rendered at: 2026-12-17T02:16:20Z
+- Checkpoint: **114** scene 6: Rurik freed and waiting; Little Karg recovered from the cache, fed on its own grubs
+- Rendered at: 2026-12-17T03:44:08Z
 - Session: 6 (in progress)
 - Party level 2, 440 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** a rock perch 20 ft above and 20 ft back from the goblins' lean-to, foot of the drag mark, south bank 200 yd upstream of the bend
-- **When:** 20 Arodus -1000 AR, 21:51
+- **Where:** the goblins' lean-to at the foot of the drag mark, south bank 200 yd upstream of the bend, with Rurik
+- **When:** 21 Arodus -1000 AR, 02:07
 
 20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
 
@@ -21,7 +21,7 @@
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 41/56 | 19 | +10 | +7 | +6 | +8 | 1 | 0/1 | — |
+| Shavi Beifong | 41/56 | 15 | +10 | +7 | +6 | +8 | 1 | 0/1 | — |
 
 ## Money and carried items
 

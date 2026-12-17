@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-17T02:16:20Z",
+  "updated_at": "2026-12-17T03:44:08Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
   "scene_count": 4,
-  "checkpoint_counter": 113,
+  "checkpoint_counter": 114,
   "last_checkpoint": {
-    "id": "113",
-    "name": "encounter 006 over: the painter speared, the small one in the flood, the commando dropped by a thrown disc; Rurik free",
-    "at": "2026-12-17T02:16:20Z",
-    "slug": "encounter-006-over-the-painter-speared-the-small-one-in-the-"
+    "id": "114",
+    "name": "scene 6: Rurik freed and waiting; Little Karg recovered from the cache, fed on its own grubs",
+    "at": "2026-12-17T03:44:08Z",
+    "slug": "scene-6-rurik-freed-and-waiting-little-karg-recovered-from-t"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
-    "day": 20,
-    "minute_of_day": 1311,
-    "elapsed_minutes": 3711
+    "day": 21,
+    "minute_of_day": 127,
+    "elapsed_minutes": 3967
   },
-  "location": "a rock perch 20 ft above and 20 ft back from the goblins' lean-to, foot of the drag mark, south bank 200 yd upstream of the bend",
+  "location": "the goblins' lean-to at the foot of the drag mark, south bank 200 yd upstream of the bend, with Rurik",
   "party": {
     "level": 2,
     "xp": 440,
@@ -82,7 +82,7 @@
         "max": 56,
         "temp": 0
       },
-      "ac": 19,
+      "ac": 15,
       "saves": {
         "fortitude": 10,
         "reflex": 7,
@@ -316,7 +316,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth UP from 21:50 (lasts 10 minutes, to ~22:00, Rage of Elements p.26): AC 19, Speed 20, stone shield H4 32/32 BT 16 (not raised); Shield Block only with the stone shield. Kinetic aura UP. Gravity Weapon cast 21:50 (1 minute, expires ~21:51). Two goblin arrows taken in the ribs and under the arm (15 damage, 41/56). Out of armour AC 15. No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. Little Karg CACHED under earth (Base Kinesis) near the rib vantage, about 1.5 hours upslope, with a grub, trail marked for Shavi alone. Mythic held."
+      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth DOWN (ended ~22:00): AC 15. Kinetic aura dismissed. Focus 0/1 (refocus available). Arrow wounds in the ribs and under the arm, arrows drawn, undressed (41/56). No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING Little Karg again in Sszarn's rag sling (fed itself on beetle grubs in the cache). Rurik Grimvault freed and waiting at the lean-to. Mythic held."
     }
   },
   "clocks": {
