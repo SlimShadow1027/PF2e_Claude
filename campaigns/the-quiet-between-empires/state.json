@@ -3,31 +3,31 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-16T18:42:02Z",
+  "updated_at": "2026-12-17T08:44:42Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": false,
-  "session_number": 5,
-  "scene_count": 0,
-  "checkpoint_counter": 105,
+  "session_number": 6,
+  "scene_count": 8,
+  "checkpoint_counter": 119,
   "last_checkpoint": {
-    "id": "105",
-    "name": "session 5: High Water",
-    "at": "2026-12-16T18:42:02Z",
-    "slug": "session-5-high-water"
+    "id": "119",
+    "name": "session 6: The Painted Man",
+    "at": "2026-12-17T08:44:42Z",
+    "slug": "session-6-the-painted-man"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
-    "day": 20,
-    "minute_of_day": 580,
-    "elapsed_minutes": 2980
+    "day": 21,
+    "minute_of_day": 625,
+    "elapsed_minutes": 4465
   },
-  "location": "a hidden fold on the south slope above the bend, out of sight of the north side",
+  "location": "the south bank of the flood opposite the bend, in the bracken above the water, with Rurik",
   "party": {
     "level": 2,
-    "xp": 280,
+    "xp": 440,
     "gold": {
       "pp": 0,
       "gp": 26,
@@ -78,7 +78,7 @@
       "kind": "pc",
       "level": 2,
       "hp": {
-        "current": 56,
+        "current": 49,
         "max": 56,
         "temp": 0
       },
@@ -91,7 +91,7 @@
       "perception": 8,
       "speed": 25,
       "str_mod": 4,
-      "hero_points": 0,
+      "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
         "current": 1,
@@ -187,42 +187,10 @@
           "level": null
         },
         {
-          "name": "Pika, fresh-killed",
-          "qty": 3,
-          "bulk": "L",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Forage rations (self, several days)",
-          "qty": 1,
-          "bulk": "L",
-          "kind": "consumable",
-          "charges": null,
-          "level": null
-        },
-        {
           "name": "Goblin hook-knife (cut four ox-traces at one height)",
           "qty": 1,
           "bulk": "L",
           "kind": "permanent",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Waterskin (empty; smells of sour goat's milk)",
-          "qty": 1,
-          "bulk": "0.1",
-          "kind": "gear",
-          "charges": null,
-          "level": null
-        },
-        {
-          "name": "Gut-bladder of goat's-milk curd (from the dead warrior; tied with a band tally-knot)",
-          "qty": 1,
-          "bulk": "0",
-          "kind": "consumable",
           "charges": null,
           "level": null
         },
@@ -243,24 +211,120 @@
           "level": null
         },
         {
-          "name": "Crock of coarse salt (from Rurik's wagon)",
+          "name": "Rations (Adventurer's Pack; ~12 days left, GM estimate: 2 weeks less days eaten from stores)",
           "qty": 1,
-          "bulk": "0.1",
+          "bulk": "L",
           "kind": "consumable",
           "charges": null,
           "level": null
         },
         {
-          "name": "Grubs and ant brood (belt pouch, ~1 day for the infant)",
+          "name": "Torches (Adventurer's Pack)",
+          "qty": 5,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Flint and steel (Adventurer's Pack)",
+          "qty": 1,
+          "bulk": "-",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Bedroll (Adventurer's Pack)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Rope, 50 ft (Adventurer's Pack)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Chalk (Adventurer's Pack)",
+          "qty": 10,
+          "bulk": "-",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Soap (Adventurer's Pack)",
+          "qty": 1,
+          "bulk": "-",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Forage rations (self, ~1 day; the rest fouled by the rotten pika)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Rurik's crock, holding ~2 pints of snowmelt (stoppered with a twist of rag)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Waterskin (split seam tied off below; holds Rurik's coarse salt)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "gear",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Dry bracken and heather stems (half an armful left, fuel)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Gut-bladder of goat's-milk curd (a mouthful or two left; band tally-knot)",
           "qty": 1,
           "bulk": "0",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Grubs and ant brood (belt pouch, ~half a day for the infant)",
+          "qty": 1,
+          "bulk": "0",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
+        },
+        {
+          "name": "Smoked ox strips (Rurik, from the goblins' larder; ~6 days of soft food for the infant)",
+          "qty": 1,
+          "bulk": "L",
           "kind": "consumable",
           "charges": null,
           "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth DOWN (lasts 10 minutes when raised, Rage of Elements p.26: AC 19, Speed 20, stone shield H4 32/32 BT 16 while it lasts; Shield Block only with the shield). Out of armour AC 15. Kinetic aura down (deactivates when knocked out; dismissed to sleep). Daily preparations done 20 Arodus 09:40. No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING the goblin infant heir ('Little Karg') in Sszarn's rag sling, bites dressed. Mythic held."
+      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth DOWN: AC 15. Kinetic aura down. Daily preparations done 21 Arodus 10:10 (Focus 1/1). Arrow wounds in the ribs and under the arm, undressed, closing (49/56). No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING Little Karg in Sszarn's rag sling. With Rurik Grimvault at the goblins' lean-to. Mythic held."
     }
   },
   "clocks": {
@@ -301,8 +365,8 @@
   },
   "encounter": null,
   "notes": {
-    "situation": "20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.",
-    "next_beats": "Session 6 opens at 09:40 on 20 Arodus -1000 AR in a hidden bracken fold on the south slope above the bend, Shavi rested and prepared (Focus 1/1, Hero Points refresh to 1), Little Karg fed and dressed. The open decision is what to do with the infant: keep, leave for the band, trade (Brunhild wants it to ransom Rurik), Kelda, Karg and Sszarn, or out of the valley. Rurik's mark points south: three goblins, no trail. A drag mark runs into the stream 200 yd upstream. Brunhild holds the Vornshield toolkit on the north side. Stream in flood. Hunt for the Heir 4/6. Difficulty check-in due after session 6 (player named untrained social skills).",
+    "situation": "21 Arodus -1000 AR, 10:30, on the south bank of the flood opposite the bend, parting from Rurik Grimvault (freed, painted, waiting to wade past noon). Shavi rested and prepared (Focus 1/1, 49/56 HP, AC 15, armour down). Little Karg fed, in the sling; ~6 days smoked ox. Brunhild gone from the wagon; small figures far down the valley road. The south saddle (rib route, snow bowl) is the known way out of the valley. The Hunt for the Heir 4/6.",
+    "next_beats": "Session 7 opens at 10:30 on 21 Arodus on the south bank opposite the bend, Shavi parting from Rurik, Hero Points refresh to 1. Shavi means to keep Little Karg and take it out of the valley. Known way out: the rock rib to the south saddle (5 h), the bowl to cross when frozen (night). Brunhild has left the wagon with the Vornshield toolkit; figures on the road a mile below. Difficulty check-in was offered at the end of session 6.",
     "present": "Shavi Beifong, Little Karg, Vesta Copperlode, 4 train crew, the lift-head hoistman",
     "pending": "Hero Points 0 until next session. Grubs ~1 day; three pika; soured curd. Bows in the cleft below the long cut. Lantern pint about half used."
   }

@@ -109,3 +109,19 @@ with "How to", "Template" or "Format".
 - **Treasure:** none.
 - **Conditions that persisted afterward:** Little Karg bitten and exposed to putrid plague (DC 14 Fortitude; no published infant statistics, so the oracle decides at even odds, CANON 272). No armour and no aura on Shavi.
 - **Difficulty landed as:** trivial to Shavi's hit points and costly to everything else. The swarm could not seriously hurt her, but it could hurt the one creature she was protecting and take the food she had gone two miles for. She chose the infant over the meat in one turn. This is the third fight in a row where her HP was never touched; for the check-in, the danger at this build is objectives, the infant and information, not HP.
+
+## 006 — The painted man (20 Arodus -1000 AR)
+
+- **Objective:** get Rurik Grimvault out alive; the snatch team wanted him as "a mouth that talks", and getting him 60 ft off into the dark along the water would have lost him. **Result: met. Rurik is alive and loose; all three goblins are out of the fight.**
+- **Telegraphed:** yes, before round 1: the painter at Rurik's shoulder, the commando's 10-ft reach, the water's edge running off into the dark.
+- **Party level / size:** 2 / 1
+- **Budget:** built to the severe figure at `--party-size 2` (60 XP), the floor RULES_DELTAS sets for this build: a snatch team of Goblin Commando + two Goblin Warriors, the same shape as encounter 004. The crowd soft cap (2.5 × 1 ally) put one warrior over, so it arrived **Weak** and batched. Priced at party size 1 the list is 55 XP, **extreme**.
+- **Opposition:** Goblin Commando ×1 (Monster Core p.174, Creature 1, `bestiary/goblin-commando.md`); Goblin Warrior ×1 (Monster Core p.174, Creature −1) and Weak Goblin Warrior ×1 (Creature −2), true minions.
+- **Rounds:** 2
+- **Outcome:** Shavi reached a perch above the lean-to unseen and set up (aura, Armor in Earth, Gravity Weapon, Hunt Prey on the painter) before the stone's grinding gave her away. Round 1: from the perch's east end she killed the painter with a propulsive stone spear (20 vs AC 16) and set Stepping Stones down the face; the commando ordered the small one to take Rurik and put two arrows into her (hit, then natural 20 crit: 15 damage, no Shield Block as the shield was not raised); Rurik, legs unbound, shouldered the small goblin into the flood. Round 2: Shavi strode down the steps and threw a disc at the commando — natural 20, 24 bludgeoning, dead. The planned Tremor was not cast: nothing was left standing to slow.
+- **Lowest HP reached:** Shavi 41/56 · **Dying reached:** no
+- **Resources spent:** Focus Point (Gravity Weapon).
+- **XP awarded:** 160 — the four-character figure for an extreme encounter, as `pf2e.py encounter` computes it (GM Core p.76). Advancement is milestone. Party XP 280 → 440. **Note:** encounter 004 (Elite Commando + 2 warriors, also extreme at party size 1) was awarded 60; that and this entry disagree, and 160 is the published rule.
+- **Treasure:** on the field — see the session log.
+- **Conditions that persisted afterward:** two arrow wounds (41/56 HP), no healer's toolkit.
+- **Difficulty landed as:** the first fight in four to touch Shavi's HP, through a natural-20 crit. The danger was the hostage, and the objective was nearly decided by the captive himself. Both of Shavi's blasts hit; the second was a natural 20.
