@@ -3,9 +3,9 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **118** scene 8: Rurik will wait for the water; figures far down the valley road
-- Rendered at: 2026-12-17T07:31:17Z
-- Session: 6 (in progress)
+- Checkpoint: **119** session 6: The Painted Man
+- Rendered at: 2026-12-17T08:44:42Z
+- Session: 6 (not in session)
 - Party level 2, 440 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
@@ -14,7 +14,7 @@
 - **Where:** the south bank of the flood opposite the bend, in the bracken above the water, with Rurik
 - **When:** 21 Arodus -1000 AR, 10:25
 
-20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
+21 Arodus -1000 AR, 10:30, on the south bank of the flood opposite the bend, parting from Rurik Grimvault (freed, painted, waiting to wade past noon). Shavi rested and prepared (Focus 1/1, 49/56 HP, AC 15, armour down). Little Karg fed, in the sling; ~6 days smoked ox. Brunhild gone from the wagon; small figures far down the valley road. The south saddle (rib route, snow bowl) is the known way out of the valley. The Hunt for the Heir 4/6.
 
 ## Party
 
@@ -44,7 +44,7 @@
 
 ## Next likely beats
 
-Session 6 opens at 09:40 on 20 Arodus -1000 AR in a hidden bracken fold on the south slope above the bend, Shavi rested and prepared (Focus 1/1, Hero Points refresh to 1), Little Karg fed and dressed. The open decision is what to do with the infant: keep, leave for the band, trade (Brunhild wants it to ransom Rurik), Kelda, Karg and Sszarn, or out of the valley. Rurik's mark points south: three goblins, no trail. A drag mark runs into the stream 200 yd upstream. Brunhild holds the Vornshield toolkit on the north side. Stream in flood. Hunt for the Heir 4/6. Difficulty check-in due after session 6 (player named untrained social skills).
+Session 7 opens at 10:30 on 21 Arodus on the south bank opposite the bend, Shavi parting from Rurik, Hero Points refresh to 1. Shavi means to keep Little Karg and take it out of the valley. Known way out: the rock rib to the south saddle (5 h), the bowl to cross when frozen (night). Brunhild has left the wagon with the Vornshield toolkit; figures on the road a mile below. Difficulty check-in was offered at the end of session 6.
 
 ---
 
