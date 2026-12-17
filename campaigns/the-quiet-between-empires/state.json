@@ -3,28 +3,28 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-17T04:18:14Z",
+  "updated_at": "2026-12-17T06:59:15Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
   "scene_count": 4,
-  "checkpoint_counter": 116,
+  "checkpoint_counter": 117,
   "last_checkpoint": {
-    "id": "116",
-    "name": "scene 7: told Rurik the truth of the whelp; slept under his watch; woke rested with six days of smoked ox",
-    "at": "2026-12-17T04:18:14Z",
-    "slug": "scene-7-told-rurik-the-truth-of-the-whelp-slept-under-his-wa"
+    "id": "117",
+    "name": "scene 8: down the south bank with Rurik; the flood still high; Brunhild gone from the wagon",
+    "at": "2026-12-17T06:59:15Z",
+    "slug": "scene-8-down-the-south-bank-with-rurik-the-flood-still-high-"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 21,
-    "minute_of_day": 610,
-    "elapsed_minutes": 4450
+    "minute_of_day": 625,
+    "elapsed_minutes": 4465
   },
-  "location": "the goblins' lean-to at the foot of the drag mark, south bank 200 yd upstream of the bend, with Rurik",
+  "location": "the south bank of the flood opposite the bend, in the bracken above the water, with Rurik",
   "party": {
     "level": 2,
     "xp": 440,

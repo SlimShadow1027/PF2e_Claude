@@ -3,16 +3,16 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **116** scene 7: told Rurik the truth of the whelp; slept under his watch; woke rested with six days of smoked ox
-- Rendered at: 2026-12-17T04:18:14Z
+- Checkpoint: **117** scene 8: down the south bank with Rurik; the flood still high; Brunhild gone from the wagon
+- Rendered at: 2026-12-17T06:59:15Z
 - Session: 6 (in progress)
 - Party level 2, 440 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
-- **Where:** the goblins' lean-to at the foot of the drag mark, south bank 200 yd upstream of the bend, with Rurik
-- **When:** 21 Arodus -1000 AR, 10:10
+- **Where:** the south bank of the flood opposite the bend, in the bracken above the water, with Rurik
+- **When:** 21 Arodus -1000 AR, 10:25
 
 20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
 
