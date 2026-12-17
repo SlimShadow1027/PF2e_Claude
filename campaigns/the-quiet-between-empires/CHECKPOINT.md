@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **114** scene 6: Rurik freed and waiting; Little Karg recovered from the cache, fed on its own grubs
-- Rendered at: 2026-12-17T03:44:08Z
+- Checkpoint: **115** Shavi fatigued: past 16 hours awake
+- Rendered at: 2026-12-17T03:44:22Z
 - Session: 6 (in progress)
 - Party level 2, 440 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
@@ -21,7 +21,7 @@
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
 | Kelda Vornshield | 13/13 | 13 | +3 | +5 | +9 | +7 | 0 | 0/0 | — |
-| Shavi Beifong | 41/56 | 15 | +10 | +7 | +6 | +8 | 1 | 0/1 | — |
+| Shavi Beifong | 41/56 | 15 | +10 | +7 | +6 | +8 | 1 | 0/1 | fatigued |
 
 ## Money and carried items
 

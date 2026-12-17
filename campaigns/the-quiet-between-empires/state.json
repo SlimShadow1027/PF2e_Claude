@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-17T03:44:08Z",
+  "updated_at": "2026-12-17T03:44:22Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
   "scene_count": 4,
-  "checkpoint_counter": 114,
+  "checkpoint_counter": 115,
   "last_checkpoint": {
-    "id": "114",
-    "name": "scene 6: Rurik freed and waiting; Little Karg recovered from the cache, fed on its own grubs",
-    "at": "2026-12-17T03:44:08Z",
-    "slug": "scene-6-rurik-freed-and-waiting-little-karg-recovered-from-t"
+    "id": "115",
+    "name": "Shavi fatigued: past 16 hours awake",
+    "at": "2026-12-17T03:44:22Z",
+    "slug": "shavi-fatigued-past-16-hours-awake"
   },
   "time": {
     "calendar": "golarion",
@@ -99,7 +99,17 @@
         "refocus_available": true
       },
       "spell_slots": {},
-      "conditions": [],
+      "conditions": [
+        {
+          "name": "fatigued",
+          "value": null,
+          "duration": {
+            "kind": "until-removed",
+            "remaining": null
+          },
+          "source": null
+        }
+      ],
       "dying": 0,
       "wounded": 0,
       "doomed": 0,
