@@ -3,18 +3,18 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-17T06:59:15Z",
+  "updated_at": "2026-12-17T07:31:17Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
   "scene_count": 4,
-  "checkpoint_counter": 117,
+  "checkpoint_counter": 118,
   "last_checkpoint": {
-    "id": "117",
-    "name": "scene 8: down the south bank with Rurik; the flood still high; Brunhild gone from the wagon",
-    "at": "2026-12-17T06:59:15Z",
-    "slug": "scene-8-down-the-south-bank-with-rurik-the-flood-still-high-"
+    "id": "118",
+    "name": "scene 8: Rurik will wait for the water; figures far down the valley road",
+    "at": "2026-12-17T07:31:17Z",
+    "slug": "scene-8-rurik-will-wait-for-the-water-figures-far-down-the-v"
   },
   "time": {
     "calendar": "golarion",

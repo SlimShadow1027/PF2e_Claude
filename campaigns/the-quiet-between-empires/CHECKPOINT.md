@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **117** scene 8: down the south bank with Rurik; the flood still high; Brunhild gone from the wagon
-- Rendered at: 2026-12-17T06:59:15Z
+- Checkpoint: **118** scene 8: Rurik will wait for the water; figures far down the valley road
+- Rendered at: 2026-12-17T07:31:17Z
 - Session: 6 (in progress)
 - Party level 2, 440 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
