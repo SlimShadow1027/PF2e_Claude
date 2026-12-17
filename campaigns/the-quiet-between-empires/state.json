@@ -3,26 +3,26 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-17T03:44:22Z",
+  "updated_at": "2026-12-17T04:18:14Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
   "scene_count": 4,
-  "checkpoint_counter": 115,
+  "checkpoint_counter": 116,
   "last_checkpoint": {
-    "id": "115",
-    "name": "Shavi fatigued: past 16 hours awake",
-    "at": "2026-12-17T03:44:22Z",
-    "slug": "shavi-fatigued-past-16-hours-awake"
+    "id": "116",
+    "name": "scene 7: told Rurik the truth of the whelp; slept under his watch; woke rested with six days of smoked ox",
+    "at": "2026-12-17T04:18:14Z",
+    "slug": "scene-7-told-rurik-the-truth-of-the-whelp-slept-under-his-wa"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 21,
-    "minute_of_day": 127,
-    "elapsed_minutes": 3967
+    "minute_of_day": 610,
+    "elapsed_minutes": 4450
   },
   "location": "the goblins' lean-to at the foot of the drag mark, south bank 200 yd upstream of the bend, with Rurik",
   "party": {
@@ -78,7 +78,7 @@
       "kind": "pc",
       "level": 2,
       "hp": {
-        "current": 41,
+        "current": 49,
         "max": 56,
         "temp": 0
       },
@@ -94,22 +94,12 @@
       "hero_points": 1,
       "hero_points_max": 3,
       "focus": {
-        "current": 0,
+        "current": 1,
         "max": 1,
         "refocus_available": true
       },
       "spell_slots": {},
-      "conditions": [
-        {
-          "name": "fatigued",
-          "value": null,
-          "duration": {
-            "kind": "until-removed",
-            "remaining": null
-          },
-          "source": null
-        }
-      ],
+      "conditions": [],
       "dying": 0,
       "wounded": 0,
       "doomed": 0,
@@ -323,10 +313,18 @@
           "kind": "consumable",
           "charges": null,
           "level": null
+        },
+        {
+          "name": "Smoked ox strips (Rurik, from the goblins' larder; ~6 days of soft food for the infant)",
+          "qty": 1,
+          "bulk": "L",
+          "kind": "consumable",
+          "charges": null,
+          "level": null
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth DOWN (ended ~22:00): AC 15. Kinetic aura dismissed. Focus 0/1 (refocus available). Arrow wounds in the ribs and under the arm, arrows drawn, undressed (41/56). No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING Little Karg again in Sszarn's rag sling (fed itself on beetle grubs in the cache). Rurik Grimvault freed and waiting at the lean-to. Mythic held."
+      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth DOWN: AC 15. Kinetic aura down. Daily preparations done 21 Arodus 10:10 (Focus 1/1). Arrow wounds in the ribs and under the arm, undressed, closing (49/56). No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. CARRYING Little Karg in Sszarn's rag sling. With Rurik Grimvault at the goblins' lean-to. Mythic held."
     }
   },
   "clocks": {
