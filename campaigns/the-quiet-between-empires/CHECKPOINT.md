@@ -3,16 +3,16 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **112** encounter 006 round 2, Shavi's turn: painter dead, small goblin in the flood, Rurik loose; Shavi 41/56
-- Rendered at: 2026-12-17T01:35:44Z
+- Checkpoint: **113** encounter 006 over: the painter speared, the small one in the flood, the commando dropped by a thrown disc; Rurik free
+- Rendered at: 2026-12-17T02:16:20Z
 - Session: 6 (in progress)
-- Party level 2, 280 XP
+- Party level 2, 440 XP
 - Transparency mode: `standard` — difficulty preset: **Custom**
 
 ## Scene
 
 - **Where:** a rock perch 20 ft above and 20 ft back from the goblins' lean-to, foot of the drag mark, south bank 200 yd upstream of the bend
-- **When:** 20 Arodus -1000 AR, 21:50
+- **When:** 20 Arodus -1000 AR, 21:51
 
 20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.
 
@@ -41,22 +41,6 @@
 - **Orik Hammerfast** — dormant · next lead: Taken east from the seal. Shavi is banished from the worked and lower levels; the dead upper workings (Kelda's shaft) are excepted. The band sealed the upper adit from inside. Wakes if Shavi returns or word comes from Sigrun, Thrain or Kelda.
 - **Vesta Copperlode's road** — active · next lead: Vesta's unfinished offer stands. Her ore is in the hold's keeping and still has to go down the road. Shavi left the lift-head without a word on 19 Arodus.
 - **The herder of the high grazing** — active · next lead: Still unreported. The herder is dead in the burnt shieling a mile above the high grazing; 56 goats loose. Shavi is now on the south side of the flooded stream.
-
-## Live encounter
-
-```
-The painted man — round 2, objective: Get Rurik out alive. The snatch team wants him as a mouth that talks: if a goblin gets him 60 ft off into the dark along the water, he's gone. Kill or rout the three, or make them let him go.
-
-   combatant              init           HP act   MAP rxn  pos   conditions
-→  Shavi Beifong            20        41/56 ◆◆◆     0 yes  east end of the perch, 20 ft up; Stepping Stones steps on the face (15 ft to 5 ft up) and two disks across the scree toward the lean-to (until end of her next turn) 
-   Goblin Commando          18        18/18 ◆◆◆     0 yes  edge of the firelight, 20 ft downstream of the lean-to at the water; ~40 ft from Shavi 
-   Goblin Warrior A (painter; Shavi's prey once marked)    7          0/0 ◆◆◆     0 yes  DEAD under the lean-to (blast through the chest, round 1) 
-   Goblin Warrior B (Weak, surplus over the crowd cap)    7          0/0 ◆◆◆     0 yes  GONE: shouldered into the flood by Rurik, swept away into the dark (round 1) 
-   Rurik Grimvault (bound captive)    -          0/0 ◆◆◆     0 yes  on his feet at the water's edge by the lean-to, hands still bound behind; legs free 
-```
-
-This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
-initiative order, current turn, actions spent, MAP step, reactions, HP, conditions and positions.
 
 ## Next likely beats
 

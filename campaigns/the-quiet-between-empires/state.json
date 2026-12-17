@@ -3,31 +3,31 @@
   "campaign": "the-quiet-between-empires",
   "title": "The Quiet Between Empires",
   "created_at": "2026-10-06T20:28:33Z",
-  "updated_at": "2026-12-17T01:35:44Z",
+  "updated_at": "2026-12-17T02:16:20Z",
   "transparency": "standard",
   "difficulty_preset": "Custom",
   "session_in_progress": true,
   "session_number": 6,
   "scene_count": 4,
-  "checkpoint_counter": 112,
+  "checkpoint_counter": 113,
   "last_checkpoint": {
-    "id": "112",
-    "name": "encounter 006 round 2, Shavi's turn: painter dead, small goblin in the flood, Rurik loose; Shavi 41/56",
-    "at": "2026-12-17T01:35:44Z",
-    "slug": "encounter-006-round-2-shavi-s-turn-painter-dead-small-goblin"
+    "id": "113",
+    "name": "encounter 006 over: the painter speared, the small one in the flood, the commando dropped by a thrown disc; Rurik free",
+    "at": "2026-12-17T02:16:20Z",
+    "slug": "encounter-006-over-the-painter-speared-the-small-one-in-the-"
   },
   "time": {
     "calendar": "golarion",
     "year": -1000,
     "month": 8,
     "day": 20,
-    "minute_of_day": 1310,
-    "elapsed_minutes": 3710
+    "minute_of_day": 1311,
+    "elapsed_minutes": 3711
   },
   "location": "a rock perch 20 ft above and 20 ft back from the goblins' lean-to, foot of the drag mark, south bank 200 yd upstream of the bend",
   "party": {
     "level": 2,
-    "xp": 280,
+    "xp": 440,
     "gold": {
       "pp": 0,
       "gp": 26,
@@ -316,7 +316,7 @@
         }
       ],
       "sheet": "characters/shavi-beifong.md",
-      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth UP from 21:50 (lasts 10 minutes, Rage of Elements p.26): AC 19, Speed 20, stone shield H4 32/32 BT 16 (not raised); Shield Block only with the stone shield. Kinetic aura UP (Channel Elements 21:50). Gravity Weapon cast 21:50 (1 minute; +2 status damage to the first Weapon Infusion blast each round). Out of armour AC 15. No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. Little Karg CACHED under earth (Base Kinesis) near the rib vantage, with a grub, trail marked for Shavi alone. Mythic held."
+      "notes": "Level 2. Breastplate CARRIED, not worn. Armor in Earth UP from 21:50 (lasts 10 minutes, to ~22:00, Rage of Elements p.26): AC 19, Speed 20, stone shield H4 32/32 BT 16 (not raised); Shield Block only with the stone shield. Kinetic aura UP. Gravity Weapon cast 21:50 (1 minute, expires ~21:51). Two goblin arrows taken in the ribs and under the arm (15 damage, 41/56). Out of armour AC 15. No healer's toolkit (left with Brunhild Ironbraid). Banished from the worked and lower levels of The Long Quiet. Languages include Goblin. Little Karg CACHED under earth (Base Kinesis) near the rib vantage, about 1.5 hours upslope, with a grub, trail marked for Shavi alone. Mythic held."
     }
   },
   "clocks": {
@@ -355,150 +355,7 @@
       "lead": "Still unreported. The herder is dead in the burnt shieling a mile above the high grazing; 56 goats loose. Shavi is now on the south side of the flooded stream."
     }
   },
-  "encounter": {
-    "name": "The painted man",
-    "objective": "Get Rurik out alive. The snatch team wants him as a mouth that talks: if a goblin gets him 60 ft off into the dark along the water, he's gone. Kill or rout the three, or make them let him go.",
-    "map": null,
-    "round": 2,
-    "turn_index": 0,
-    "started_at": "2026-12-16T21:39:24Z",
-    "combatants": [
-      {
-        "id": "shavi-beifong",
-        "name": "Shavi Beifong",
-        "side": "party",
-        "ref": "shavi-beifong",
-        "initiative": 20,
-        "initiative_natural": null,
-        "hp": null,
-        "conditions": null,
-        "dying": null,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "east end of the perch, 20 ft up; Stepping Stones steps on the face (15 ft to 5 ft up) and two disks across the scree toward the lean-to (until end of her next turn)",
-        "squad": null,
-        "persistent": [],
-        "sustained": [],
-        "level": null,
-        "notes": "",
-        "defeated": false
-      },
-      {
-        "id": "goblin-commando",
-        "name": "Goblin Commando",
-        "side": "adversary",
-        "ref": null,
-        "initiative": 18,
-        "initiative_natural": null,
-        "hp": {
-          "current": 18,
-          "max": 18,
-          "temp": 0
-        },
-        "conditions": [],
-        "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "edge of the firelight, 20 ft downstream of the lean-to at the water; ~40 ft from Shavi",
-        "squad": null,
-        "persistent": [],
-        "sustained": [],
-        "level": 1,
-        "notes": "Monster Core p.174; horsechopper reach 10, shortbow +8",
-        "defeated": false
-      },
-      {
-        "id": "goblin-warrior-a-painter-shavi-s-prey-once-marked",
-        "name": "Goblin Warrior A (painter; Shavi's prey once marked)",
-        "side": "adversary",
-        "ref": null,
-        "initiative": 7,
-        "initiative_natural": null,
-        "hp": {
-          "current": 0,
-          "max": 0,
-          "temp": 0
-        },
-        "conditions": [],
-        "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "DEAD under the lean-to (blast through the chest, round 1)",
-        "squad": "warriors",
-        "persistent": [],
-        "sustained": [],
-        "level": -1,
-        "notes": "true minion: drops to any solid hit",
-        "defeated": false
-      },
-      {
-        "id": "goblin-warrior-b-weak-surplus-over-the-crowd-cap",
-        "name": "Goblin Warrior B (Weak, surplus over the crowd cap)",
-        "side": "adversary",
-        "ref": null,
-        "initiative": 7,
-        "initiative_natural": null,
-        "hp": {
-          "current": 0,
-          "max": 0,
-          "temp": 0
-        },
-        "conditions": [],
-        "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "GONE: shouldered into the flood by Rurik, swept away into the dark (round 1)",
-        "squad": "warriors",
-        "persistent": [],
-        "sustained": [],
-        "level": -2,
-        "notes": "Weak (Monster Core p.6): -2 attack/AC/saves/Perception, -2 damage; true minion",
-        "defeated": false
-      },
-      {
-        "id": "rurik-grimvault-bound-captive",
-        "name": "Rurik Grimvault (bound captive)",
-        "side": "neutral",
-        "ref": null,
-        "initiative": null,
-        "initiative_natural": null,
-        "hp": {
-          "current": 0,
-          "max": 0,
-          "temp": 0
-        },
-        "conditions": [],
-        "dying": 0,
-        "actions_remaining": 3,
-        "actions_spent": 0,
-        "map_step": 0,
-        "reaction_available": true,
-        "reaction_used_for": null,
-        "position": "on his feet at the water's edge by the lean-to, hands still bound behind; legs free",
-        "squad": null,
-        "persistent": [],
-        "sustained": [],
-        "level": null,
-        "notes": "hands bound behind; not acting",
-        "defeated": false
-      }
-    ],
-    "log": [],
-    "telegraphed": true,
-    "telegraph_text": "The painter is at Rurik's shoulder with a knife on its belt; the commando's horsechopper reaches 10 ft and the water's edge runs off into the dark downstream."
-  },
+  "encounter": null,
   "notes": {
     "situation": "20 Arodus -1000 AR, 09:40, in a hidden fold on the south slope above the bend, rested and prepared (Focus 1/1). Armor in Earth and aura down (AC 15). Little Karg fed on grubs, asleep. No goblin trail found on the south slope; a fresh drag mark runs down to the water 200 yd upstream. Brunhild on the north side with Rurik's box and Shavi's toolkit. The Hunt for the Heir 4/6.",
     "next_beats": "Session 6 opens at 09:40 on 20 Arodus -1000 AR in a hidden bracken fold on the south slope above the bend, Shavi rested and prepared (Focus 1/1, Hero Points refresh to 1), Little Karg fed and dressed. The open decision is what to do with the infant: keep, leave for the band, trade (Brunhild wants it to ransom Rurik), Kelda, Karg and Sszarn, or out of the valley. Rurik's mark points south: three goblins, no trail. A drag mark runs into the stream 200 yd upstream. Brunhild holds the Vornshield toolkit on the north side. Stream in flood. Hunt for the Heir 4/6. Difficulty check-in due after session 6 (player named untrained social skills).",
