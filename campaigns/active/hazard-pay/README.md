@@ -8,7 +8,7 @@
 
 ## Premise
 
-unknown — intake in progress. Repeated delves into a dungeon where depth is time; death resets the run, not the levels.
+A newly licensed independent delver tries to make a living in a dungeon where depth is time, while the guilds that run the town squeeze independents out (*The Squeeze*). Death resets the run, not the levels; the deeper floors grow steadily darker.
 
 ## Where things live
 

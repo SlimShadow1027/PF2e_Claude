@@ -19,7 +19,29 @@
 
 ## The pitch
 
-_Not written yet. Intake ends with three one-page pitches; the player picks one before anything else is generated._
+**Chosen 2026-12-18: The Squeeze** (pitch A of three), with pitch B, *Survey Fraud*, kept on the
+back burner to fold in later.
+
+### The Squeeze
+- **Hook:** freshly licensed as an independent, and every guild in town wants you to fail quietly.
+- **Opening situation:** the first solo contract, a floor 2 retrieval, priced so the guild-aligned
+  merchants' rates eat the profit before the crew goes down.
+- **The opposition's plan:** a big delving guild is buying up the rescue contracts at the checkpoint
+  camps so independents' goodwill fills faster. Deeper, its outposts trade in rescued adventurers' debts.
+- **First session:** paperwork comedy at the licensing office, recruiting a crew on the cheap, then a
+  scrappy run to floor 2.
+- **What sets it apart:** the enemy is a company, and winning means becoming famous enough that they
+  would rather hire you.
+- **Flags aimed at:** 1 (fame, fortune, hedonism), 3 (new depths).
+
+### Back burner: Survey Fraud (pitch B)
+The kingdom pays bounties for verified new floors, and someone's maps are lying. The official survey is
+wrong past floor 7; a celebrity delver built a career on fraudulent surveys, and their filing errors
+became real, rerouting the dungeon. Aims at flags 2 and 3. Not canon until introduced in play.
+
+### Not chosen: Last Call at Camp Five (pitch C)
+A won stake in a failing tavern at the first checkpoint camp; cooking as the main climb; a
+guild-backed caterer after the concession.
 
 ## Premise and stakes
 

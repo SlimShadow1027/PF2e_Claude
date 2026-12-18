@@ -3,8 +3,8 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **001** intake complete
-- Rendered at: 2026-12-18T21:27:06Z
+- Checkpoint: **002** pitch chosen: The Squeeze; Free Archetype, Ancestry Paragon, Skill Paragon on
+- Rendered at: 2026-12-18T21:39:00Z
 - Session: 0 (not in session)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**

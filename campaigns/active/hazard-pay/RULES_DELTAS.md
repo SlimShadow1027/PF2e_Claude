@@ -13,8 +13,8 @@ Each of these is a published GM Core variant. `off` unless the player said yes.
 
 | Lever | Setting | Effect | Difficulty |
 |---|---|---|---|
-| Free Archetype | off | A free archetype feat at every even level | easier / more versatile |
-| Ancestry Paragon | off | A free ancestry feat at every odd level | easier |
+| Free Archetype | **on** — [GM Core p. 84](https://2e.aonprd.com/Rules.aspx?ID=2751) | A free archetype feat at every even level | easier / more versatile |
+| Ancestry Paragon | **on** — [Gamemastery Guide p. 194](https://2e.aonprd.com/Rules.aspx?ID=1337) (legacy; not reprinted in GM Core). Two ancestry feats at 1st level, then one at every odd level. Used with Remaster ancestry feats | A free ancestry feat at every odd level | easier |
 | Dual Class | off | Build as two classes at once | much easier — strong for one-PC play |
 | Automatic Bonus Progression | **on** — [GM Core](https://2e.aonprd.com/Rules.aspx?ID=2741) | Item bonuses come from level instead of gear | smooths gear dependence |
 | Proficiency Without Level | off | Removes level from proficiency; flattens the math | wider level range stays relevant |
@@ -80,6 +80,7 @@ Anything here is this table's invention and is marked as such.
 | **Checkpoint shortcuts** | A checkpoint camp, once reached, can be the start of a later run | Roguelite progression | easier |
 | **Persistent map, filing errors** | Drawn floors keep their layout; undrawn space reshuffles each delve from real table rolls. End-of-floor mapping check: success locks as seen; failure adds a rolled error (half helpful, half annoying); critical failure makes the error a real problem. Skill and DC set at world build | Map as permanent progress | neutral |
 | **Per-delve boosts** | Temporary boosts above base (mostly from cooked monster meals) and some magic items last until the party surfaces. Meal effects use existing bonus types (status, resistance, temp HP, senses) so they never stack outside the rules. Exact table set at world build | Common but temporary power | easier within a run |
+| **Skill Paragon** | **Homebrew**, modelled on Ancestry Paragon: one extra skill feat at 1st level and at every odd level. Player characters only (hero and Fighter), not sidekicks | Player asked for it; no official rule exists | easier / more versatile |
 | **Depth = time; camps age with depth** | Each checkpoint camp is an outpost from an earlier era; shop item level tracks depth | Better gear deeper | neutral |
 
 ### True minion mode
@@ -95,3 +96,4 @@ change and not a math change.
 | Date (real) | In-world date | What changed | Why |
 |---|---|---|---|
 | 2026-12-18 | not yet set | Campaign created with the Standard preset; intake levers and house rules set | intake |
+| 2026-12-18 | not yet set | Free Archetype, Ancestry Paragon (legacy) and homebrew Skill Paragon turned on | player's request after intake |
