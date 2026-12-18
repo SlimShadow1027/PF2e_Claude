@@ -31,7 +31,7 @@ See `system/03-difficulty-and-solo-levers.md` for what each one is for.
 
 | Lever | Setting |
 |---|---|
-| Party shape | troupe-style: the player runs the hero and a Fighter in combat (GM voices the Fighter in scenes), plus 1–2 GM-run sidekicks |
+| Party shape | troupe-style: the player runs the hero and Dolf (Fighter) in combat, the GM voices Dolf in scenes; 2 GM-run sidekicks (Tansy, Ithiliel); party size 4 for budgets |
 | GM-run ally built as a full PC | off |
 | Rotating guest ally per arc | off |
 
@@ -155,7 +155,8 @@ merchants sell at list price but stock fewer of the top-level items (`pf2e.py se
 
 ### Sidekicks
 GM-run sidekicks use published **NPC Core** stat blocks, cited by name and level, reskinned where a
-block names a Golarion deity or place. A sidekick stays at **party level − 1**: to level one up,
-apply the Elite adjustment (Monster Core) to its current block, or move to a higher NPC Core block
-for the same role; beyond that, rebuild from the GM Core creature-building benchmarks with the
-tables cited.
+block names a Golarion deity, place or ancestry (numbers unchanged). A sidekick sits at **party level**
+and counts as a full party member for encounter budgets (the crew is a party of 4:
+`pf2e.py encounter --party-size 4`). To shift a block by one level use the Elite or Weak adjustment
+(Monster Core p. 7); beyond that, move to a higher NPC Core block for the same role, or rebuild from the
+GM Core creature-building benchmarks with the tables cited.
