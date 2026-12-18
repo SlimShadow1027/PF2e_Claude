@@ -2,7 +2,7 @@
 
 - **Status:** Active
 - **Level range:** 1–10
-- **Party:** unknown — not built yet (hero and a second player-run character, with 1–2 GM-run companions)
+- **Party:** the hero (player; likely a ranged Ranger, not built yet), Dolf Emberhand (player's second character; dwarf Fighter, cook and shield), with GM-run sidekicks Tansy Underbough (halfling forager) and Ithiliel Crowe (aiuvarin dark-magic caster)
 - **Setting / region:** an original world: a kingdom that lives off adventurers, beside a roguelite megadungeon
 - **Last session:** none yet
 
