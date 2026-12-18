@@ -7,7 +7,7 @@
 - **Start date:** not yet decided (original world; calendar to be set at world build)
 - **Shape:** a roguelite megadungeon — repeated delves into one dungeon, reset on death, with permanent progress (levels, map, checkpoints) carried between runs
 - **Expected level range:** 1–10, over roughly 30 floors (may extend later)
-- **Advancement:** not yet decided
+- **Advancement:** XP as written (1000 XP per level, awarded per encounter). Review the pace at the first checkpoint (floor 5) against the floor count: 30 floors over levels 1–10 is roughly one level per three floors
 - **Genre:** dungeon crawl, with a light exploration/hexcrawl supply layer on the surface
 - **Tone:** semi-serious with lighthearted stakes and regular comic relief; no world-changing events — adventuring as a working day ("an office job" vibe)
 - **Lethality:** death resets the run, not the campaign (see Intake answers); exact dying rules not yet decided
@@ -31,14 +31,17 @@ _Not written yet. Intake ends with three one-page pitches; the player picks one 
 
 Why is this character the one who acts?
 
-_Not yet decided._
+**Self-employment against the guilds.** The hero is trying to delve independently rather than
+join a guild. That is hard to sustain: specific merchants aligned with the guilds (or friendly
+to them) charge independents steep rates. Framing: obligation-lite money pressure, plus
+stubbornness.
 
 ## Party structure
 
 - **Characters the player controls:** 2 — the hero (fully the player's), and a second character
   the player runs in combat while the GM largely voices them in scenes
-- **Characters the GM runs:** 1–2 companions (full PCs or sidekicks: not yet decided), plus
-  occasional NPC allies
+- **Characters the GM runs:** 1–2 companions built as **sidekicks**, plus occasional NPC allies
+- **The second character:** a simple but effective **Fighter**
 - **Ally status:** none yet
 
 See `system/03-difficulty-and-solo-levers.md` for what each party shape does to the math.
@@ -47,11 +50,11 @@ See `system/03-difficulty-and-solo-levers.md` for what each party shape does to 
 
 | Assumption | Decision |
 |---|---|
-| Gods and religion | not yet decided |
+| Gods and religion | Gods are distant and mostly bureaucratic; they matter chiefly as the source of powers granted to mortals (divine, arcane or otherwise) |
 | Planes and afterlife | not yet decided |
-| Ancestries present | not yet decided |
-| Magic prevalence | not yet decided |
-| Technology level | not yet decided |
+| Ancestries present | Player Core ancestries on the surface (dwarf, elf, gnome, goblin, halfling, human, leshy, orc, plus its versatile heritages); more exotic ancestries appear deeper down. Player asked for "PHB core"; converted to the Remaster Player Core list |
+| Magic prevalence | Simple magic is common on the surface; truly powerful magic and its users live deeper and are rare on the surface or the low floors |
+| Technology level | Standard fantasy on the surface; firearms and other inventions are magitech dragged up from below |
 
 ## Themes to keep returning to
 
