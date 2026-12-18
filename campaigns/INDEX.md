@@ -16,7 +16,7 @@ then regenerate; do not hand-edit this file. To change a campaign's status, run
 | Campaign | Level range | Party | Setting / region | Last session |
 |---|---|---|---|---|
 | [Stranger in a Strange Land](inactive/stranger-in-a-strange-land/README.md) | 2–20 (the protagonist starts at level 2) | unknown — the protagonist has not been built yet (one player character; character creation at level 2 is the next step) | an original world (standalone, no shared world), opening in Hohenwald, a highland frontier march | none yet — intake finished 2026-11-25; no session has been played |
-| [Third Beginnings](inactive/third-beginnings/README.md) | 1 to roughly 5–8 (party is level 1) | Karsa (player; human Cleric of Irori/Monk, dual class, mythic) with Vessa Tarn (GM-run ally, human Ranger) | Golarion, Varisia, 4725 AR — Roderic's Cove and the sea caves beneath it (shared world `worlds/varisia`) | 2026-10-03 — session 1 started and was never closed; no session log was written (date is the last update to `state.json`) |
+| [Third Beginnings](inactive/third-beginnings/README.md) | 1 to roughly 5–8 (party is level 1) | Karsa (player; human Cleric of Irori/Monk, dual class, mythic) with Vessa Tarn (GM-run ally, human Ranger) | Golarion, Varisia, 4725 AR — Roderic's Cove and the sea caves beneath it (shared world `worlds/varisia`) | 2026-09-30 — session 1, *I Want In* (paused after two scenes; closed 2026-12-18) |
 
 ## Archived — finished or abandoned, kept for reference
 
