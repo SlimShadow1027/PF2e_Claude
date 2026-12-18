@@ -3,9 +3,9 @@
 > Rendered from `state.json` by `tools/state.py render`. **Do not hand-edit this file.**
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
-- Checkpoint: **004** Vessa Tarn built; Roderic legends written; Cove and Sump Door in the gazetteer
-- Rendered at: 2026-10-03T17:15:54Z
-- Session: 1 (in progress)
+- Checkpoint: **005** session 1: I Want In (closed; campaign inactive)
+- Rendered at: 2026-12-18T20:15:32Z
+- Session: 1 (not in session)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
 
@@ -14,7 +14,7 @@
 - **Where:** Roderic's Cove — the lee of an upturned dory, up the shingle away from the windlass queue
 - **When:** 1 Abadius 4725 AR, 08:35
 
-Session 1, scene 2 end. Karsa has committed out loud: 'I want in.' Vessa has described the collapse and named the blocking problem — her own 40 seconds of air. The two of them want different outcomes and both know it.
+Session 1 closed at scene 2 end (campaign set inactive 2026-12-18). Karsa has committed out loud: 'I want in.' Vessa has described the collapse and named the blocking problem: her own 40 seconds of air. The two want different outcomes and both know it.
 
 ## Party
 
