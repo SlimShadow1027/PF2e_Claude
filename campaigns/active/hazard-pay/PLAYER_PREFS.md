@@ -7,9 +7,10 @@ any line mid-game with one sentence (`meta: ...`).
 
 These outrank everything else in this repository, including flags.
 
-- **Lines** (never appears, at all): _Not asked yet. Ask plainly, once, during intake._
-- **Veils** (happens, off-screen, not described): _Not asked yet._
-- **Check in before:** _Not asked yet._
+- **Lines** (never appears, at all): none named by the player (2026-12-18: "none beyond your own limitations"). The GM's own limits still apply: sexual content is never explicit.
+- **Veils** (happens, off-screen, not described): none named.
+- **Check in before:** none named.
+- **Tone by depth (player's request, not a boundary):** horror, exploitation, betrayal, man-eating and madness-inducing monsters are wanted, escalating with depth — light near the surface, grim by floor 20, grimdark by floor 30. See `CAMPAIGN.md` Tone.
 
 ## Transparency
 
@@ -24,20 +25,21 @@ These outrank everything else in this repository, including flags.
 
 ## Narration
 
-- **Length:** not yet decided
-- **Prose vs. bullets:** not yet decided
-- **Person:** second person
+- **Length:** generally low prose, especially basic exploring. More detail at combat openings, enough to convey terrain and layout. A few significant events get incredible detail and poetic licence
+- **Prose vs. bullets:** prose for scenes, bullets for mechanics
+- **Person:** second person — treat the player as the character, except for out-of-character or above-the-table talk
 - **Tense:** present
-- **Name the rules being applied:** not yet decided
-- **Offer tactical suggestions:** not yet decided
-- **Remind the player of available actions and feats:** not yet decided
+- **Name the rules being applied:** yes, and **link the rule** (Archives of Nethys) when discussing rules or ruling on something the player tries
+- **Offer tactical suggestions:** short options in three focuses — **damage** (which weapon, feat or option has better odds, even with a penalty), **goal** (movement toward the objective when killing isn't the point; warnings on position or timing), **defense** (avoiding or reducing damage when the risk is great)
+- **Remind the player of available actions and feats:** folded into the tactical options above
+- **Enemy HP:** vague descriptors, but always say **bloodied** when an enemy reaches half HP or less (the player may design conditions keyed to it)
 
 ## Session rhythm
 
-- **Typical sitting:** not yet decided
-- **Target scene count:** not yet decided
-- **Open with:** trailer (trailer / cold open)
-- **Aim for a cliffhanger:** not yet decided
+- **Typical sitting:** a couple of hours, up to about four
+- **Target scene count:** GM proposes 6–10 per sitting; correct by experience
+- **Open with:** a short recap of the previous run
+- **Aim for a cliffhanger:** occasionally
 - **Checkpoint aggressiveness:** as specified in system/05-checkpoint-protocol.md
 
 The scene budget is a steering aid, never a timer. It never truncates a scene. See
@@ -45,9 +47,9 @@ The scene budget is a steering aid, never a timer. It never truncates a scene. S
 
 ## Between-session world prep
 
-- **Off-screen turns:** off (off by default)
-- **Cadence:** —
-- **`world_pace`:** steady (glacial / slow / steady / brisk / runaway)
+- **Off-screen turns:** on, minor only — calendar events move forward, merchants change inventory, people get lost or go down themselves while the party is in camp. Nothing story-significant
+- **Cadence:** between sessions
+- **`world_pace`:** slow (glacial / slow / steady / brisk / runaway)
 - **Cap per pass:** 3 clocks and factions
 
 Pausing or deleting the off-screen turn costs nothing — the framework works identically

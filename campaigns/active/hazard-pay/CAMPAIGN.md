@@ -3,14 +3,14 @@
 - **Slug:** hazard-pay
 - **Created:** 2026-12-18
 - **World:** none
-- **Era:** not yet decided (original world)
+- **Era:** not yet decided (original world; set at world build)
 - **Start date:** not yet decided (original world; calendar to be set at world build)
 - **Shape:** a roguelite megadungeon — repeated delves into one dungeon, reset on death, with permanent progress (levels, map, checkpoints) carried between runs
 - **Expected level range:** 1–10, over roughly 30 floors (may extend later)
 - **Advancement:** XP as written (1000 XP per level, awarded per encounter). Review the pace at the first checkpoint (floor 5) against the floor count: 30 floors over levels 1–10 is roughly one level per three floors
 - **Genre:** dungeon crawl, with a light exploration/hexcrawl supply layer on the surface
-- **Tone:** semi-serious with lighthearted stakes and regular comic relief; no world-changing events — adventuring as a working day ("an office job" vibe)
-- **Lethality:** death resets the run, not the campaign (see Intake answers); exact dying rules not yet decided
+- **Tone:** a gradient by depth. Surface and shallow floors: semi-serious, lighthearted stakes, regular comic relief, no world-changing events — adventuring as a working day ("an office job" vibe). It darkens with depth: by floor 20, morally questionable people who take advantage of vulnerable adventurers or betray them, and monsters that eat people or drive them insane. By floor 30, truly grimdark — "the quick or the dead", with a few beacons of light scattered about, some more real than others
+- **Lethality:** dying works as written, but death resets the run rather than ending the character (see `RULES_DELTAS.md` house rules)
 - **Setting:** fully original. A fairly successful kingdom near the dungeon that makes its fortune on adventurers; it is the remnant of the original sources of some of the shallowest floors
 
 > `World:` names a folder under `worlds/`, or `none` for a standalone campaign. A campaign

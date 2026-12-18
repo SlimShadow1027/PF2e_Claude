@@ -15,7 +15,9 @@ only and are never treated as established elements of this campaign.
 
 | # | The request, in the player's words | Heat | Status | Where it has been seeded |
 |---|---|---|---|---|
-| | | | | |
+| 1 | "Fame fortune and hedonism." | burning (player: hottest) | open | — |
+| 2 | "Mapping new floors" | burning (player: hot) | open | — |
+| 3 | "Reaching a new depth or finding a lost/undiscovered relic or room" | warm (player: mildly hot) | open | — |
 
 - **Heat:** `burning` (aim at it now) / `warm` (soon) / `someday` (whenever it fits)
 - **Status:** `open` / `set up` / `paid off` / `retired`

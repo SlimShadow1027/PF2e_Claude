@@ -6,8 +6,8 @@ touched, plus anything that diverges locally.
 
 ## Where we are
 
-- **Region:** not yet decided
-- **Home base:** not yet decided
+- **Region:** an original kingdom beside the dungeon, fairly successful, which makes its fortune on adventurers. It is the remnant of the original sources of some of the shallowest floors. Name set with the chosen pitch
+- **Home base:** the kingdom's delving town at the dungeon mouth, where the hero tries to work independent of the guilds. Details set with the chosen pitch
 
 ## Settlements
 
