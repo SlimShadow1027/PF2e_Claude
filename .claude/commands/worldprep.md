@@ -8,7 +8,7 @@ Run one off-screen turn, following `system/18-between-session-prep.md` in full.
 
 ```
 python3 tools/state.py --campaign <slug> get session_in_progress
-git status --porcelain -- campaigns/<slug>
+git status --porcelain -- campaigns/<status>/<slug>
 ```
 
 If `session_in_progress` is `true`, or `git status` prints anything at all, **stop**. Change
@@ -36,4 +36,4 @@ not roll.
 
 Finish by showing the player the **world pulse** only: one spoiler-free paragraph of what they
 could plausibly have heard through rumour. Everything else stays in
-`campaigns/<slug>/gm-private/prep/`.
+`campaigns/<status>/<slug>/gm-private/prep/`.

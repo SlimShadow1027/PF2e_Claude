@@ -73,7 +73,7 @@ be contradicted but also is not treated as something their character has heard.
 With a message naming the in-world time that passed:
 
 ```
-git add -A campaigns/<slug>
+git add -A campaigns/<status>/<slug>
 git commit -m "off-screen turn 003: nine days pass"
 ```
 
@@ -108,7 +108,7 @@ Before doing anything else:
 
 ```
 python3 tools/state.py --campaign <slug> get session_in_progress
-git status --porcelain -- campaigns/<slug>
+git status --porcelain -- campaigns/<status>/<slug>
 ```
 
 If `session_in_progress` is `true`, or `git status` returns any line, **stop**. Print why, change
@@ -130,7 +130,7 @@ diff /tmp/pcs-before.json /tmp/pcs-after.json && diff /tmp/party-before.json /tm
 ```
 
 If the diff is not empty, the pass broke its first rule. Revert it —
-`git checkout -- campaigns/<slug>` — and say what it tried to change.
+`git checkout -- campaigns/<status>/<slug>` — and say what it tried to change.
 
 ---
 
@@ -176,7 +176,7 @@ Then the mechanical recap, then play.
 
 ```
 python3 tools/state.py --campaign <slug> get session_in_progress   # must be false
-git status --porcelain -- campaigns/<slug>                          # must be empty
+git status --porcelain -- campaigns/<status>/<slug>                          # must be empty
 ```
 
 Then follow steps 1–7 above. `/worldprep` is the slash command.
@@ -197,7 +197,7 @@ repository. You are the GM. Do not narrate to a player; nobody is reading this l
 
 FIRST, the concurrency guard. Run both of these:
   python3 tools/state.py --campaign <CAMPAIGN-SLUG> get session_in_progress
-  git status --porcelain -- campaigns/<CAMPAIGN-SLUG>
+  git status --porcelain -- campaigns/<status>/<CAMPAIGN-SLUG>
 If session_in_progress is true, or git status prints anything at all, STOP. Change nothing,
 say why you stopped, and end the turn. Do not work around it.
 
@@ -207,7 +207,7 @@ THEN read, in this order:
   python3 tools/brief.py --campaign <CAMPAIGN-SLUG>
     (state, prefs, flags, rules, canon, clocks, quests, roster, the last session — in one read;
     open a full file only where the brief points at it)
-  the most recent file in campaigns/<CAMPAIGN-SLUG>/gm-private/prep/, if any
+  the most recent file in campaigns/<status>/<CAMPAIGN-SLUG>/gm-private/prep/, if any
 Honour the `world_pace` and the per-pass cap in PLAYER_PREFS.md. If off-screen turns are
 switched off there, stop and say so.
 
@@ -219,7 +219,7 @@ THEN do one bounded pass:
   2. Decide what each active faction and significant NPC did with the time, driven by the goals
      already in their files rather than by what would be dramatic.
   3. Update npcs/ROSTER.md and the affected NPC files: status, location, disposition.
-  4. Write campaigns/<CAMPAIGN-SLUG>/gm-private/prep/NNN-YYYY-MM-DD.md from
+  4. Write campaigns/<status>/<CAMPAIGN-SLUG>/gm-private/prep/NNN-YYYY-MM-DD.md from
      templates/gm-private/prep/_PREP_TEMPLATE.md — what moved and why, consequences the player
      will notice, three concrete hooks, two or three encounter options at the current level with
      objectives attached, NPCs who have moved, pending consequences, proposals needing approval,

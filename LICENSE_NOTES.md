@@ -9,7 +9,7 @@ the tables needed to run the procedures. It is not a rulebook and it is not a su
 
 - **No stat blocks.** `templates/bestiary/_CREATURE_TEMPLATE.md` is an empty form with a required
   `Source:` line. Every creature actually used in a campaign is written into
-  `campaigns/<slug>/bestiary/` by the person running it, from material they own, cited by name,
+  `campaigns/<status>/<slug>/bestiary/` by the person running it, from material they own, cited by name,
   source and level. `tools/validate.py` fails a bestiary file with no source.
 - **No spell, feat, item, class or ancestry text.** Look those up in the books or on Archives of
   Nethys.

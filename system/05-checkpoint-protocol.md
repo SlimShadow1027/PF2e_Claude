@@ -26,7 +26,7 @@ The player types `checkpoint`. That is the whole trigger; no confirmation is nee
 
 ## What a checkpoint contains
 
-Written to `campaigns/<slug>/checkpoints/NNN-<slug>.md` by
+Written to `campaigns/<status>/<slug>/checkpoints/NNN-<slug>.md` by
 `python3 tools/state.py --campaign <slug> checkpoint "<message>"`:
 
 1. **The full `state.json` at that moment**, embedded in a fenced JSON block between
@@ -64,7 +64,7 @@ taking a new one, not by rewriting an old one.
 2. Re-renders `CHECKPOINT.md`.
 3. Writes the immutable snapshot.
 4. Regenerates `dashboard.html`.
-5. `git add -A campaigns/<slug>` and commits as `checkpoint NNN: <message>`.
+5. `git add -A campaigns/<status>/<slug>` and commits as `checkpoint NNN: <message>`.
 
 The commit therefore includes `state.json`, the rendered `CHECKPOINT.md`, the snapshot, the
 dashboard, **and the roll-log lines produced since the last checkpoint** — which is what makes
@@ -92,15 +92,15 @@ Because each checkpoint is a commit, `git diff` between two of them answers "wha
 changed" precisely:
 
 ```
-git log --oneline -- campaigns/<slug>
-git diff <sha-a> <sha-b> -- campaigns/<slug>/state.json
+git log --oneline -- campaigns/<status>/<slug>
+git diff <sha-a> <sha-b> -- campaigns/<status>/<slug>/state.json
 ```
 
 If the snapshot files are ever inconsistent — a hand-edit, a partial write — fall back to git:
 
 ```
-git log --oneline -- campaigns/<slug>/checkpoints/007-*.md
-git restore --source <that-sha> -- campaigns/<slug>
+git log --oneline -- campaigns/<status>/<slug>/checkpoints/007-*.md
+git restore --source <that-sha> -- campaigns/<status>/<slug>
 ```
 
 `restore` says this in its own error message when the snapshot will not parse.

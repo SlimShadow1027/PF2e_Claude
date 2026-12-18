@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""new_campaign.py — scaffold `campaigns/<slug>/` from `templates/`.
+"""new_campaign.py — scaffold `campaigns/active/<slug>/` from `templates/` and list it in INDEX.md.
 
 Every `{{PLACEHOLDER}}` is filled with a neutral default so a fresh campaign folder holds no
 unreplaced placeholder the moment it is created. The intake interview
@@ -26,7 +26,8 @@ from typing import Any, Sequence
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from roll import atomic_write, campaign_dir, repo_root, utc_now  # noqa: E402
+from roll import atomic_write, campaign_dir, campaign_rel, repo_root, utc_now  # noqa: E402
+import campaigns as coll  # noqa: E402
 import pf2e  # noqa: E402
 import state as st  # noqa: E402
 
@@ -154,7 +155,7 @@ def scaffold(title: str, slug: str, overrides: dict[str, str], force: bool) -> t
     cdir = campaign_dir(slug)
     if cdir.exists() and not force:
         raise SystemExit(
-            f"new_campaign.py: campaigns/{slug}/ already exists. Pass --force only if you mean to "
+            f"new_campaign.py: {campaign_rel(slug)}/ already exists. Pass --force only if you mean to "
             "overwrite a live campaign's files."
         )
 
@@ -247,7 +248,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         if hits:
             leftovers.append(f"{p.relative_to(repo_root())}: {', '.join(hits)}")
 
-    print(f"\ncampaigns/{slug}/ created from templates/ — {len(written)} file(s)")
+    coll.cmd_index(argparse.Namespace(check=False))
+
+    print(f"\n{campaign_rel(slug)}/ created from templates/ — {len(written)} file(s)")
     for w in written:
         print(f"  + {w}")
     print()
@@ -269,10 +272,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     print("decided yet; the defaults exist so the scaffold is valid, not so it is finished.")
 
     if args.commit:
-        subprocess.run(["git", "add", "-A", f"campaigns/{slug}"], cwd=str(repo_root()), check=False)
+        rel = campaign_rel(slug)
+        subprocess.run(["git", "add", "-A", rel, "campaigns/INDEX.md"], cwd=str(repo_root()), check=False)
         subprocess.run(["git", "commit", "-q", "-m", f"new campaign: {args.title}", "--",
-                        f"campaigns/{slug}"], cwd=str(repo_root()), check=False)
-        print(f"\ncommitted campaigns/{slug}/")
+                        rel, "campaigns/INDEX.md"], cwd=str(repo_root()), check=False)
+        print(f"\ncommitted {rel}/ and campaigns/INDEX.md")
     return 0
 
 

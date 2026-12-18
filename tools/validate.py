@@ -26,7 +26,9 @@ from typing import Any, Iterable, Sequence
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from roll import campaign_dir, list_campaigns, repo_root, world_dir  # noqa: E402
+from roll import (STATUSES, campaign_dir, campaign_locations, campaign_rel, campaigns_root,  # noqa: E402
+                  list_campaigns, repo_root, world_dir)
+import campaigns as coll  # noqa: E402
 import pf2e  # noqa: E402
 import state as st  # noqa: E402
 import world as wd  # noqa: E402
@@ -67,13 +69,19 @@ class Report:
 def check_campaign(slug: str, r: Report) -> None:
     cdir = campaign_dir(slug)
     if not cdir.is_dir():
-        r.error(f"no campaign folder at campaigns/{slug}")
+        r.error(f"no campaign folder for {slug!r} under campaigns/{{{','.join(STATUSES)}}}/")
         return
+    found = campaign_locations(slug)
+    if len(found) > 1:
+        r.error(f"{slug!r} is in more than one status folder: "
+                + ", ".join(str(p.relative_to(repo_root())) for p in found) + " — a campaign has exactly one status")
+    for prob in coll.readme_problems(slug):
+        r.warn(f"{campaign_rel(slug)}/{prob}")
 
     # -- state.json ------------------------------------------------------------
     spath = cdir / "state.json"
     if not spath.exists():
-        r.error(f"campaigns/{slug}/state.json is missing — the canonical state has nowhere to live")
+        r.error(f"{campaign_rel(slug)}/state.json is missing — the canonical state has nowhere to live")
         return
     try:
         data = json.loads(spath.read_text(encoding="utf-8"))
@@ -86,7 +94,7 @@ def check_campaign(slug: str, r: Report) -> None:
         r.warn(f"state.json schema_version is {data.get('schema_version')}, this tooling writes "
                f"{st.SCHEMA_VERSION}")
     if data.get("campaign") != slug:
-        r.error(f"state.json says campaign {data.get('campaign')!r} but lives in campaigns/{slug}")
+        r.error(f"state.json says campaign {data.get('campaign')!r} but lives in {campaign_rel(slug)}")
     if data.get("transparency") not in ("glass", "standard", "mystery"):
         r.error(f"transparency mode {data.get('transparency')!r} is not one of glass/standard/mystery")
 
@@ -156,7 +164,7 @@ def check_campaign(slug: str, r: Report) -> None:
 
         sheet = pc.get("sheet") or f"characters/{key}.md"
         if not (cdir / sheet).exists():
-            r.error(f"{name} is in state.json but has no sheet file at campaigns/{slug}/{sheet}")
+            r.error(f"{name} is in state.json but has no sheet file at {campaign_rel(slug)}/{sheet}")
 
     if not (data.get("pcs") or {}):
         r.warn("state.json holds no characters yet")
@@ -212,7 +220,7 @@ def check_campaign(slug: str, r: Report) -> None:
         if enc.get("combatants") and not 0 <= idx < len(enc["combatants"]):
             r.error(f"the live encounter's turn_index {idx} is outside its combatant list")
         if enc.get("map") and not (cdir / "maps" / f"{enc['map']}.md").exists():
-            r.warn(f"the encounter names map {enc['map']!r} but campaigns/{slug}/maps/{enc['map']}.md "
+            r.warn(f"the encounter names map {enc['map']!r} but {campaign_rel(slug)}/maps/{enc['map']}.md "
                    "does not exist")
 
     # -- CHECKPOINT.md in sync -------------------------------------------------
@@ -241,7 +249,7 @@ def check_campaign(slug: str, r: Report) -> None:
                 "characters/PARTY.md", "encounters/history.md", "logs/loot.md",
                 "gm-private/README.md"):
         if not (cdir / rel).exists():
-            r.warn(f"campaigns/{slug}/{rel} is missing")
+            r.warn(f"{campaign_rel(slug)}/{rel} is missing")
 
     # -- placeholders ----------------------------------------------------------
     for p in sorted(cdir.rglob("*.md")):
@@ -449,6 +457,15 @@ def check_repo(r: Report) -> None:
     for rel in ("system", "tools", "templates", ".claude/commands"):
         if not (root / rel).is_dir():
             r.warn(f"{rel}/ is missing")
+    # The collection: only status folders (and `_`-prefixed non-campaigns) under campaigns/.
+    croot = campaigns_root()
+    if croot.is_dir():
+        for p in sorted(croot.iterdir()):
+            if p.is_dir() and p.name not in STATUSES and not p.name.startswith(("_", ".")):
+                r.error(f"campaigns/{p.name}/ is not in a status folder; move it to "
+                        f"campaigns/<{'|'.join(STATUSES)}>/{p.name}/ (tools/campaigns.py cannot see it)")
+    for prob in coll.index_problems():
+        r.warn(f"{prob} — run `python3 tools/campaigns.py index`")
     # Nothing campaign-specific outside campaigns/.
     campaigns = list_campaigns()
     for d in ("system", "templates", "tools", ".claude"):
@@ -465,7 +482,7 @@ def check_repo(r: Report) -> None:
             for slug in campaigns:
                 if slug in ("test-run",) or slug.startswith("."):
                     continue
-                if re.search(rf"campaigns/{re.escape(slug)}\b", text):
+                if re.search(rf"campaigns/(?:[a-z]+/)?{re.escape(slug)}\b", text):
                     r.warn(f"{p.relative_to(root)} names the campaign {slug!r}; the root-level files "
                            "must stay campaign-agnostic (an example in prose is fine, a dependency is not)")
     if not r.errors:

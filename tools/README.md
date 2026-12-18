@@ -11,9 +11,10 @@ install. Every tool runs as `python3 tools/<name>.py`.
 | Tool | Job |
 |---|---|
 | `roll.py` | The dice engine and the append-only audit log. The only source of random numbers. |
-| `state.py` | The only writer of `campaigns/<slug>/state.json`. Also renders `CHECKPOINT.md`, takes checkpoints, makes the git commit, and restores. |
+| `state.py` | The only writer of `campaigns/<status>/<slug>/state.json`. Also renders `CHECKPOINT.md`, takes checkpoints, makes the git commit, and restores. |
 | `pf2e.py` | The rules tables as data, each with a `Source:` line. Encounter budgets, treasure, DCs, the calendar. |
-| `new_campaign.py` | Scaffolds `campaigns/<slug>/` from `templates/`. |
+| `new_campaign.py` | Scaffolds `campaigns/active/<slug>/` from `templates/` and adds it to `campaigns/INDEX.md`. |
+| `campaigns.py` | The collection: `list`, `index` (regenerate `campaigns/INDEX.md` from each campaign's `README.md`), and `move <slug> <status>` (git mv between `active/`, `inactive/`, `archived/`). |
 | `validate.py` | Catches mechanical drift. Run it when something feels off, and before a long session. |
 | `oracle.py` | Yes/no questions on a published likelihood ladder, scene checks, meaning tables, quantities. |
 | `world.py` | The optional shared-setting layer under `worlds/`: promotion, date-gated reads, legacy records. |
@@ -201,7 +202,7 @@ python3 tools/world.py timeline verdant-reach
 
 ## The log format
 
-One JSON object per line in `campaigns/<slug>/logs/rolls.jsonl`, append-only, never rewritten.
+One JSON object per line in `campaigns/<status>/<slug>/logs/rolls.jsonl`, append-only, never rewritten.
 The fields that matter when reading it back:
 
 | Field | Means |

@@ -2,7 +2,7 @@
 """analyze.py — read the roll log back and say what it shows.
 
 An audit log is only worth keeping if something reads it. This reports over
-`campaigns/<slug>/logs/rolls.jsonl`, writes `logs/dice-audit.md`, and prints a summary.
+`campaigns/<status>/<slug>/logs/rolls.jsonl`, writes `logs/dice-audit.md`, and prints a summary.
 
 The section that matters is **fairness**, and specifically the public-versus-private split:
 if secret checks and enemy saves drift favourable or unfavourable relative to public rolls,

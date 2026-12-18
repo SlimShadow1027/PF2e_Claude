@@ -3,7 +3,7 @@
 
 Scrolling terminal history to find current HP mid-combat is the worst part of playing this
 way, so this renders `state.json` plus a few Markdown files into
-`campaigns/<slug>/dashboard.html`.
+`campaigns/<status>/<slug>/dashboard.html`.
 
 - **Read-only.** The dashboard reflects state and never writes it. Every edit goes through
   `tools/state.py`; `state.json` stays the single source of truth.
@@ -27,7 +27,7 @@ from typing import Any, Sequence
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from roll import atomic_write, campaign_dir, repo_root, utc_now  # noqa: E402
+from roll import atomic_write, campaign_dir, campaign_rel, repo_root, utc_now  # noqa: E402
 import pf2e  # noqa: E402
 import state as st  # noqa: E402
 
@@ -516,7 +516,7 @@ def render(slug: str) -> str:
         a("</ul></div>")
 
     a("<footer>")
-    a(f"Rendered by <code>tools/dashboard.py</code> from <code>campaigns/{esc(slug)}/state.json</code>. "
+    a(f"Rendered by <code>tools/dashboard.py</code> from <code>{esc(campaign_rel(slug))}/state.json</code>. "
       "Regenerated at every checkpoint. Nothing on this page is fetched from the network, and nothing "
       "on it writes state.")
     a("</footer>")

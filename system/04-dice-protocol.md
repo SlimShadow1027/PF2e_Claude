@@ -198,7 +198,7 @@ apply, neither does, and `roll.py` refuses the combination rather than silently 
 
 ## The audit log
 
-`campaigns/<slug>/logs/rolls.jsonl`, one JSON object per line, append-only. Never edited,
+`campaigns/<status>/<slug>/logs/rolls.jsonl`, one JSON object per line, append-only. Never edited,
 never pruned, never rewritten. It is committed alongside the state it produced at each
 checkpoint, which makes the trail tamper-evident and not merely append-only: an altered past
 line changes a commit that is already in the history.

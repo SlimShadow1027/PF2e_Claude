@@ -11,8 +11,12 @@ Create a new campaign. Two steps, and the second is the long one.
 python3 tools/new_campaign.py "$ARGUMENTS"
 ```
 
-Every `{{PLACEHOLDER}}` is filled with a neutral "not yet decided" default and the tool proves it
+The folder is created at `campaigns/active/<slug>/` and listed in `campaigns/INDEX.md`. Every
+`{{PLACEHOLDER}}` is filled with a neutral "not yet decided" default and the tool proves it
 by scanning the result. Those defaults exist so the scaffold is valid, not so it is finished.
+
+Fill in the campaign's `README.md` (level range, setting, premise, and party once characters
+exist) as intake answers arrive, then run `python3 tools/campaigns.py index`.
 
 **2. Run the intake interview** from `system/01-campaign-intake.md`.
 

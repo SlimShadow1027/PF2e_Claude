@@ -102,7 +102,7 @@ player's own machine. **There is no path by which this session can read that cam
 files.** So a join needs one of these, and it is the player's call:
 
 1. **Share the repository.** The other session clones or pulls
-   `slimshadow1027/pf2e_claude`, and its campaign lives in `campaigns/<its-slug>/` beside
+   `slimshadow1027/pf2e_claude`, and its campaign lives in `campaigns/<status>/<its-slug>/` beside
    this one. Both then read the same `worlds/varisia/`, and `world.py as-of` gates each one
    by its own in-world date. This is what the shared-world layer was built for and it is the
    only option where the two stay in sync by themselves.

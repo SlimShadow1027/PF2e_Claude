@@ -30,7 +30,7 @@ a newcomer needs to know._
 ## The rules that keep this layer clean
 
 - **Nothing live is ever written here.** No hit points, coins, inventory, conditions,
-  positions, checkpoints or roll logs. Those stay in `campaigns/<slug>/` permanently.
+  positions, checkpoints or roll logs. Those stay in `campaigns/<status>/<slug>/` permanently.
 - **Writes happen only at promotion points** — an arc concludes, a campaign concludes, or
   the player says an event is world-significant — through `tools/world.py promote`.
 - **Campaign canon wins locally.** Where a campaign contradicts world canon, the campaign

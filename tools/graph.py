@@ -4,9 +4,9 @@
 Reads the structured relationship fields on each `npcs/<name>.md` (and on factions in
 `FACTIONS.md`), then writes two graphs:
 
-- a **player-safe** one into `campaigns/<slug>/WORLD.md`, covering only ties the player has
+- a **player-safe** one into `campaigns/<status>/<slug>/WORLD.md`, covering only ties the player has
   actually learned in play;
-- a **full** one into `campaigns/<slug>/gm-private/relationships.md`, including hidden
+- a **full** one into `campaigns/<status>/<slug>/gm-private/relationships.md`, including hidden
   allegiances.
 
 The player-safe graph is the default output. The GM one is only ever written to
@@ -30,7 +30,7 @@ from typing import Any, Iterable, Sequence
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from roll import atomic_write, campaign_dir, repo_root, world_dir  # noqa: E402
+from roll import atomic_write, campaign_dir, campaign_rel, repo_root, world_dir  # noqa: E402
 import pf2e  # noqa: E402
 
 TIE_KINDS = ("ally-of", "rival-of", "owes", "owed-by", "serves", "related-to", "fears")
@@ -248,8 +248,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         "Relationships (full)",
     )
 
-    print(f"{len(safe)} player-safe tie(s) → campaigns/{args.campaign}/WORLD.md")
-    print(f"{len(ties)} total tie(s) → campaigns/{args.campaign}/gm-private/relationships.md")
+    print(f"{len(safe)} player-safe tie(s) → {campaign_rel(args.campaign)}/WORLD.md")
+    print(f"{len(ties)} total tie(s) → {campaign_rel(args.campaign)}/gm-private/relationships.md")
     if hidden:
         print(f"{len(hidden)} tie(s) marked gm-only or unknown are in the GM graph only.")
     if args.show:
