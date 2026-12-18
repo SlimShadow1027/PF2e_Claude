@@ -9,6 +9,7 @@ then regenerate; do not hand-edit this file. To change a campaign's status, run
 
 | Campaign | Level range | Party | Setting / region | Last session |
 |---|---|---|---|---|
+| [Hazard Pay](active/hazard-pay/README.md) | 1–10 | unknown — not built yet (hero and a second player-run character, with 1–2 GM-run companions) | an original world: a kingdom that lives off adventurers, beside a roguelite megadungeon | none yet |
 | [The Quiet Between Empires](active/the-quiet-between-empires/README.md) | 1–10 (party is level 2) | Shavi Beifong (player; human Ranger/Kineticist, dual class) with Kelda Vornshield (GM-run sidekick) | Golarion, Varisia c. -1000 AR — mountain country and the dwarven mines beneath it (shared world `worlds/varisia`) | 2026-12-17 — session 6, *The Painted Man* |
 
 ## Inactive — paused, may resume
