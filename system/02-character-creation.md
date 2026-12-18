@@ -150,13 +150,17 @@ Present this table, say which are official, and **apply none of them without an 
 | Lever | Effect | Difficulty | Official? |
 |---|---|---|---|
 | Free Archetype | A free archetype feat at every even level | easier / more versatile | **Official** — GM Core variant |
-| Ancestry Paragon | A free ancestry feat at every odd level | easier | **Official** — GM Core variant |
-| Dual Class | Build as two classes at once | much easier — strong for one-PC play | **Official** — GM Core variant |
+| Ancestry Paragon | A free ancestry feat at every odd level | easier | **Official (legacy)** — Gamemastery Guide; not reprinted in GM Core, so use remaster terms and note the conversion |
+| Dual Class | Build as two classes at once | much easier — strong for one-PC play | **Official (legacy)** — Gamemastery Guide; not reprinted in GM Core, so use remaster terms and note the conversion |
 | Automatic Bonus Progression | Item bonuses come from level instead of gear | smooths gear dependence | **Official** — GM Core variant |
 | Proficiency Without Level | Removes level from proficiency; flattens the math | wider level range stays relevant | **Official** — GM Core variant |
-| Gradual Attribute Boosts | Boosts spread across levels instead of in lumps | neutral | **Official** — GM Core variant |
-| Stamina | Adds a stamina pool with easy between-encounter recovery | much easier attrition | **Official** — GM Core variant |
+| Gradual Attribute Boosts | Boosts spread across levels instead of in lumps | neutral | **Official (legacy)** — Gamemastery Guide; not reprinted in GM Core, so use remaster terms and note the conversion |
+| Stamina | Adds a stamina pool with easy between-encounter recovery | much easier attrition | **Official (legacy)** — Gamemastery Guide; not reprinted in GM Core, so use remaster terms and note the conversion |
 | Mythic / Mythic Callings | Mythic destinies, mythic points | large power spike | **Official** — War of Immortals |
+
+Source check 2026-12-18 (Archives of Nethys): GM Core's variant rules are Free Archetype, Automatic
+Bonus Progression, Proficiency Without Level and a few others; Ancestry Paragon, Dual Class, Gradual
+Attribute Boosts and Stamina appear only in the Gamemastery Guide.
 | Elite / Weak creature adjustments | ±2 to most numbers, ±HP by level | direct difficulty dial | **Official** — GM Core |
 
 Everything in `03-difficulty-and-solo-levers.md` beyond that table — bonus reactions,
