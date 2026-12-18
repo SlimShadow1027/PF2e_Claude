@@ -8,7 +8,7 @@ whose heading matches.
     python3 tools/doc.py system/12-rules-quick-reference.md --toc
     python3 tools/doc.py system/12-rules-quick-reference.md "Frightened"
     python3 tools/doc.py system/12-rules-quick-reference.md "dying" "flat checks"
-    python3 tools/doc.py campaigns/X/RULES_DELTAS.md "Versatile Action"
+    python3 tools/doc.py campaigns/active/X/RULES_DELTAS.md "Versatile Action"
 
 A match is a case-insensitive substring of the heading text, at any heading level. Every
 matching section is printed, each with its line range, so the source stays checkable. With no

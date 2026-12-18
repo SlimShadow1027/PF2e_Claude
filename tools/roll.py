@@ -2,7 +2,7 @@
 """roll.py — the only place dice are rolled in this repository.
 
 Every die face in this framework comes out of `random.SystemRandom` here, and every
-roll is appended to `campaigns/<slug>/logs/rolls.jsonl` so the whole campaign can be
+roll is appended to `campaigns/<status>/<slug>/logs/rolls.jsonl` so the whole campaign can be
 audited after the fact. Private and secret rolls are rolled exactly like public ones;
 what changes is only the line printed to chat.
 
@@ -39,22 +39,55 @@ def repo_root() -> Path:
     return Path(__file__).resolve().parent.parent
 
 
+# Every campaign lives in exactly one status folder: campaigns/<status>/<slug>/.
+# Changing a campaign's status means moving its folder (tools/campaigns.py move).
+STATUSES = ("active", "inactive", "archived")
+NEW_CAMPAIGN_STATUS = "active"
+
+
+def campaigns_root() -> Path:
+    return repo_root() / "campaigns"
+
+
+def campaign_locations(slug: str) -> list[Path]:
+    """Every status folder that holds a campaign with this slug. More than one is an error."""
+    root = campaigns_root()
+    return [root / s / slug for s in STATUSES if (root / s / slug).is_dir()]
+
+
 def campaign_dir(slug: str) -> Path:
-    return repo_root() / "campaigns" / slug
+    """The campaign's folder, whichever status it has. A slug that does not exist yet
+    resolves to where a new campaign is created: campaigns/active/<slug>/."""
+    found = campaign_locations(slug)
+    return found[0] if found else campaigns_root() / NEW_CAMPAIGN_STATUS / slug
+
+
+def campaign_status(slug: str) -> str | None:
+    found = campaign_locations(slug)
+    return found[0].parent.name if found else None
+
+
+def campaign_rel(slug: str) -> str:
+    """The campaign folder relative to the repository root, e.g. campaigns/active/x."""
+    return campaign_dir(slug).relative_to(repo_root()).as_posix()
 
 
 def world_dir(slug: str) -> Path:
     return repo_root() / "worlds" / slug
 
 
-def list_campaigns() -> list[str]:
-    root = repo_root() / "campaigns"
-    if not root.is_dir():
-        return []
-    # A leading "_" marks a folder that is not a campaign — parked pitches, notes for a
-    # campaign not yet started. Same convention as new_campaign.py and the bestiary check.
-    return sorted(p.name for p in root.iterdir()
-                  if p.is_dir() and not p.name.startswith(".") and not p.name.startswith("_"))
+def list_campaigns(status: str | None = None) -> list[str]:
+    root = campaigns_root()
+    names: set[str] = set()
+    for s in STATUSES if status is None else (status,):
+        sdir = root / s
+        if not sdir.is_dir():
+            continue
+        # A leading "_" or "." marks a folder that is not a campaign. Same convention as
+        # new_campaign.py and the bestiary check.
+        names.update(p.name for p in sdir.iterdir()
+                     if p.is_dir() and not p.name.startswith(".") and not p.name.startswith("_"))
+    return sorted(names)
 
 
 def atomic_write(path: Path, text: str) -> None:

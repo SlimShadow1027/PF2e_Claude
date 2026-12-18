@@ -284,7 +284,7 @@ a newcomer needs to know._
 ## The rules that keep this layer clean
 
 - **Nothing live is ever written here.** No hit points, coins, inventory, conditions,
-  positions, checkpoints or roll logs. Those stay in `campaigns/<slug>/` permanently.
+  positions, checkpoints or roll logs. Those stay in `campaigns/<status>/<slug>/` permanently.
 - **Writes happen only at promotion points** — an arc concludes, a campaign concludes, or
   the player says an event is world-significant — through `tools/world.py promote`.
 - **Campaign canon wins locally.** Where a campaign contradicts world canon, the campaign
@@ -527,7 +527,7 @@ def cmd_as_of(args: argparse.Namespace) -> int:
         print(f"- `worlds/{args.world}/{name}`" + ("" if p.exists() else "  _(absent)_"))
     print()
     print("Nothing under `worlds/` holds live state. Hit points, coins, inventory and conditions")
-    print("live only in `campaigns/<slug>/state.json`.")
+    print("live only in `campaigns/<status>/<slug>/state.json`.")
     return 0
 
 
@@ -675,7 +675,7 @@ story. Record both and note the gap._
 ---
 
 Nothing on this page is live state. This character's hit points, coins, conditions and
-inventory remain in `campaigns/{campaign}/state.json` and are never copied here.
+inventory remain in `campaigns/<status>/{campaign}/state.json` and are never copied here.
 """
 
 

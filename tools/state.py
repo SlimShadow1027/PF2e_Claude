@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""state.py — the only writer of `campaigns/<slug>/state.json`.
+"""state.py — the only writer of `campaigns/<status>/<slug>/state.json`.
 
 `state.json` is canonical for every volatile number: hit points, conditions with values
 and durations, Hero Points, Focus Points, spell slots, dying/wounded/doomed, coins,
@@ -31,6 +31,7 @@ from roll import (  # noqa: E402
     DiceError,
     atomic_write,
     campaign_dir,
+    campaign_rel,
     make_roll,
     append_log,
     repo_root,
@@ -1283,7 +1284,7 @@ def checkpoint(
         if not git_available():
             notes.append("⚠ git is unavailable, so this checkpoint is NOT committed. Nothing was skipped silently.")
         else:
-            rel = f"campaigns/{slug}"
+            rel = campaign_rel(slug)
             git("add", "-A", rel, check=False)
             staged = git("diff", "--cached", "--name-only", "--", rel, check=False).stdout.strip()
             if not staged:
@@ -1438,7 +1439,7 @@ def restore(slug: str, cid: str, *, commit: bool = True, dashboard: bool = True)
         ok, msg = regenerate_dashboard(slug)
         notes.append("dashboard regenerated" if ok else f"dashboard NOT regenerated: {msg}")
     if commit and git_available():
-        rel = f"campaigns/{slug}"
+        rel = campaign_rel(slug)
         git("add", "-A", rel, check=False)
         if git("diff", "--cached", "--name-only", "--", rel, check=False).stdout.strip():
             cpid = (data.get("last_checkpoint") or {}).get("id", cid)
