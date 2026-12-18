@@ -9,7 +9,7 @@ fix that by letting the player author content requests directly.
 ## What a flag is
 
 A short statement of something the player wants the campaign to deliver, **written by them**, kept
-in `campaigns/<slug>/FLAGS.md`.
+in `campaigns/<status>/<slug>/FLAGS.md`.
 
 **Not a plot outline — a target the GM aims at on its own terms.**
 

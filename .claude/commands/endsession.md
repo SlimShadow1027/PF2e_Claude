@@ -8,7 +8,7 @@ Close the session, following `system/22-session-flow.md`, in this order:
    is close, then checkpoint — the tracker restores exactly, so stopping mid-fight is fine. Do not
    rush a resolution to make the ending tidy.
 
-2. **Write the prose recap** to `campaigns/<slug>/sessions/NNN-<slug>.md`, from
+2. **Write the prose recap** to `campaigns/<status>/<slug>/sessions/NNN-<slug>.md`, from
    `templates/sessions/_SESSION_TEMPLATE.md`. Written for a future session that remembers nothing.
    The single most useful line in it is **what the player said they wanted to do next** — in their
    words.
@@ -31,7 +31,14 @@ python3 tools/analyze.py --campaign <slug> --one-line
 
 If the numbers look off, say so out loud as well as in the file.
 
-6. **Close the session and checkpoint** (which commits and regenerates the dashboard):
+6. **Update the campaign's `README.md`**: set **Last session:** to today's date, the session
+   number and its name, and refresh **Party:** if it changed. Then regenerate the collection index:
+
+```
+python3 tools/campaigns.py index
+```
+
+7. **Close the session and checkpoint** (which commits and regenerates the dashboard):
 
 ```
 python3 tools/state.py --campaign <slug> session end
@@ -44,7 +51,10 @@ python3 tools/state.py --campaign <slug> checkpoint "session <N>: <short name>"
 git switch main && git merge --no-ff <session-branch> && git push origin main
 ```
 
+   The checkpoint commits only the campaign folder, so commit `campaigns/INDEX.md` with it
+   (`git commit -m "index: session <N>" -- campaigns/INDEX.md`) before the merge.
+
    If the merge conflicts, stop and ask; never force-push.
 
-7. **A "next time on…" teaser** — one or two sentences. A teaser, not a plan, and nothing the
+8. **A "next time on…" teaser** — one or two sentences. A teaser, not a plan, and nothing the
    player's characters do not know.

@@ -30,4 +30,4 @@ python3 tools/analyze.py --campaign <slug> --fairness
 python3 tools/analyze.py --campaign <slug> --one-line
 ```
 
-The report is written to `campaigns/<slug>/logs/dice-audit.md`.
+The report is written to `campaigns/<status>/<slug>/logs/dice-audit.md`.

@@ -12,7 +12,7 @@ table. This file is auto-loaded; the detail lives in `system/`.
 2. **Private rolls are rolled, not fudged.** Secret checks, enemy saves, enemy attacks, contests and
    Recall Knowledge are genuinely rolled. Only the *display* is withheld — `--secret` / `--private`.
    The roll always happens and always lands in the log.
-3. **Every roll is logged** to `campaigns/<slug>/logs/rolls.jsonl`, append-only, never edited or
+3. **Every roll is logged** to `campaigns/<status>/<slug>/logs/rolls.jsonl`, append-only, never edited or
    pruned. `--campaign <slug>` on every roll, or it is not logged.
 4. **Creature statistics come from published Remaster material**, cited by name, source and level.
    Homebrew names its base: `Homebrew — reskin of Ghoul (Monster Core, lvl 1)` (numbers unchanged),
@@ -20,7 +20,7 @@ table. This file is auto-loaded; the detail lives in `system/`.
 5. **Numbers get verified, not remembered.** Every table carries a `Source:` line. Run
    `python3 tools/pf2e.py sources`. Where a value is unverified it says so — do not launder it into
    confidence. A rules answer with no source cited might be wrong.
-6. **Nothing campaign-specific lives outside `campaigns/<slug>/`.** No state, sheets, checkpoints or
+6. **Nothing campaign-specific lives outside `campaigns/<status>/<slug>/`.** No state, sheets, checkpoints or
    logs. The one exception is the optional `worlds/` layer (concluded facts only, written only at
    promotion points).
 7. **Every checkpoint is a git commit.** `tools/state.py checkpoint` makes it itself. If it fails,
@@ -47,6 +47,31 @@ Whatever is read stays in context and is re-sent every turn.
 - Mechanics as deltas: say what changed. Full plain facts at the recap, at the top of the
   player's combat turns, and on `status`.
 - One game session per conversation; after `end session`, the next one boots fresh.
+
+## The campaign collection
+
+This repository is a collection of PF2e **Remaster** campaigns. Remaster rules and terms only
+(Player Core, GM Core, Monster Core and the rest): no alignment (sanctification, edicts and
+anathema instead), remaster spell and condition names. A legacy rule or creature is converted to
+remaster terms and the conversion is noted where it is used.
+
+- **Every campaign has exactly one status, and the status is its folder:**
+  `campaigns/active/<slug>/` (being run or prepared), `campaigns/inactive/<slug>/` (paused, may
+  resume), `campaigns/archived/<slug>/` (finished or abandoned, kept for reference). Do not edit
+  archived content unless the player asks.
+- **Change status only with** `python3 tools/campaigns.py move <slug> <active|inactive|archived>`.
+  It does the `git mv` (history is kept), sets the README's Status and regenerates the index.
+- **Every campaign folder has a `README.md`** with title, Status, Level range, Party,
+  Setting / region, a Premise section and Last session. Unknown values say `unknown`; never invent
+  them. Update Last session at every `end session`.
+- **`campaigns/INDEX.md` is generated**: `python3 tools/campaigns.py index` after any README edit.
+  `validate.py` warns when it is stale or a README field is missing.
+- Tools take the bare slug (`--campaign <slug>`) and find the status folder themselves. New
+  campaigns start in `active/`. `campaigns/_parked/` holds pitches, not campaigns.
+- Folder and file names are kebab-case. Everything is Markdown; stat blocks follow the remaster
+  stat block layout.
+- Campaign history from before 2026-12-18 sits under the old `campaigns/<slug>/` paths; use
+  `git log --follow` on a single file to see past the move.
 
 ## Git branches — `main` holds every campaign
 
@@ -92,6 +117,7 @@ Mutate only through `tools/state.py`. It refuses impossible states rather than c
 | Planning an arc | `system/20-player-flags.md` |
 | A world shared across campaigns | `system/21-shared-worlds.md` |
 | Opening or closing a session | `system/22-session-flow.md` |
+| Adding a campaign or changing its status | `campaigns/INDEX.md`, `tools/campaigns.py` |
 | The whole contract, in full | `system/00-gm-charter.md` |
 
 Tools: `tools/README.md`. Layout: `README.md`. Assumptions and unverified values:
@@ -142,6 +168,7 @@ python3 tools/state.py --campaign X encounter status
 python3 tools/state.py --campaign X checkpoint "escaped the flooded crypt"
 python3 tools/pf2e.py encounter --party-level 3 --party-size 1 --threat moderate
 python3 tools/validate.py --campaign X
+python3 tools/campaigns.py move X inactive                            # change status
 ```
 
 Standard library Python only. Nothing here needs installing.

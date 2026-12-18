@@ -6,7 +6,7 @@ description: Regenerate the campaign dashboard and point at it
 python3 tools/dashboard.py --campaign <slug>
 ```
 
-Then give the player the path — `campaigns/<slug>/dashboard.html` — and tell them it opens from
+Then give the player the path — `campaigns/<status>/<slug>/dashboard.html` — and tell them it opens from
 `file://` with no network.
 
 It is **read-only**. Every edit goes through `tools/state.py`; `state.json` stays the single

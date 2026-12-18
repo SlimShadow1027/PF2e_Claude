@@ -31,7 +31,7 @@ this constraint is checkable rather than merely promised.
 
 ## 3. Every roll is logged
 
-Public or private, to `campaigns/<slug>/logs/rolls.jsonl`, append-only. The log records the
+Public or private, to `campaigns/<status>/<slug>/logs/rolls.jsonl`, append-only. The log records the
 expression, the individual die faces (including any the notation discarded), the modifiers,
 the DC, the degree of success, whether it was shown to the player, and a timestamp.
 
@@ -70,7 +70,7 @@ say it.
 ## 6. Campaign-agnostic core, per-campaign subfolders
 
 Nothing about a specific campaign, character, or house rule ever lands outside
-`campaigns/<campaign-slug>/`. No live state, no sheets, no checkpoints, no logs.
+`campaigns/<status>/<campaign-slug>/`. No live state, no sheets, no checkpoints, no logs.
 
 The root-level files must work unchanged for a gothic horror one-shot and a 1–20
 high-fantasy epic alike. The one exception is the optional shared-setting layer under

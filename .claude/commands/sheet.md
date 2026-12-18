@@ -7,7 +7,7 @@ Print the sheet for **$1** (or ask which, if there is more than one and no name 
 
 Two sources, and say which each number came from:
 
-- **The built character** — `campaigns/<slug>/characters/<name>.md`: ancestry, heritage,
+- **The built character** — `campaigns/<status>/<slug>/characters/<name>.md`: ancestry, heritage,
   background, class, key ability, feats taken, proficiency ranks, spells known, reactions,
   backstory, ties.
 - **The volatile numbers** — `state.json`: current HP and temp HP, conditions with durations,

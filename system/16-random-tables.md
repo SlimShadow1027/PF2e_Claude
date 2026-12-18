@@ -15,7 +15,7 @@ result lands in the audit log tagged `table`, like any other roll.
 Adding a table: put it under its own `###` heading with numbered entries. Nothing else is needed.
 
 These are campaign-agnostic on purpose. Campaign-specific tables belong in
-`campaigns/<slug>/WORLD.md`, which `roll.py table` will read just as happily.
+`campaigns/<status>/<slug>/WORLD.md`, which `roll.py table` will read just as happily.
 
 ---
 
