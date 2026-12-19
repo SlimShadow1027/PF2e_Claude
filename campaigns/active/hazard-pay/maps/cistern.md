@@ -6,7 +6,7 @@
      A    B    C    D    E    F    G    H
   1  g    .    .    ~    ~    .    .    g
   2  .    .    .    ~    ~    .    .    .
- >3  V    I    D    b    b(S) .    .    .<
+ >3  V    I    .    D    b(S) .    .    .<
   4  .    .    T    ~    ~    .    .    .
   5  .    .    .    ~    ~    .    .    .
   6  g    .    .    ~    ~    .    .    g
@@ -28,7 +28,7 @@
 | Symbol | Who | Position | Size | Reach |
 |---|---|---|---|---|
 | `V` | Vince Laios | A3 | Medium | 5 ft (melee) |
-| `D` | Dolf Emberhand | C3 | Medium | 5 ft |
+| `D` | Dolf Emberhand | D3 (on the bridge) | Medium | 5 ft |
 | `I` | Ithiliel Crowe | B3 | Medium | 5 ft |
 | `T` | Tobin Ashgrove | C4 | Medium | 5 ft |
 | `S` | Slurk | E3, on the ceiling (15 ft up) | Medium | 5 ft |
@@ -42,3 +42,4 @@
 
 - Round 1: Dolf to C3 (shield raised); Ithiliel to B3; three slime squirts missed (slime splashed on the bridge and wall, no effect).
 - Round 2: Tobin to C4, Ready held.
+- Round 2: Dolf steps onto the bridge (D3), shield raised; Ithiliel slimed (clumsy 1, 20 ft Speed); daze crit: slurk stunned 1.
