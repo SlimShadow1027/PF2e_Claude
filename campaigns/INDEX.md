@@ -9,7 +9,7 @@ then regenerate; do not hand-edit this file. To change a campaign's status, run
 
 | Campaign | Level range | Party | Setting / region | Last session |
 |---|---|---|---|---|
-| [Hazard Pay](active/hazard-pay/README.md) | 1–10 | the hero (player; likely a ranged Ranger, not built yet), Dolf Emberhand (player's second character; dwarf Fighter, cook and shield), with GM-run sidekicks Tansy Underbough (halfling forager) and Ithiliel Crowe (aiuvarin dark-magic caster) | an original world: a kingdom that lives off adventurers, beside a roguelite megadungeon | none yet |
+| [Hazard Pay](active/hazard-pay/README.md) | 1–10 | the hero (player; human Ranger, name not chosen yet), Dolf Emberhand (player's second character; dwarf Fighter, cook and shield), with GM-run sidekicks Ithiliel Crowe (aiuvarin dark-magic caster) and Tobin Ashgrove (monk-style brawler) | an original world: a kingdom that lives off adventurers, beside a roguelite megadungeon | none yet |
 | [The Quiet Between Empires](active/the-quiet-between-empires/README.md) | 1–10 (party is level 2) | Shavi Beifong (player; human Ranger/Kineticist, dual class) with Kelda Vornshield (GM-run sidekick) | Golarion, Varisia c. -1000 AR — mountain country and the dwarven mines beneath it (shared world `worlds/varisia`) | 2026-12-17 — session 6, *The Painted Man* |
 
 ## Inactive — paused, may resume
