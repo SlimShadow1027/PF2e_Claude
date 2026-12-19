@@ -4,15 +4,15 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T02:46:46Z
+- Rendered at: 2026-12-19T02:54:07Z
 - Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
 
 ## Scene
 
-- **Where:** The Long Quiet — Floor 1, the Cellars
-- **When:** 21 Pharast 4725 AR, 10:00
+- **Where:** The Long Quiet — Floor 2, the Old Market (storeroom by the shrine stair)
+- **When:** 21 Pharast 4725 AR, 10:20
 
 _(no situation paragraph recorded yet)_
 

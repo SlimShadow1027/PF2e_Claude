@@ -26,6 +26,9 @@ contradicted but also are not treated as something the character has heard.
 | 10 | 21 Pharast 4725 AR | Floor 1: a swept, maintained shrine-office of the distant gods carved with a stone ledger ("Petitions received: 4,112. Petitions answered: 3"). Behind its counter, a narrow stair down appears on no guild map. | session 1, scene 3 | known |
 | 11 | 21 Pharast 4725 AR | Floor 1: the waymarked public stair down is behind a fresh brick wall signed CLOSED FOR MAINTENANCE, Brass Lantern Delvers' Guild, pointing to the members-only Lantern Stair. | session 1, scene 3 | known |
 | 12 | 21 Pharast 4725 AR | Floor 1: two kinds of droppings line the corridors, laid so they never cross. | session 1, scene 3 | known |
+| 13 | 21 Pharast 4725 AR | Vince mapped floor 1 cleanly; it is locked as seen, hidden shrine stair included (maps/floor-01.md). | session 1, scene 3 | known |
+| 14 | 21 Pharast 4725 AR | The shrine stair comes out on floor 2 in a picked-over storeroom at the back of an Old Market shop. | session 1, scene 4 | known |
+| 15 | 21 Pharast 4725 AR | Floor 2: between the storeroom and the market street is a vaulted cistern room with running water, hard grey clumps of grease in the corners, and resin-crusted slime on the ceiling. | session 1, scene 4 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
