@@ -48,3 +48,4 @@
 - Round 3: Vince to C3; Hunted Shot misses. Round 4: Tobin out through the archway (1 of 4).
 - Round 4: Dolf holds at E3 as decoy; slimed twice (clumsy 1, Speed 15 ft); Ithiliel out (2 of 4).
 - Round 4: Vince's arrow hits (6), then out (3 of 4). Round 5: Tobin waits outside.
+- Round 5: Dolf raises his shield and walks out (4 of 4). Objective met; encounter over.
