@@ -5,12 +5,12 @@ The in-world calendar and what happened when. One row per notable day. Advance t
 the human-readable record of where that clock has been.
 
 - **Calendar:** golarion (Absalom Reckoning)
-- **Campaign began:** 1 Abadius 4725 AR
+- **Campaign began:** 21 Pharast 4725 AR (opening day of the delving season; set 2026-12-19, replacing the 1 Abadius placeholder)
 - **Current in-world date:** see `CHECKPOINT.md` (rendered from `state.json`)
 
 | In-world date | Session | What happened |
 |---|---|---|
-| 1 Abadius 4725 AR | 0 | Campaign created. Nothing has happened yet. |
+| 21 Pharast 4725 AR | 1 | Opening day of the delving season. Session 1 begins in Bellrot. |
 
 ## Dates fixed in advance
 

@@ -4,15 +4,15 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T01:27:33Z
-- Session: 0 (not in session)
+- Rendered at: 2026-12-19T02:26:37Z
+- Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
 
 ## Scene
 
-- **Where:** Bellrot
-- **When:** 1 Abadius 4725 AR, 08:00
+- **Where:** Bellrot — Office of Delving Licences
+- **When:** 21 Pharast 4725 AR, 08:00
 
 _(no situation paragraph recorded yet)_
 

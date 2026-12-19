@@ -4,7 +4,7 @@
 - **Created:** 2026-12-18
 - **World:** none
 - **Era:** not yet decided (original world; set at world build)
-- **Start date:** not yet decided (original world; calendar to be set at world build)
+- **Start date:** 21 Pharast 4725 AR (Absalom Reckoning calendar used as a label only; opening day of the delving season, early spring)
 - **Shape:** a roguelite megadungeon — repeated delves into one dungeon, reset on death, with permanent progress (levels, map, checkpoints) carried between runs
 - **Expected level range:** 1–10, over roughly 30 floors (may extend later)
 - **Advancement:** XP as written (1000 XP per level, awarded per encounter). Review the pace at the first checkpoint (floor 5) against the floor count: 30 floors over levels 1–10 is roughly one level per three floors

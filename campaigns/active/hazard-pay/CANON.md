@@ -14,7 +14,10 @@ contradicted but also are not treated as something the character has heard.
 
 | # | In-world date | Fact | How it was established | Visibility |
 |---|---|---|---|---|
-| | | | | |
+| 1 | 21 Pharast 4725 AR | The delving season opens on 21 Pharast; session 1 begins that morning in Bellrot. | session 1 opening | known |
+| 2 | 21 Pharast 4725 AR | Ruta Vohl is a clerk at the Office of Delving Licences, window 3 (independents). She carries a canopy-less umbrella frame everywhere. | session 1, scene 1 | known |
+| 3 | 21 Pharast 4725 AR | Vince's licence was issued for a crew of one. Adding associates takes Form 11 (Declaration of Associates), 1 gp, with a next of kin for rescue billing. Filing a contract costs 1 gp. | session 1, scene 1 | known |
+| 4 | 21 Pharast 4725 AR | Contract: Corwin Pell pays 24 gp on delivery for his family's brass weighing scale, from stall 14 on the Old Market street, floor 2. The Pells sold there before the street was buried. Two guild crews turned it down as too cheap. | session 1, scene 1 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
