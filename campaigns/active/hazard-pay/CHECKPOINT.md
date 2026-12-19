@@ -4,7 +4,7 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T03:35:29Z
+- Rendered at: 2026-12-19T03:39:59Z
 - Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
@@ -35,11 +35,11 @@ _(no situation paragraph recorded yet)_
 - **Dolf Emberhand** Bulk 8.1 (encumbered after 9, max 14)
 - **Ithiliel Crowe** Bulk 2.5 (encumbered after 7, max 12)
 - **Tobin Ashgrove** Bulk 0.0 (encumbered after 9, max 14)
-- **Vince Laios** Bulk 4.8 (encumbered after 7, max 12)
+- **Vince Laios** Bulk 4.6 (encumbered after 7, max 12)
   - Dolf Emberhand: Chain mail, Steel shield, Flail, Clan dagger, Adventurer's pack, Cookware, Healer's toolkit
   - Ithiliel Crowe: Dagger, Dart ×4, Cauldron
   - Tobin Ashgrove: Handwraps
-  - Vince Laios: Bow staff, Arrows ×17, Leather armor, Buckler, Adventurer's pack
+  - Vince Laios: Bow staff, Arrows ×15, Leather armor, Buckler, Adventurer's pack
 
 ## Clocks
 
@@ -59,10 +59,10 @@ map: maps/cistern.md
 
    combatant              init           HP act   MAP rxn  pos   conditions
    Tobin Ashgrove           27        25/25 ◇◇◇     0 yes  C4    
-   Dolf Emberhand           25        23/23 ◇◇◇     0 yes  E3    
+   Dolf Emberhand           25        23/23 ◇◇◇     0 used E3    
    Slurk                    24        29/35 ◇◇◇     0 yes  E3    
    Ithiliel Crowe           24        25/25 ◇◇◇     0 yes  G3    
-→  Vince Laios              10        21/21 ◆◆◆     0 yes  A3    
+→  Vince Laios              10        21/21 ◆◆◆     0 yes  C3    
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
