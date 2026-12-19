@@ -7,9 +7,9 @@ A full PF2e Remaster character sheet, **imported from the player's Pathbuilder e
 - **Player:** player
 - **Kind:** pc (the hero)
 - **Level:** 1
-- **Ancestry / heritage:** Human ([Player Core p. 62](https://2e.aonprd.com/Ancestries.aspx)) / Versatile Human ([Player Core p. 63](https://2e.aonprd.com/Heritages.aspx?ID=262))
+- **Ancestry / heritage:** Human ([Player Core](https://2e.aonprd.com/Ancestries.aspx?ID=64)) / Versatile Human ([Player Core p. 63](https://2e.aonprd.com/Heritages.aspx?ID=262))
 - **Background:** Waste Walker ([Guns & Gears (Remastered) p. 123](https://2e.aonprd.com/Backgrounds.aspx?ID=279)); its Lore is Wastes Lore
-- **Class:** Ranger, Hunter's Edge: [Precision](https://2e.aonprd.com/Classes.aspx) (Player Core p. 154)
+- **Class:** [Ranger](https://2e.aonprd.com/Classes.aspx?ID=36), Hunter's Edge: [Precision](https://2e.aonprd.com/HuntersEdge.aspx?ID=5) (Player Core p. 154)
 - **Key ability:** Dexterity
 - **Deity / philosophy:** not set
 - **Languages:** Common + one more (not chosen yet)
