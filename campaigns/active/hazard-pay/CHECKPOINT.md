@@ -4,7 +4,7 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T03:32:07Z
+- Rendered at: 2026-12-19T03:35:29Z
 - Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
@@ -59,10 +59,10 @@ map: maps/cistern.md
 
    combatant              init           HP act   MAP rxn  pos   conditions
    Tobin Ashgrove           27        25/25 ◇◇◇     0 yes  C4    
-→  Dolf Emberhand           25        23/23 ◆◆◆     0 yes  D3    
-   Slurk                    24        29/35 ◇◇◇     0 yes  E3    stunned 1
-   Ithiliel Crowe           24        25/25 ◇◇◇     0 yes  B3    
-   Vince Laios              10        21/21 ◇◇◇     0 yes  A3    
+   Dolf Emberhand           25        23/23 ◇◇◇     0 yes  E3    
+   Slurk                    24        29/35 ◇◇◇     0 yes  E3    
+   Ithiliel Crowe           24        25/25 ◇◇◇     0 yes  G3    
+→  Vince Laios              10        21/21 ◆◆◆     0 yes  A3    
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
