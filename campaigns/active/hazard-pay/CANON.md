@@ -31,6 +31,7 @@ contradicted but also are not treated as something the character has heard.
 | 15 | 21 Pharast 4725 AR | Floor 2: between the storeroom and the market street is a vaulted cistern room with running water, hard grey clumps of grease in the corners, and resin-crusted slime on the ceiling. | session 1, scene 4 | known |
 | 16 | 21 Pharast 4725 AR | A slurk (sticky, tusked frog-beast; Monster Core) lairs on the ceiling of the floor 2 cistern room. Vince identified it from its grease and slime. | session 1, scene 5 | known |
 | 17 | 21 Pharast 4725 AR | The crew walked past the cistern slurk without killing it; it is still there, hurt, with seven of Vince's arrows stuck in its ceiling. | session 1, scene 5 | known |
+| 18 | 21 Pharast 4725 AR | The Old Market street (floor 2) glows a sourceless grey. Its stalls still stand under old painted numbers, and every shutter hinge is freshly oiled, though no crew was there that morning. | session 1, scene 6 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

@@ -4,14 +4,14 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **007** walked past the cistern slurk on floor 2
-- Rendered at: 2026-12-19T03:53:37Z
+- Rendered at: 2026-12-19T03:53:57Z
 - Session: 1 (in progress)
 - Party level 1, 60 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
 
 ## Scene
 
-- **Where:** The Long Quiet — Floor 2, the Old Market (storeroom by the shrine stair)
+- **Where:** The Long Quiet — Floor 2, the Old Market street
 - **When:** 21 Pharast 4725 AR, 10:21
 
 _(no situation paragraph recorded yet)_
