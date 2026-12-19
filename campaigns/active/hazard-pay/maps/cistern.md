@@ -43,3 +43,4 @@
 - Round 1: Dolf to C3 (shield raised); Ithiliel to B3; three slime squirts missed (slime splashed on the bridge and wall, no effect).
 - Round 2: Tobin to C4, Ready held.
 - Round 2: Dolf steps onto the bridge (D3), shield raised; Ithiliel slimed (clumsy 1, 20 ft Speed); daze crit: slurk stunned 1.
+- Round 3: Tobin scrapes Ithiliel's slime off (3 Interacts); her clumsy and Speed penalty end.
