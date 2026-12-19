@@ -3,7 +3,7 @@
   "campaign": "hazard-pay",
   "title": "Hazard Pay",
   "created_at": "2026-12-18T20:39:32Z",
-  "updated_at": "2026-12-19T03:04:58Z",
+  "updated_at": "2026-12-19T03:12:36Z",
   "transparency": "standard",
   "difficulty_preset": "Standard",
   "session_in_progress": true,
@@ -351,8 +351,8 @@
     "name": "Cistern slurk",
     "objective": "Kill or drive off the slurk, or get all four through the east archway (H3): it defends its lair and won't follow onto the street",
     "map": "cistern",
-    "round": 1,
-    "turn_index": 4,
+    "round": 2,
+    "turn_index": 1,
     "started_at": "2026-12-19T02:58:38Z",
     "combatants": [
       {
@@ -370,12 +370,12 @@
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
-        "position": "B4",
+        "position": "C4",
         "squad": null,
         "persistent": [],
         "sustained": [],
         "level": null,
-        "notes": "",
+        "notes": "Readied fist Strike: when the slurk comes within reach",
         "defeated": false
       },
       {
@@ -388,8 +388,8 @@
         "hp": null,
         "conditions": null,
         "dying": null,
-        "actions_remaining": 0,
-        "actions_spent": 3,
+        "actions_remaining": 3,
+        "actions_spent": 0,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,
@@ -398,7 +398,7 @@
         "persistent": [],
         "sustained": [],
         "level": null,
-        "notes": "shield raised (AC 20) until the start of his next turn",
+        "notes": "",
         "defeated": false
       },
       {
@@ -432,7 +432,7 @@
         "persistent": [],
         "sustained": [],
         "level": 2,
-        "notes": "on the ceiling 15 ft up above E3; hidden from Dolf, Ithiliel, Vince (Dolf's Seek failed); observed by Tobin",
+        "notes": "on the ceiling 15 ft up above E3; observed by Tobin and Vince (Vince's Hunt Prey target); hidden from Dolf and Ithiliel",
         "defeated": false
       },
       {
@@ -468,8 +468,8 @@
         "hp": null,
         "conditions": null,
         "dying": null,
-        "actions_remaining": 3,
-        "actions_spent": 0,
+        "actions_remaining": 0,
+        "actions_spent": 3,
         "map_step": 0,
         "reaction_available": true,
         "reaction_used_for": null,

@@ -4,7 +4,7 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T03:04:58Z
+- Rendered at: 2026-12-19T03:12:37Z
 - Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
@@ -54,15 +54,15 @@ _(no situation paragraph recorded yet)_
 ## Live encounter
 
 ```
-Cistern slurk — round 1, objective: Kill or drive off the slurk, or get all four through the east archway (H3): it defends its lair and won't follow onto the street
+Cistern slurk — round 2, objective: Kill or drive off the slurk, or get all four through the east archway (H3): it defends its lair and won't follow onto the street
 map: maps/cistern.md
 
    combatant              init           HP act   MAP rxn  pos   conditions
-   Tobin Ashgrove           27        25/25 ◇◇◇     0 yes  B4    
-   Dolf Emberhand           25        23/23 ◇◇◇     0 yes  C3    
+   Tobin Ashgrove           27        25/25 ◇◇◇     0 yes  C4    
+→  Dolf Emberhand           25        23/23 ◆◆◆     0 yes  C3    
    Slurk                    24        35/35 ◇◇◇     0 yes  E3    frightened 1
    Ithiliel Crowe           24        25/25 ◇◇◇     0 yes  B3    
-→  Vince Laios              10        21/21 ◆◆◆     0 yes  A3    
+   Vince Laios              10        21/21 ◇◇◇     0 yes  A3    
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
