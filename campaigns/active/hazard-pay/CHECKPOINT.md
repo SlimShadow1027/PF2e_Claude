@@ -4,7 +4,7 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T03:16:40Z
+- Rendered at: 2026-12-19T03:28:45Z
 - Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
@@ -23,7 +23,7 @@ _(no situation paragraph recorded yet)_
 | Dolf Emberhand | 23/23 | 18 | +8 | +6 | +5 | +7 | 2 | 0/0 | — |
 | Ithiliel Crowe | 25/25 | 13 | +5 | +5 | +7 | +5 | 1 | 1/1 | clumsy 1 [1 hours] |
 | Tobin Ashgrove | 25/25 | 16 | +6 | +8 | +4 | +7 | 1 | 0/0 | — |
-| Vince Laios | 21/21 | 18 | +7 | +9 | +4 | +6 | 2 | 1/1 | — |
+| Vince Laios | 21/21 | 18 | +7 | +9 | +4 | +6 | 2 | 0/1 | — |
 
 ### Spell slots
 
@@ -35,11 +35,11 @@ _(no situation paragraph recorded yet)_
 - **Dolf Emberhand** Bulk 8.1 (encumbered after 9, max 14)
 - **Ithiliel Crowe** Bulk 2.5 (encumbered after 7, max 12)
 - **Tobin Ashgrove** Bulk 0.0 (encumbered after 9, max 14)
-- **Vince Laios** Bulk 5.1 (encumbered after 7, max 12)
+- **Vince Laios** Bulk 4.8 (encumbered after 7, max 12)
   - Dolf Emberhand: Chain mail, Steel shield, Flail, Clan dagger, Adventurer's pack, Cookware, Healer's toolkit
   - Ithiliel Crowe: Dagger, Dart ×4, Cauldron
   - Tobin Ashgrove: Handwraps
-  - Vince Laios: Bow staff, Arrows ×20, Leather armor, Buckler, Adventurer's pack
+  - Vince Laios: Bow staff, Arrows ×17, Leather armor, Buckler, Adventurer's pack
 
 ## Clocks
 
