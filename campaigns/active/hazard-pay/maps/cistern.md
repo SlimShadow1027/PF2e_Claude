@@ -6,8 +6,8 @@
      A    B    C    D    E    F    G    H
   1  g    .    .    ~    ~    .    .    g
   2  .    .    .    ~    ~    .    .    .
- >3  V    D    .    b    b(S) .    .    .<
-  4  I    T    .    ~    ~    .    .    .
+ >3  V    I    D    b    b(S) .    .    .<
+  4  .    T    .    ~    ~    .    .    .
   5  .    .    .    ~    ~    .    .    .
   6  g    .    .    ~    ~    .    .    g
 ```
@@ -28,8 +28,8 @@
 | Symbol | Who | Position | Size | Reach |
 |---|---|---|---|---|
 | `V` | Vince Laios | A3 | Medium | 5 ft (melee) |
-| `D` | Dolf Emberhand | B3 | Medium | 5 ft |
-| `I` | Ithiliel Crowe | A4 | Medium | 5 ft |
+| `D` | Dolf Emberhand | C3 | Medium | 5 ft |
+| `I` | Ithiliel Crowe | B3 | Medium | 5 ft |
 | `T` | Tobin Ashgrove | B4 | Medium | 5 ft |
 | `S` | Slurk | E3, on the ceiling (15 ft up) | Medium | 5 ft |
 
@@ -40,4 +40,4 @@
 
 ## Changes during the fight
 
-- Round 1: none yet.
+- Round 1: Dolf to C3 (shield raised); Ithiliel to B3; three slime squirts missed (slime splashed on the bridge and wall, no effect).
