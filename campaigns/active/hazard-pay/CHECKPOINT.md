@@ -4,7 +4,7 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **007** walked past the cistern slurk on floor 2
-- Rendered at: 2026-12-19T03:53:57Z
+- Rendered at: 2026-12-19T03:58:29Z
 - Session: 1 (in progress)
 - Party level 1, 60 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
@@ -50,6 +50,25 @@ _(no situation paragraph recorded yet)_
 
 - **Stall 14: the Pell scale** — active · next lead: Corwin Pell pays 24 gp on delivery; floor 2, Old Market street, stall 14
 - **Owe Thrain 1 gp** — active · next lead: Balance on the healer's toolkit, due when the crew comes back up
+
+## Live encounter
+
+```
+Stall 14 rat nest — round 1, objective: Grab the brass scale (Interact in or next to stall 14, F1) and get it back west of column C, where the rats won't follow, or drive the rats off
+map: maps/stall-14.md
+
+   combatant              init           HP act   MAP rxn  pos   conditions
+   Ithiliel Crowe           25        25/25 ◇◇◇     0 yes  A2    
+→  Giant Rat B              23          8/8 ◆◇◇     0 yes  D2    
+   Rat Swarm                15        12/14 ◆◆◆     0 yes  G1-H2 enfeebled 1
+   Tobin Ashgrove           15        25/25 ◆◆◆     0 yes  B3    
+   Vince Laios              14        21/21 ◆◆◆     0 yes  C3    
+   Giant Rat A              13          8/8 ◆◆◆     0 yes  F1    
+   Dolf Emberhand            3        23/23 ◆◆◆     0 yes  C2    
+```
+
+This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
+initiative order, current turn, actions spent, MAP step, reactions, HP, conditions and positions.
 
 ---
 
