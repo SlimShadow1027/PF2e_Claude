@@ -4,7 +4,7 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **007** walked past the cistern slurk on floor 2
-- Rendered at: 2026-12-19T03:58:29Z
+- Rendered at: 2026-12-19T04:00:46Z
 - Session: 1 (in progress)
 - Party level 1, 60 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
@@ -20,7 +20,7 @@ _(no situation paragraph recorded yet)_
 
 | Character | HP | AC | Fort | Ref | Will | Perc | Hero | Focus | Conditions |
 |---|---|---|---|---|---|---|---|---|---|
-| Dolf Emberhand | 23/23 | 18 | +8 | +6 | +5 | +7 | 2 | 0/0 | — |
+| Dolf Emberhand | 19/23 | 18 | +8 | +6 | +5 | +7 | 2 | 0/0 | — |
 | Ithiliel Crowe | 25/25 | 13 | +5 | +5 | +7 | +5 | 1 | 1/1 | — |
 | Tobin Ashgrove | 25/25 | 16 | +6 | +8 | +4 | +7 | 1 | 0/0 | — |
 | Vince Laios | 21/21 | 18 | +7 | +9 | +4 | +6 | 1 | 0/1 | — |
@@ -59,12 +59,12 @@ map: maps/stall-14.md
 
    combatant              init           HP act   MAP rxn  pos   conditions
    Ithiliel Crowe           25        25/25 ◇◇◇     0 yes  A2    
-→  Giant Rat B              23          8/8 ◆◇◇     0 yes  D2    
-   Rat Swarm                15        12/14 ◆◆◆     0 yes  G1-H2 enfeebled 1
+   Giant Rat B              23          8/8 ◇◇◇     0 yes  D2    
+→  Rat Swarm                15        12/14 ◆◆◆     0 yes  G1-H2 enfeebled 1
    Tobin Ashgrove           15        25/25 ◆◆◆     0 yes  B3    
    Vince Laios              14        21/21 ◆◆◆     0 yes  C3    
    Giant Rat A              13          8/8 ◆◆◆     0 yes  F1    
-   Dolf Emberhand            3        23/23 ◆◆◆     0 yes  C2    
+   Dolf Emberhand            3        19/23 ◆◆◆     0 yes  C2    
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:
