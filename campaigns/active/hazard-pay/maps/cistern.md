@@ -1,0 +1,43 @@
+# Floor 2 — the cistern room
+
+**One square is 5 feet.** Walls surround the grid. Ceiling 15 feet, crusted with hardened slime.
+
+```
+     A    B    C    D    E    F    G    H
+  1  g    .    .    ~    ~    .    .    g
+  2  .    .    .    ~    ~    .    .    .
+ >3  V    D    .    b    b(S) .    .    .<
+  4  I    T    .    ~    ~    .    .    .
+  5  .    .    .    ~    ~    .    .    .
+  6  g    .    .    ~    ~    .    .    g
+```
+
+`>` west of A3: door to the storeroom (the shrine stair). `<` east of H3: archway to the Old Market street.
+
+## Terrain key
+
+| Symbol | Means | Mechanical effect |
+|---|---|---|
+| `.` | wet stone floor | — |
+| `~` | water channel, waist-deep (chest-deep for Dolf) | difficult terrain: each square costs 10 feet |
+| `b` | stone footbridge, 5 ft wide | normal movement |
+| `g` | dried grease clumps | cosmetic; no effect |
+
+## Tokens
+
+| Symbol | Who | Position | Size | Reach |
+|---|---|---|---|---|
+| `V` | Vince Laios | A3 | Medium | 5 ft (melee) |
+| `D` | Dolf Emberhand | B3 | Medium | 5 ft |
+| `I` | Ithiliel Crowe | A4 | Medium | 5 ft |
+| `T` | Tobin Ashgrove | B4 | Medium | 5 ft |
+| `S` | Slurk | E3, on the ceiling (15 ft up) | Medium | 5 ft |
+
+## Distances that matter
+
+- Party to the slurk: about 20–25 ft horizontally, 15 ft up (bow range fine; melee needs it to come down).
+- Door (A3) to archway (H3): 40 ft along row 3 via the footbridge.
+
+## Changes during the fight
+
+- Round 1: none yet.
