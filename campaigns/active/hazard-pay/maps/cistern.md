@@ -6,8 +6,8 @@
      A    B    C    D    E    F    G    H
   1  g    .    .    ~    ~    .    .    g
   2  .    .    .    ~    ~    .    .    .
- >3  V    .    .    b    D(S) .    I    .<
-  4  .    .    T    ~    ~    .    .    .
+ >3  .    .    V    b    D(S) .    I    .<
+  4  .    .    .    ~    ~    .    .    .
   5  .    .    .    ~    ~    .    .    .
   6  g    .    .    ~    ~    .    .    g
 ```
@@ -27,10 +27,10 @@
 
 | Symbol | Who | Position | Size | Reach |
 |---|---|---|---|---|
-| `V` | Vince Laios | A3 | Medium | 5 ft (melee) |
+| `V` | Vince Laios | C3 | Medium | 5 ft (melee) |
 | `D` | Dolf Emberhand | E3 (on the bridge, under the slurk) | Medium | 5 ft |
 | `I` | Ithiliel Crowe | G3 | Medium | 5 ft |
-| `T` | Tobin Ashgrove | C4 | Medium | 5 ft |
+| `T` | Tobin Ashgrove | out through the archway (street) | Medium | 5 ft |
 | `S` | Slurk | E3, on the ceiling (15 ft up) | Medium | 5 ft |
 
 ## Distances that matter
@@ -45,3 +45,4 @@
 - Round 2: Dolf steps onto the bridge (D3), shield raised; Ithiliel slimed (clumsy 1, 20 ft Speed); daze crit: slurk stunned 1.
 - Round 3: Tobin scrapes Ithiliel's slime off (3 Interacts); her clumsy and Speed penalty end.
 - Round 3: Dolf to E3 under the slurk, shield raised, Aid prepared; two squirts miss Dolf; Ithiliel crosses to G3, daze lost to the flat check.
+- Round 3: Vince to C3; Hunted Shot misses. Round 4: Tobin out through the archway (1 of 4).
