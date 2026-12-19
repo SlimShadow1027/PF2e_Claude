@@ -21,6 +21,11 @@ contradicted but also are not treated as something the character has heard.
 | 5 | 21 Pharast 4725 AR | Vince named no next of kin on Form 11. Ruta wrote "the estate". The crew is filed and the contract registered (2 gp paid). | session 1, scene 1 | known |
 | 6 | 21 Pharast 4725 AR | Thrain Deepdelve runs Deepdelve Sundries, an independent outfitter's cart off Lantern Street, Bellrot. He sells at list price and is unsettlingly kind. | session 1, scene 2 | known |
 | 7 | 21 Pharast 4725 AR | Tansy Underbough (Sixfold Union porter) knows Vince's crew passed her over for Tobin on the hiring board; she holds no grudge, much. | session 1, scene 2 | known |
+| 8 | 21 Pharast 4725 AR | The crew owes Thrain Deepdelve 1 gp, the balance on Dolf's healer's toolkit, due when they come back up. | session 1, scene 2 | known |
+| 9 | 21 Pharast 4725 AR | Guild crews use a separate lane at the dungeon mouth under the Rescue Bell; independents queue. | session 1, scene 3 | known |
+| 10 | 21 Pharast 4725 AR | Floor 1: a swept, maintained shrine-office of the distant gods carved with a stone ledger ("Petitions received: 4,112. Petitions answered: 3"). Behind its counter, a narrow stair down appears on no guild map. | session 1, scene 3 | known |
+| 11 | 21 Pharast 4725 AR | Floor 1: the waymarked public stair down is behind a fresh brick wall signed CLOSED FOR MAINTENANCE, Brass Lantern Delvers' Guild, pointing to the members-only Lantern Stair. | session 1, scene 3 | known |
+| 12 | 21 Pharast 4725 AR | Floor 1: two kinds of droppings line the corridors, laid so they never cross. | session 1, scene 3 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)

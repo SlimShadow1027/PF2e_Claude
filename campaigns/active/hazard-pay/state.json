@@ -3,12 +3,12 @@
   "campaign": "hazard-pay",
   "title": "Hazard Pay",
   "created_at": "2026-12-18T20:39:32Z",
-  "updated_at": "2026-12-19T02:34:23Z",
+  "updated_at": "2026-12-19T02:46:46Z",
   "transparency": "standard",
   "difficulty_preset": "Standard",
   "session_in_progress": true,
   "session_number": 1,
-  "scene_count": 2,
+  "scene_count": 3,
   "checkpoint_counter": 6,
   "last_checkpoint": {
     "id": "006",
@@ -21,16 +21,16 @@
     "year": 4725,
     "month": 3,
     "day": 21,
-    "minute_of_day": 540,
-    "elapsed_minutes": 60
+    "minute_of_day": 600,
+    "elapsed_minutes": 120
   },
-  "location": "Bellrot — Lantern Street outfitters",
+  "location": "The Long Quiet — Floor 1, the Cellars",
   "party": {
     "level": 1,
     "xp": 0,
     "gold": {
       "pp": 0,
-      "gp": 4,
+      "gp": 0,
       "sp": 0,
       "cp": 0
     },
@@ -117,6 +117,14 @@
           "kind": "gear",
           "charges": null,
           "level": null
+        },
+        {
+          "name": "Healer's toolkit",
+          "qty": 1,
+          "bulk": "1",
+          "kind": "gear",
+          "charges": null,
+          "level": 0
         }
       ],
       "sheet": "characters/dolf-emberhand.md",
@@ -329,7 +337,16 @@
       "complete": false
     }
   },
-  "quests": {},
+  "quests": {
+    "Stall 14: the Pell scale": {
+      "status": "active",
+      "lead": "Corwin Pell pays 24 gp on delivery; floor 2, Old Market street, stall 14"
+    },
+    "Owe Thrain 1 gp": {
+      "status": "active",
+      "lead": "Balance on the healer's toolkit, due when the crew comes back up"
+    }
+  },
   "encounter": null,
   "notes": {
     "situation": "",

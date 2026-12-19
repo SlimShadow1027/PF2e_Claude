@@ -4,15 +4,15 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T02:34:24Z
+- Rendered at: 2026-12-19T02:46:46Z
 - Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
 
 ## Scene
 
-- **Where:** Bellrot — Lantern Street outfitters
-- **When:** 21 Pharast 4725 AR, 09:00
+- **Where:** The Long Quiet — Floor 1, the Cellars
+- **When:** 21 Pharast 4725 AR, 10:00
 
 _(no situation paragraph recorded yet)_
 
@@ -31,12 +31,12 @@ _(no situation paragraph recorded yet)_
 
 ## Money and carried items
 
-- **Purse:** 4 gp
-- **Dolf Emberhand** Bulk 7.1 (encumbered after 9, max 14)
+- **Purse:** 0 cp
+- **Dolf Emberhand** Bulk 8.1 (encumbered after 9, max 14)
 - **Ithiliel Crowe** Bulk 2.5 (encumbered after 7, max 12)
 - **Tobin Ashgrove** Bulk 0.0 (encumbered after 9, max 14)
 - **Vince Laios** Bulk 5.1 (encumbered after 7, max 12)
-  - Dolf Emberhand: Chain mail, Steel shield, Flail, Clan dagger, Adventurer's pack, Cookware
+  - Dolf Emberhand: Chain mail, Steel shield, Flail, Clan dagger, Adventurer's pack, Cookware, Healer's toolkit
   - Ithiliel Crowe: Dagger, Dart ×4, Cauldron
   - Tobin Ashgrove: Handwraps
   - Vince Laios: Bow staff, Arrows ×20, Leather armor, Buckler, Adventurer's pack
@@ -45,6 +45,11 @@ _(no situation paragraph recorded yet)_
 
 - **Goodwill: Camp One (Waystation)** `▱▱▱▱` 0/4 · Each rescue +1; full = the Waystation stops rescuing. Drain by fee, supplies or a camp job.
 - **Rescue contracts change hands** `▱▱▱▱▱▱` 0/6 · The Brass Lantern buys up the checkpoint camps' rescue contracts. Advances in play only.
+
+## Quests
+
+- **Stall 14: the Pell scale** — active · next lead: Corwin Pell pays 24 gp on delivery; floor 2, Old Market street, stall 14
+- **Owe Thrain 1 gp** — active · next lead: Balance on the healer's toolkit, due when the crew comes back up
 
 ---
 
