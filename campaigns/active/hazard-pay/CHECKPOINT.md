@@ -4,7 +4,7 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T03:47:52Z
+- Rendered at: 2026-12-19T03:50:29Z
 - Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
@@ -35,11 +35,11 @@ _(no situation paragraph recorded yet)_
 - **Dolf Emberhand** Bulk 8.1 (encumbered after 9, max 14)
 - **Ithiliel Crowe** Bulk 2.5 (encumbered after 7, max 12)
 - **Tobin Ashgrove** Bulk 0.0 (encumbered after 9, max 14)
-- **Vince Laios** Bulk 4.6 (encumbered after 7, max 12)
+- **Vince Laios** Bulk 4.4 (encumbered after 7, max 12)
   - Dolf Emberhand: Chain mail, Steel shield, Flail, Clan dagger, Adventurer's pack, Cookware, Healer's toolkit
   - Ithiliel Crowe: Dagger, Dart ×4, Cauldron
   - Tobin Ashgrove: Handwraps
-  - Vince Laios: Bow staff, Arrows ×15, Leather armor, Buckler, Adventurer's pack
+  - Vince Laios: Bow staff, Arrows ×13, Leather armor, Buckler, Adventurer's pack
 
 ## Clocks
 
@@ -54,15 +54,15 @@ _(no situation paragraph recorded yet)_
 ## Live encounter
 
 ```
-Cistern slurk — round 4, objective: Kill or drive off the slurk, or get all four through the east archway (H3): it defends its lair and won't follow onto the street
+Cistern slurk — round 5, objective: Kill or drive off the slurk, or get all four through the east archway (H3): it defends its lair and won't follow onto the street
 map: maps/cistern.md
 
    combatant              init           HP act   MAP rxn  pos   conditions
    Tobin Ashgrove           27        25/25 ◇◇◇     0 yes  out (street) 
-   Dolf Emberhand           25        23/23 ◇◇◇     0 yes  E3    clumsy 1
-   Slurk                    24        29/35 ◇◇◇     0 yes  E3    
+→  Dolf Emberhand           25        23/23 ◆◆◆     0 yes  E3    clumsy 1
+   Slurk                    24        23/35 ◇◇◇     0 yes  E3    
    Ithiliel Crowe           24        25/25 ◇◇◇     0 yes  out (street) 
-→  Vince Laios              10        21/21 ◆◆◆     0 yes  C3    
+   Vince Laios              10        21/21 ◇◇◇     0 yes  out (street) 
 ```
 
 This encounter is mid-fight. Restoring this checkpoint restores the tracker exactly:

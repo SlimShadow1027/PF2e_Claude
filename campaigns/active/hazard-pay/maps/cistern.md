@@ -6,7 +6,7 @@
      A    B    C    D    E    F    G    H
   1  g    .    .    ~    ~    .    .    g
   2  .    .    .    ~    ~    .    .    .
- >3  .    .    V    b    D(S) .    .    .<
+ >3  .    .    .    b    D(S) .    .    .<
   4  .    .    .    ~    ~    .    .    .
   5  .    .    .    ~    ~    .    .    .
   6  g    .    .    ~    ~    .    .    g
@@ -27,7 +27,7 @@
 
 | Symbol | Who | Position | Size | Reach |
 |---|---|---|---|---|
-| `V` | Vince Laios | C3 | Medium | 5 ft (melee) |
+| `V` | Vince Laios | out through the archway (street) | Medium | 5 ft (melee) |
 | `D` | Dolf Emberhand | E3 (on the bridge, under the slurk) | Medium | 5 ft |
 | `I` | Ithiliel Crowe | out through the archway (street) | Medium | 5 ft |
 | `T` | Tobin Ashgrove | out through the archway (street) | Medium | 5 ft |
@@ -47,3 +47,4 @@
 - Round 3: Dolf to E3 under the slurk, shield raised, Aid prepared; two squirts miss Dolf; Ithiliel crosses to G3, daze lost to the flat check.
 - Round 3: Vince to C3; Hunted Shot misses. Round 4: Tobin out through the archway (1 of 4).
 - Round 4: Dolf holds at E3 as decoy; slimed twice (clumsy 1, Speed 15 ft); Ithiliel out (2 of 4).
+- Round 4: Vince's arrow hits (6), then out (3 of 4). Round 5: Tobin waits outside.
