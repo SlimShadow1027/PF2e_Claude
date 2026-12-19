@@ -4,15 +4,15 @@
 > If a number here disagrees with `state.json`, `state.json` wins and this gets re-rendered.
 
 - Checkpoint: **006** Vince Laios registered; crew complete, ready for session 1
-- Rendered at: 2026-12-19T02:26:37Z
+- Rendered at: 2026-12-19T02:34:24Z
 - Session: 1 (in progress)
 - Party level 1, 0 XP
 - Transparency mode: `standard` — difficulty preset: **Standard**
 
 ## Scene
 
-- **Where:** Bellrot — Office of Delving Licences
-- **When:** 21 Pharast 4725 AR, 08:00
+- **Where:** Bellrot — Lantern Street outfitters
+- **When:** 21 Pharast 4725 AR, 09:00
 
 _(no situation paragraph recorded yet)_
 
@@ -31,7 +31,7 @@ _(no situation paragraph recorded yet)_
 
 ## Money and carried items
 
-- **Purse:** 6 gp
+- **Purse:** 4 gp
 - **Dolf Emberhand** Bulk 7.1 (encumbered after 9, max 14)
 - **Ithiliel Crowe** Bulk 2.5 (encumbered after 7, max 12)
 - **Tobin Ashgrove** Bulk 0.0 (encumbered after 9, max 14)

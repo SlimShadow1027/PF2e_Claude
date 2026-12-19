@@ -18,6 +18,9 @@ contradicted but also are not treated as something the character has heard.
 | 2 | 21 Pharast 4725 AR | Ruta Vohl is a clerk at the Office of Delving Licences, window 3 (independents). She carries a canopy-less umbrella frame everywhere. | session 1, scene 1 | known |
 | 3 | 21 Pharast 4725 AR | Vince's licence was issued for a crew of one. Adding associates takes Form 11 (Declaration of Associates), 1 gp, with a next of kin for rescue billing. Filing a contract costs 1 gp. | session 1, scene 1 | known |
 | 4 | 21 Pharast 4725 AR | Contract: Corwin Pell pays 24 gp on delivery for his family's brass weighing scale, from stall 14 on the Old Market street, floor 2. The Pells sold there before the street was buried. Two guild crews turned it down as too cheap. | session 1, scene 1 | known |
+| 5 | 21 Pharast 4725 AR | Vince named no next of kin on Form 11. Ruta wrote "the estate". The crew is filed and the contract registered (2 gp paid). | session 1, scene 1 | known |
+| 6 | 21 Pharast 4725 AR | Thrain Deepdelve runs Deepdelve Sundries, an independent outfitter's cart off Lantern Street, Bellrot. He sells at list price and is unsettlingly kind. | session 1, scene 2 | known |
+| 7 | 21 Pharast 4725 AR | Tansy Underbough (Sixfold Union porter) knows Vince's crew passed her over for Tobin on the hiring board; she holds no grudge, much. | session 1, scene 2 | known |
 
 Visibility: `known` (the player heard it) · `GM-side truth` (true, not yet learned) ·
 `local divergence` (this campaign contradicts world canon; the world keeps its version)
