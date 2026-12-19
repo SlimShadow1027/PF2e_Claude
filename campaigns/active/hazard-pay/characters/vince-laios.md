@@ -1,4 +1,4 @@
-# The hero (name not chosen yet)
+# Vince Laios
 
 A full PF2e Remaster character sheet, **imported from the player's Pathbuilder export
 (2026-12-19)** and re-derived from scratch. Disagreements with the export are listed under

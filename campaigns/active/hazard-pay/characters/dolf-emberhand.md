@@ -132,7 +132,7 @@ Not written yet. The player's brief: a dwarf cook who is also the crew's shield.
 
 ## Bonds and ties
 
-- **ally-of:** the hero, Ithiliel Crowe, Tobin Ashgrove
+- **ally-of:** Vince Laios, Ithiliel Crowe, Tobin Ashgrove
 - **rival-of:**
 - **owes:**
 - **owed-by:**
