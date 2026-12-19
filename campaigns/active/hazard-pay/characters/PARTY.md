@@ -6,9 +6,9 @@ volatile — current HP, conditions, resources. When they disagree, `state.json`
 
 | Character | Level | Role | HP max | AC | Fort | Ref | Will | Perc | Speed | Key skills |
 |---|---|---|---|---|---|---|---|---|---|---|
-| The hero | 1 | ranged Ranger (likely; not built yet) | | | | | | | | |
+| The hero (name pending) | 1 | ranged Ranger, scout and forager | 21 | 18 (19) | +7 | +9 | +4 | +6 | 30 | Acrobatics +7, Stealth +7, Thievery +7, Survival +4 |
 | Dolf Emberhand | 1 | cook, shield, controller (Fighter) | 23 | 18 (20) | +8 | +6 | +5 | +7 | 20 | Athletics +7, Survival +5, Medicine +5 |
-| Tansy Underbough | 1 | forager, scout (sidekick) | 20 | 15 | +5 | +8 | +8 | +7 | 25 | Nature +10, Survival +10, Medicine +6 |
+| Tobin Ashgrove | 2 | mobile damage, monk-style (sidekick) | 25 | 16 | +6 | +8 | +4 | +7 | 35 | Athletics +8, Acrobatics +7 |
 | Ithiliel Crowe | 1 | dark magic, would-be healer (sidekick) | 25 | 13 | +5 | +5 | +7 | +5 | 25 | Occultism +6, Deception +5 |
 
 ## Resources per character
@@ -16,7 +16,8 @@ volatile — current HP, conditions, resources. When they disagree, `state.json`
 | Character | Hero Points | Focus | Spell slots | Signature consumables |
 |---|---|---|---|---|
 | Dolf Emberhand | 2 | — | — | — |
-| Tansy Underbough | — | — | — | Local Poison (action) |
+| Tobin Ashgrove | — | — | — | — |
+| The hero | 2 | 1 | — | — |
 | Ithiliel Crowe | — | 1 | 1st ×3 | darts ×4 |
 
 ## Who is run by whom
@@ -25,7 +26,7 @@ volatile — current HP, conditions, resources. When they disagree, `state.json`
 |---|---|---|
 | The hero | player | full PC |
 | Dolf Emberhand | player in combat, GM voice in scenes | full PC |
-| Tansy Underbough | GM | sidekick (NPC Core Forager) |
+| Tobin Ashgrove | GM | sidekick (Weak NPC Core Martial Student) |
 | Ithiliel Crowe | GM | sidekick (Weak NPC Core Coven Aspirant) |
 
 ## Reactions available
@@ -38,5 +39,6 @@ most common way an automated GM quietly shortchanges a player.
 | Dolf Emberhand | Reactive Strike | creature in reach manipulates, moves, makes a ranged attack, or leaves a square | one reaction per round across all three |
 | Dolf Emberhand | Shield Block | shield raised, would take physical damage | Hardness 5 |
 | Dolf Emberhand | Reactive Shield | hit by a melee Strike while wielding a shield | raises the shield for the triggering attack |
-| Tansy Underbough | none | — | — |
+| Tobin Ashgrove | none | — | — |
+| The hero | none | — | — |
 | Ithiliel Crowe | none | — | — |

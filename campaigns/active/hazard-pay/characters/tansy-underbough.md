@@ -1,7 +1,7 @@
 # Tansy Underbough
 
 - **Player:** GM
-- **Kind:** sidekick
+- **Kind:** sidekick — **left the crew 2026-12-19** (swapped for Tobin Ashgrove); now a camp contact in Bellrot, see `npcs/ROSTER.md`
 - **Level:** 1
 - **Stat block:** Homebrew — reskin of **Forager** ([NPC Core p. 52, creature 1](https://2e.aonprd.com/NPCs.aspx?ID=3467)), numbers unchanged
 - **Reskin:** halfling (Small) instead of human. Nothing else changes.

@@ -12,7 +12,7 @@ A full PF2e Remaster character sheet, **imported from the player's Pathbuilder e
 - **Class:** [Ranger](https://2e.aonprd.com/Classes.aspx?ID=36), Hunter's Edge: [Precision](https://2e.aonprd.com/HuntersEdge.aspx?ID=5) (Player Core p. 154)
 - **Key ability:** Dexterity
 - **Deity / philosophy:** not set
-- **Languages:** Common + one more (not chosen yet)
+- **Languages:** Common, Dwarven
 - **Alignment:** dropped. The export lists "N"; the Remaster has no alignment.
 - **Source of build rules:** Player Core; Guns & Gears (Remastered); Treasure Vault (Remastered); Ancestry Paragon (Gamemastery Guide, legacy); Skill Paragon (player-supplied variant)
 
@@ -31,7 +31,7 @@ A full PF2e Remaster character sheet, **imported from the player's Pathbuilder e
 
 | | Value | Proficiency | Breakdown |
 |---|---|---|---|
-| AC | 18 | trained (+3) | 10 + Dex 4 (leather cap 4) + 3 + leather armor 1 |
+| AC | 18 (19 with buckler raised) | trained (+3) | 10 + Dex 4 (leather cap 4) + 3 + leather armor 1; buckler +1 circumstance when raised |
 | Fortitude | +7 | expert (+5) | Con 2 + 5 |
 | Reflex | +9 | expert (+5) | Dex 4 + 5 |
 | Will | +4 | trained (+3) | Wis 1 + 3 |
@@ -95,7 +95,7 @@ None at level 1.
 
 ## Gear
 
-Canonical in `state.json` once registered. Provisional loadout within 15 gp (see Import notes); this
+Canonical in `state.json` once registered. Loadout confirmed by the player 2026-12-19, within 15 gp; this
 is also the **basic kit** for run resets.
 
 | Item | Why |
@@ -103,8 +103,9 @@ is also the **basic kit** for run resets.
 | Bow staff (8 gp, Bulk 1) | Bow and staff in one; reload 0 for Hunted Shot |
 | Arrows ×20 (2 sp, Bulk L) | Ammunition |
 | Leather armor (2 gp, Bulk 1) | Same AC as the breastplate for this Dex, no speed or check penalty |
+| [Buckler](https://2e.aonprd.com/Shields.aspx?ID=17) (1 gp, Bulk L) | +1 AC raised; Hardness 3, HP 6 (BT 3). Raise it only with that hand free (between shots, holding the bow staff in the other hand) |
 | Adventurer's pack (1 gp 5 sp, Bulk 1) | The basics |
-| Coin left | 3 gp 3 sp |
+| Coin left | 2 gp 3 sp |
 
 ## Import notes
 
@@ -112,12 +113,12 @@ is also the **basic kit** for run resets.
    against 15 gp starting money, before arrows.
 2. **Breastplate.** Dex cap +1 wastes three points of Dex; AC is 18 either way. With Strength +2 under
    its +3 requirement, it also costs 5 ft of Speed and −2 to Acrobatics, Athletics, Stealth and Thievery.
-   Swapped for leather armor (provisional).
+   Swapped for leather armor (player approved).
 3. **Salvo shield.** A bow needs both hands to fire (Hands 1+), so the shield can't be held while
-   shooting. Dropped (provisional).
+   shooting. Dropped (player approved); a buckler added instead.
 4. **Assurance.** The export applies the Skill Paragon replacement Assurance to Crafting; the rule text
    gives Assurance in the *chosen* skill, which is Survival here.
-5. **Languages:** none selected; a human gets Common plus one more (Int +0).
+5. **Languages:** none selected in the export; the player chose Dwarven.
 6. **Alignment:** removed (Remaster).
 
 ## Backstory
@@ -127,7 +128,7 @@ merchants' rates brutal.
 
 ## Bonds and ties
 
-- **ally-of:** Dolf Emberhand, Tansy Underbough, Ithiliel Crowe
+- **ally-of:** Dolf Emberhand, Ithiliel Crowe, Tobin Ashgrove
 
 ## Level-up history
 

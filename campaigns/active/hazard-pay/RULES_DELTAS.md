@@ -31,7 +31,7 @@ See `system/03-difficulty-and-solo-levers.md` for what each one is for.
 
 | Lever | Setting |
 |---|---|
-| Party shape | troupe-style: the player runs the hero and Dolf (Fighter) in combat, the GM voices Dolf in scenes; 2 GM-run sidekicks (Tansy, Ithiliel); party size 4 for budgets |
+| Party shape | troupe-style: the player runs the hero and Dolf (Fighter) in combat, the GM voices Dolf in scenes; 2 GM-run sidekicks (Ithiliel, Tobin); party size 4 for budgets |
 | GM-run ally built as a full PC | off |
 | Rotating guest ally per arc | off |
 
@@ -160,3 +160,7 @@ and counts as a full party member for encounter budgets (the crew is a party of 
 `pf2e.py encounter --party-size 4`). To shift a block by one level use the Elite or Weak adjustment
 (Monster Core p. 7); beyond that, move to a higher NPC Core block for the same role, or rebuild from the
 GM Core creature-building benchmarks with the tables cited.
+
+**Exception (player-approved 2026-12-19):** Tobin Ashgrove is a Weak Martial Student at level 2, one
+above the crew at party level 1. He returns to the rule when the party reaches level 2.
+| 2026-12-19 | not yet set | Tansy (Forager) swapped out for Tobin (Weak Martial Student, level 2) | the hero covers foraging |

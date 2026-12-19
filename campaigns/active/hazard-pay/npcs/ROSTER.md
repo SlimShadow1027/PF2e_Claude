@@ -5,7 +5,7 @@ attitude do not drift between sessions. Dead NPCs stay in the roster, marked dea
 
 | Name | Role | Faction | Disposition to the party | Status | Last seen (where / when) | File |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| Tansy Underbough | halfling forager; camp contact (was briefly slated for the crew) | Porters' Sixfold Union | friendly | alive | not met in play yet | `characters/tansy-underbough.md` |
 
 Disposition scale: `hostile` · `unfriendly` · `wary` · `indifferent` · `friendly` ·
 `helpful` · `devoted`
